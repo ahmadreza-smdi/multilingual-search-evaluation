@@ -1,0 +1,149 @@
+[
+  {
+    "original": "C16",
+    "reversed": "C05",
+    "pages": [
+      "P013"
+    ],
+    "amounts_cents": [
+      200,
+      400
+    ]
+  },
+  {
+    "original": "C25",
+    "reversed": "C23",
+    "pages": [
+      "P014"
+    ],
+    "amounts_cents": [
+      600,
+      2000
+    ]
+  },
+  {
+    "original": "C11",
+    "reversed": "C01",
+    "pages": [
+      "P033"
+    ],
+    "amounts_cents": [
+      700000,
+      70000
+    ]
+  },
+  {
+    "original": "C04",
+    "reversed": "C18",
+    "pages": [
+      "P043",
+      "P046"
+    ],
+    "amounts_cents": [
+      50000,
+      0
+    ]
+  },
+  {
+    "original": "C13",
+    "reversed": "C22",
+    "pages": [
+      "P044"
+    ],
+    "amounts_cents": [
+      7500,
+      4500
+    ]
+  },
+  {
+    "original": "C07",
+    "reversed": "C17",
+    "pages": [
+      "P045",
+      "P050"
+    ],
+    "amounts_cents": [
+      200,
+      300
+    ]
+  },
+  {
+    "original": "C21",
+    "reversed": "C09",
+    "pages": [
+      "P046"
+    ],
+    "amounts_cents": [
+      20000,
+      30000
+    ]
+  },
+  {
+    "original": "C03",
+    "reversed": "C12",
+    "pages": [
+      "P047"
+    ],
+    "amounts_cents": [
+      18000,
+      12000
+    ]
+  },
+  {
+    "original": "C02",
+    "reversed": "C24",
+    "pages": [
+      "P049"
+    ],
+    "amounts_cents": [
+      75000,
+      15000
+    ]
+  },
+  {
+    "original": "C15",
+    "reversed": "C26",
+    "pages": [
+      "P050"
+    ],
+    "amounts_cents": [
+      400,
+      200
+    ]
+  },
+  {
+    "original": "C06",
+    "reversed": "C19",
+    "pages": [
+      "P064",
+      "P069"
+    ],
+    "amounts_cents": [
+      60000,
+      90000
+    ]
+  },
+  {
+    "original": "C10",
+    "reversed": "C20",
+    "pages": [
+      "P096",
+      "P098"
+    ],
+    "amounts_cents": [
+      200000,
+      120000
+    ]
+  },
+  {
+    "original": "C14",
+    "reversed": "C08",
+    "pages": [
+      "P099"
+    ],
+    "amounts_cents": [
+      50000,
+      30000
+    ]
+  }
+]

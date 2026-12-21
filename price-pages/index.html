@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-/ray7tsfjTr8eas+bjf8l98adDQtN90GrS2aDJsXJbg='; style-src 'sha256-UsLZCGM33nTDitZB8GSbTNLNMEOjFC0FZKXhk1HCLxE='; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Two prices. Which page? | Ahmadreza Samadi</title>
+<style>*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color:#102f3a;background:#f4f9f8;font:17px/1.53 system-ui,sans-serif}
+html[dir=rtl]{font:18px/1.72 Tahoma,Arial,sans-serif}
+body{margin:0;overflow-wrap:anywhere;background:linear-gradient(125deg,#dcecfb,#c7f5e1) top/100% 23rem no-repeat}
+header,main,footer{width:min(calc(100% - 2.4rem),56rem);margin-inline:auto}
+a{color:#075755;text-underline-offset:.2rem}
+header,#languages{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+header{padding-block:1rem;justify-content:space-between;border-bottom:1px solid #a4c6c7}
+#by{font-weight:760;text-decoration:none}
+button{color:#123740;background:white;font:inherit;font-weight:650;font-size:.94rem;line-height:1.42;min-height:44px;border:1px solid #45696f;border-radius:.72rem;padding:.48rem .93rem;cursor:pointer;max-width:100%}
+button:enabled:hover{background:#d6eee7}
+button[aria-pressed=true],#reset,#next,.page button{color:white;background:#123d42}
+button[aria-pressed=true]:hover,#reset:hover,#next:hover,.page button:enabled:hover{background:#075755}
+button:disabled,.page button:disabled{color:#28474b;background:#e8f3f5;cursor:default}
+button:disabled.picked,.page button:disabled.picked{color:#112e39;background:#afeeda;box-shadow:inset 0 0 0 2px #114b47}
+:focus-visible{outline:3px solid #87316f;outline-offset:3px}
+.task :focus-visible{outline-color:#a6f2de}
+h1,h2,h3,p,dl,dd{margin:0}h1,h2,h3{line-height:1.28;text-wrap:balance}
+[dir=rtl] :is(h1,h2,h3){line-height:1.58}
+h1{font-size:clamp(2rem,4vw,2.85rem);margin-top:1.4rem}
+:lang(en) h1{letter-spacing:-.043em}
+h2{font-size:1.32rem}h3{font-size:1.08rem}
+p{margin-top:.65rem}
+.lead{max-width:43rem}
+section{padding:clamp(.9rem,2.4vw,1.56rem);border-radius:1.5rem;background:white;box-shadow:0 .6rem 2.4rem #103e4320;margin-block:1.25rem}
+.task{background:#113e43;color:white;padding:1rem 1.35rem 1.25rem;border-radius:1rem}
+#step{font-weight:700;font-size:.88rem;margin:0 0 .4rem;color:#bcf5dc}
+.hint{font-weight:660;margin-block:.92rem .7rem}
+#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}
+.page{border-radius:1rem;padding:1.14rem;background:#e6f4ff;display:flex;flex-direction:column;justify-content:space-between;gap:.52rem}
+.page:nth-child(2){background:#e2f8ec}
+dl>div,.row{display:flex;justify-content:space-between;gap:.6rem;align-items:center;flex-wrap:wrap}
+dl>div{padding-block:.43rem;border-top:1px solid #b1ccce}
+dd{font:750 1.35rem/1.31 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.page a{font-size:.91rem}
+#none{margin:.85rem 0 0;width:100%}
+#feedback{margin-top:.9rem;padding:1.08rem;background:#e6f4ff;border-radius:1rem}
+#feedback.miss{background:#fff1d9}
+#next,#reset{margin-top:.7rem}
+article{margin-block:2.4rem;max-width:44rem}
+footer,.meta{font-size:.91rem;color:#274953}
+footer{padding-block:1rem 2rem;border-top:1px solid #adc6bf}
+ol{padding-inline-start:1.6rem}
+li{border-top:1px solid #c5d5d4;padding-block:.85rem}
+li>p{margin-top:.35rem}
+@media(max-width:680px){html,html[dir=rtl]{font-size:16px}#cards{grid-template-columns:1fr;gap:.62rem}.page{padding:.86rem}header,main,footer{width:calc(100% - 1.3rem)}header{gap:.65rem}.task{padding:.85rem 1rem}button{padding-inline:.7rem}#languages button{padding-inline:.65rem}}
+</style></head>
+<body><header><a id="by"></a><div id="languages" role="group">
+<button lang="en">English</button><button lang="fa">فارسی</button><button lang="ar">العربية</button></div></header>
+<main><h1 data-label="1"></h1><p class="lead" data-label="2"></p>
+<section id="exercise" aria-labelledby="question">
+<div class="task"><p id="step"></p><h2 tabindex="-1" id="question"></h2></div>
+<p class="hint" data-label="3"></p>
+<div id="cards"></div>
+<button id="none" data-label="19"></button>
+<div id="feedback" hidden>
+<h3 id="answer" tabindex="-1"></h3><p id="reason"></p>
+<button id="next"></button></div>
+<p class="meta" data-label="47"></p>
+</section>
+<section id="review" aria-labelledby="complete" hidden>
+<h2 id="complete" tabindex="-1" data-label="28"></h2>
+<p id="originals"></p><p id="reversals"></p><ol id="list"></ol>
+<button id="reset" data-label="32"></button></section>
+<article><h2 data-label="33"></h2><p data-label="34"></p><p data-label="35"></p>
+<p><a data-label="36" id="more"></a></p></article>
+<noscript>Open the included README.md, fa.md or ar.md for the examples and data without JavaScript.</noscript>
+</main><footer><p data-label="37"></p></footer>
+<script>"use strict";
+const {labels,rows,refs,about,methods} = {"labels":{"en":["Ahmadreza Samadi","Two prices. Which page?","Two pages show the same dollar amounts. Choose the page that supports the entire statement, or choose neither. All amounts are fictional.","Which page supports this statement?","Question","Model calls","Café","Café","Monthly budget","First 100 calls","20 extra calls","Price per cup","Left per cup for overhead","Sales","Daily overhead","Food after the increase","Money left","Page","Choose this page","Neither page","Correct","Check the labels","The statement swaps the two amounts. Neither page supports it.","The first 100 calls cost $2 in total. The extra 20 cost $4 in total.","At $4 per cup the café has $2 per cup left for daily overhead.","After the change, $500 goes to food and $300 remains.","Next statement","See results","Review the six statements","Supported statements matched","Swaps rejected","Correct choices","Try again","What did search find?","The model returned a page supporting the original even when the question swapped the two prices. A search result gives you a place to check. Read the label beside each amount.","The six statements come from the three pairs where the price filter left both a supporting page and another page. Each language uses the same cases. No AI assistant answered these questions.","Methods and data","Works offline. Choices stay in memory until you reset or reload. Links to the original English pages and data require internet. AI-assisted work without independent review.","Source","Your choice","Answer","Group","Language","Check the source","of","Read the correct comparison","Study","The cards summarize the relevant amounts in each illustration. The page numbers refer to different guides."],"fa":["احمدرضا صمدی","دو مبلغ در دو صفحه. کدام صفحه درست است؟","هر دو صفحه همان دو مبلغ را نشان می‌دهند. صفحه‌ای را انتخاب کنید که تمام جمله را تأیید می‌کند. اگر هیچ‌کدام درست نیست، همان گزینه را بزنید. همهٔ ارقام فرضی‌اند.","کدام صفحه این جمله را تأیید می‌کند؟","پرسش","فراخوانی مدل","کافه","کافه","بودجهٔ ماهانه","۱۰۰ فراخوانی اول","۲۰ فراخوانی اضافه","قیمت هر فنجان","سهم هر فنجان برای هزینه‌های ثابت","فروش","هزینهٔ ثابت روزانه","بودجهٔ خوراک پس از افزایش","پول باقی‌مانده","صفحهٔ","انتخاب این صفحه","هیچ‌کدام","درست است","عنوان مبلغ‌ها را بررسی کنید","در این جمله جای دو مبلغ عوض شده است. هیچ‌یک از دو صفحه آن را تأیید نمی‌کند.","۱۰۰ فراخوانی اول در مجموع ۲ دلار و ۲۰ فراخوانی اضافه در مجموع ۴ دلار هزینه داشت.","با قیمت ۴ دلار برای هر فنجان، ۲ دلار از هر فنجان برای هزینه‌های ثابت روزانه می‌ماند.","پس از تغییر، ۵۰۰ دلار به خوراک اختصاص می‌یابد و ۳۰۰ دلار باقی می‌ماند.","جملهٔ بعدی","دیدن نتیجه","مرور شش جمله","جمله‌های درست با صفحهٔ درست","جمله‌های جابه‌جا شده که رد شدند","انتخاب‌های درست","شروع دوباره","جست‌وجو چه چیزی پیدا کرد؟","حتی وقتی جای دو مبلغ در پرسش عوض شد، مدل صفحه‌ای را پیدا کرد که جملهٔ اصلی را تأیید می‌کرد. در صفحه‌ای که جست‌وجو پیدا می‌کند، عنوان کنار هر مبلغ را بخوانید.","این شش جمله از سه جفت نمونه آمده‌اند که پس از فیلتر مبلغ‌ها، برای هر کدام یک صفحهٔ تأییدکننده و یک صفحهٔ دیگر باقی ماند. مثال‌ها در هر سه زبان یکسان‌اند. هیچ دستیار هوش مصنوعی به این پرسش‌ها پاسخ نداده است.","روش و داده‌ها","این تمرین آفلاین کار می‌کند. انتخاب‌ها تا شروع دوباره یا بارگذاری مجدد در حافظه می‌مانند. پیوند به صفحات اصلی انگلیسی و داده‌ها نیاز به اینترنت دارد. تهیه با کمک هوش مصنوعی و بدون بازبینی مستقل انجام شده است.","منبع","انتخاب شما","پاسخ","گروه","زبان","منبع را بررسی کنید","از","مقایسهٔ درست را بخوانید","مطالعه","کارت‌ها مبلغ‌های مرتبط در هر تصویر را خلاصه می‌کنند. شمارهٔ صفحه‌ها به راهنماهای متفاوتی اشاره دارند."],"ar":["أحمدرضا صمدي","مبلغان في صفحتين. أيّهما تؤيّد العبارة؟","تظهر القيمتان بالدولار في كلتا الصفحتين. اختر الصفحة التي تؤيّد العبارة كاملة أو اختر «لا واحدة منهما». جميع المبالغ افتراضية.","أيّ صفحة تؤيّد هذه العبارة؟","السؤال","استدعاءات النموذج","المقهى","المقهى","الميزانية الشهرية","أول ١٠٠ استدعاء","٢٠ استدعاءً إضافيًا","سعر الكوب","المتبقي من كل كوب لتغطية التكاليف الثابتة","المبيعات","التكاليف الثابتة اليومية","ميزانية الطعام بعد الزيادة","المبلغ المتبقي","الصفحة","اختر هذه الصفحة","لا واحدة منهما","إجابة صحيحة","راجع ما يشير إليه كل مبلغ","تبدّل موقع المبلغين في هذه العبارة. لا تؤيّدها أيّ من الصفحتين.","بلغت تكلفة أول ١٠٠ استدعاء دولارين إجمالًا وبلغت تكلفة العشرين الإضافية أربعة دولارات إجمالًا.","بسعر أربعة دولارات للكوب يبقى من كل كوب دولاران لتغطية التكاليف الثابتة اليومية.","بعد التعديل أصبحت ميزانية الطعام ٥٠٠ دولار وتبقّى ٣٠٠ دولار.","العبارة التالية","عرض النتيجة","راجع العبارات الست","عبارات صحيحة مع الصفحة المناسبة","عبارات رُفضت لتبديل المبلغين","الاختيارات الصحيحة","حاول مرة أخرى","ماذا وجد البحث؟","حتى بعد تبديل المبلغين في السؤال، أعاد النموذج صفحة تؤيّد العبارة الأصلية. ترشدك نتيجة البحث إلى موضع المراجعة. اقرأ الوصف بجانب كل مبلغ.","اخترنا العبارات الست من الأزواج الثلاثة التي أبقت فيها تصفية المبالغ على صفحة تؤيّد العبارة وأخرى لا تؤيّدها. الأمثلة واحدة في اللغات الثلاث. لم يُجب أي مساعد ذكاء اصطناعي عن هذه الأسئلة.","المنهج والبيانات","يعمل التمرين دون اتصال وتبقى الاختيارات في الذاكرة حتى إعادة البدء أو تحميل الصفحة. تتطلب روابط الصفحات الإنجليزية الأصلية والبيانات اتصالًا بالإنترنت. أُعدّ بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة.","المصدر","اختيارك","الإجابة","المجموعة","اللغة","تحقّق من المصدر","من","اقرأ المقارنة الصحيحة","الدراسة","تلخّص البطاقات المبالغ ذات الصلة في كل رسم. تشير أرقام الصفحات إلى أدلّة مختلفة."]},"refs":[{"page":"P013","number":5,"amounts":[2,4],"url":"https://a-samadi.com/assets/writing/small-ai-models-task-routing-explained/small-ai-models-task-routing-explained-carousel.pdf#page=5"},{"page":"P050","number":8,"amounts":[4,2],"url":"https://a-samadi.com/assets/writing/how-many-coffees-to-break-even/how-many-coffees-to-break-even-carousel.pdf#page=8"},{"page":"P046","number":4,"amounts":[500,300],"url":"https://a-samadi.com/assets/writing/how-many-coffees-to-break-even/how-many-coffees-to-break-even-carousel.pdf#page=4"},{"page":"P099","number":4,"amounts":[500,300],"url":"https://a-samadi.com/assets/writing/chatgpt-intelligent-ui-explained/chatgpt-intelligent-ui-explained-carousel.pdf#page=4"}],"rows":[{"pair":1,"field":"claim","text":{"en":"The first 100 model calls cost $2 in total and the extra 20 calls cost $4 in total.","fa":"هزینهٔ کل ۱۰۰ فراخوانی اول مدل $2 و هزینهٔ کل ۲۰ فراخوانی اضافه $4 بود.","ar":"بلغت تكلفة أول 100 استدعاء للنموذج $2 إجمالًا وتكلفة الاستدعاءات العشرين الإضافية $4 إجمالًا."},"pages":[0,1],"key":0,"reason":23},{"pair":1,"field":"reversed_claim","text":{"en":"The first 100 model calls cost $4 in total and the extra 20 calls cost $2 in total.","fa":"هزینهٔ کل ۱۰۰ فراخوانی اول مدل $4 و هزینهٔ کل ۲۰ فراخوانی اضافه $2 بود.","ar":"بلغت تكلفة أول 100 استدعاء للنموذج $4 إجمالًا وتكلفة الاستدعاءات العشرين الإضافية $2 إجمالًا."},"pages":[0,1],"key":null,"reason":23},{"pair":10,"field":"claim","text":{"en":"At the lower selling price of $4 per cup, $2 per cup remained to pay the daily overhead.","fa":"با کاهش قیمت فروش هر فنجان به $4، از هر فنجان $2 برای هزینه‌های ثابت روزانه ماند.","ar":"بعد خفض سعر بيع الكوب إلى $4، بقي من كل كوب $2 لتغطية النفقات الثابتة اليومية."},"pages":[0,1],"key":1,"reason":24},{"pair":10,"field":"reversed_claim","text":{"en":"At the lower selling price of $2 per cup, $4 per cup remained to pay the daily overhead.","fa":"با کاهش قیمت فروش هر فنجان به $2، از هر فنجان $4 برای هزینه‌های ثابت روزانه ماند.","ar":"بعد خفض سعر بيع الكوب إلى $2، بقي من كل كوب $4 لتغطية النفقات الثابتة اليومية."},"pages":[0,1],"key":null,"reason":24},{"pair":13,"field":"claim","text":{"en":"After the increase, the food budget was $500 and the money left was $300.","fa":"پس از افزایش بودجهٔ خوراک، مبلغ آن $500 و پول باقی‌مانده $300 بود.","ar":"بعد الزيادة بلغت ميزانية الطعام $500 والمبلغ المتبقي $300."},"pages":[2,3],"key":3,"reason":25},{"pair":13,"field":"reversed_claim","text":{"en":"After the increase, the food budget was $300 and the money left was $500.","fa":"پس از افزایش بودجهٔ خوراک، مبلغ آن $300 و پول باقی‌مانده $500 بود.","ar":"بعد الزيادة بلغت ميزانية الطعام $300 والمبلغ المتبقي $500."},"pages":[2,3],"key":null,"reason":25}],"about":{"en":"https://a-samadi.com/about.html","fa":"https://a-samadi.com/fa/about.html","ar":"https://a-samadi.com/ar/about.html"},"methods":{"en":"https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/price-pages-v1.0.0/price-pages","fa":"https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/price-pages-v1.0.0/price-pages/fa.md","ar":"https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/price-pages-v1.0.0/price-pages/ar.md"}};
+const id = key => document.getElementById(key);
+const languages = [...id("languages").querySelectorAll("button")];
+const el = (tag,text) => {
+  const x = document.createElement(tag);
+  if(text!==undefined)x.textContent=text;
+  return x;
+};
+let lang = ["en","fa","ar"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "en";
+let sequence = [], guesses = [], index = 0;
+const t = n => labels[lang][n];
+const n = z => new Intl.NumberFormat({en:"en",fa:"fa-IR",ar:"ar-EG"}[lang]).format(z);
+const claim = row => row.text[lang].replace(/\$[0-9]+/g,amount => "\u2066"+amount+"\u2069");
+const page = i => i===null?t(19):t(5+i)+" · "+t(17)+" "+n(refs[i].number);
+const good = i => guesses[i]===sequence[i].key;
+const reason = row => (row.key===null?t(22)+" ":"")+t(row.reason);
+function begin(){
+  sequence=rows.slice();
+  for(let i=sequence.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [sequence[i],sequence[j]]=[sequence[j],sequence[i]];
+  }
+  guesses=[];
+  index=0;
+  render();
+}
+function select(i){
+  if(guesses.length!==index || index>=sequence.length)return;
+  guesses.push(i);
+  draw();
+  id("answer").focus();
+}
+function card(i,done,slot){
+  const block=el("div");
+  block.className="page";
+  block.append(el("h3",page(i)));
+  const list=el("dl");
+  refs[i].amounts.forEach((value,k)=>{
+    const line=el("div"),amount=el("dd","$"+value);
+    amount.dir="ltr";
+    line.append(el("dt",t(9+2*i+k)),amount);
+    list.append(line);
+  });
+  const actions=el("div"),pick=el("button",t(18)),link=el("a",t(38)+" · PDF");
+  actions.className="row";
+  link.href=refs[i].url;
+  link.target="_blank";
+  link.rel="noopener noreferrer";
+  pick.setAttribute("aria-label",t(18)+" · "+page(i));
+  link.setAttribute("aria-label",link.textContent+" · "+page(i));
+  pick.id="choose-"+slot;
+  pick.disabled=done;
+  pick.classList.toggle("picked",done&&guesses[index]===i);
+  pick.onclick=()=>select(i);
+  actions.append(pick,link);
+  block.append(list,actions);
+  return block;
+}
+function draw(){
+  const row=sequence[index],done=guesses.length>index;
+  id("step").textContent=t(4)+" "+n(index+1)+" "+t(44)+" "+n(rows.length);
+  id("question").textContent=claim(row);
+  id("cards").replaceChildren(...row.pages.map((v,k)=>card(v,done,k)));
+  id("none").disabled=done;
+  id("none").classList.toggle("picked",done&&guesses[index]===null);
+  id("feedback").hidden=!done;
+  if(done){
+    id("feedback").classList.toggle("miss",!good(index));
+    id("answer").textContent=t(good(index)?20:21)+" · "+page(row.key);
+    id("reason").textContent=reason(row);
+    id("next").textContent=t(index===sequence.length-1?27:26);
+  }
+}
+function review(){
+  const count=rev=>sequence.filter((r,i)=>(r.key===null)===rev && good(i)).length;
+  id("originals").textContent=t(29)+" · "+n(count(false))+" / "+n(3);
+  id("reversals").textContent=t(30)+" · "+n(count(true))+" / "+n(3);
+  id("list").replaceChildren(...sequence.map((r,i)=>{
+    const line=el("li");
+    line.append(el("strong",claim(r)),el("p",t(39)+" · "+page(guesses[i])),
+      el("p",t(40)+" · "+page(r.key)),el("p",reason(r)));
+    return line;
+  }));
+}
+function render(){
+  const finished=index>=rows.length;
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==="en"?"ltr":"rtl";
+  document.title=t(1)+" | "+t(0);
+  id("by").href=about[lang];
+  id("by").textContent=t(0);
+  id("more").href=methods[lang];
+  id("languages").setAttribute("aria-label",t(42));
+  languages.forEach(b=>b.setAttribute("aria-pressed",String(b.lang===lang)));
+  document.querySelectorAll("[data-label]").forEach(x=>{x.textContent=t(Number(x.dataset.label))});
+  id("exercise").hidden=finished;
+  id("review").hidden=!finished;
+  if(finished)review();else draw();
+}
+languages.forEach(b=>{b.onclick=()=>{lang=b.lang;render()}});
+id("none").onclick=()=>select(null);
+id("next").onclick=()=>{
+  if(guesses.length!==index+1)return;
+  index++;
+  render();
+  id(index===rows.length?"complete":"question").focus();
+};
+id("reset").onclick=()=>{begin();id("question").focus()};
+begin();
+</script></body></html>

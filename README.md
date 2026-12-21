@@ -10,6 +10,8 @@ The edit added one example to the cash article in each language. English gained 
 
 Open the downloaded HTML file in a browser. Choose **ATM cash** and compare the first two questions in English. Switch to **فارسی** or **العربية** to see a different set of 48 questions in the selected language. The reader runs offline. The questions are fictional. No customer records or live search service were involved.
 
+**Can the right page expose a wrong price?** [Compare two pages showing 2 and 4 dollars](price-pages/README.md) or [try six statements offline](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/price-pages-v1.0.0/Samadi-Price-Pages.html). In this separate study, only three of 13 questions still had a wrong page to choose from after filtering.
+
 ## What should a buyer ask for?
 
 Ask the supplier for **every question that used to reach the right page and now goes elsewhere**. Review those cases before approving the update. Keep a second list of the questions the change fixed, so the next repair preserves those gains.
