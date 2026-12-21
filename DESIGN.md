@@ -1,0 +1,10 @@
+# Which correct searches would a better score lose?
+
+Exploratory follow-up by Ahmadreza Samadi · 21 December 2026
+
+The earlier aggregate and equal-score results were known before this follow-up. This plan records the new comparison rules locally before counting results. No external registration or human review. The examples, code, analysis, translations and writing use AI assistance.
+
+- Keep the 16 topic titles and eight example phrases from each of 326 possible starting sets in each language. Start with one side of all eight topic pairs or both sides of any four pairs. Add just one of the eight missing examples for the same topic in each language. Keep every other title and phrase fixed. Count all 2,608 directed changes once. Different changes can lead to the same final set.
+- Ask whether the number of correct top results increases strictly in each language and a correct answer is lost anywhere. Count the two conditions separately and together. Also check for a loss in every language and for a loss on the same question across translations. Report net changes, losses, fixes and changed misses. For context count losses among all edits and among those with a positive combined gain.
+- Use example version 0 with the quantized multilingual MiniLM model for the main comparison. All 144 held-out questions, the title or phrase maximum and tie rules stay fixed. For sensitivity, repeat with each of the other three versions as the example, and the same four runs with character trigrams.
+- Among edits with a strict increase in all three languages, show one with the most lost answers. Break ties by greatest combined improvement, then lowest starting topic list and added code in lexical order. If no such edits exist, report that first and show the same selection among combined improvements, if any. Include a loss-free comparison with the same three gains if one exists, preferring the same addition, then lexical order. These comparisons share inputs and cannot estimate risks in live traffic.

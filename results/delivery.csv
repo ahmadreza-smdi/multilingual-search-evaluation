@@ -1,0 +1,145 @@
+case,language,question,expected,before,after,outcome,target_page,first_page,new_page,first_score,new_score
+en-1-1A,en,The machine swallowed my card,1A,1A,1A,kept,Card retained by an ATM,Card retained by an ATM,Card retained by an ATM,0.96727460,0.96727460
+en-1-1B,en,The machine swallowed my money,1B,1A,1A,still_missed,Cash retained by an ATM,Card retained by an ATM,Card retained by an ATM,0.75579472,0.75579472
+en-1-2A,en,The pictures show a different apartment,2A,2B,2B,still_missed,Listing photos show the wrong property,Listing photos are out of date,Listing photos are out of date,0.48342372,0.48342372
+en-1-2B,en,The pictures show the apartment before the renovation,2B,2B,2B,kept,Listing photos are out of date,Listing photos are out of date,Listing photos are out of date,0.49221157,0.49221157
+en-1-3A,en,Please fix the square footage in my ad,3A,3A,3A,kept,Correcting the floor area in a property listing,Correcting the floor area in a property listing,Correcting the floor area in a property listing,0.39668068,0.39668068
+en-1-3B,en,Please fix the storey in my ad,3B,3A,3A,still_missed,Correcting the floor number in a property listing,Correcting the floor area in a property listing,Correcting the floor area in a property listing,0.48920602,0.48920602
+en-1-4A,en,I want to cancel the apartment visit,4A,4A,4A,kept,Cancel a property viewing,Cancel a property viewing,Cancel a property viewing,0.53679834,0.53679834
+en-1-4B,en,I want to postpone the apartment visit,4B,4B,4B,kept,Reschedule a property viewing,Reschedule a property viewing,Reschedule a property viewing,0.42500563,0.42500563
+en-1-5A,en,Can I change where my taxi collects me?,5A,5A,5A,kept,Change the pickup location for a ride,Change the pickup location for a ride,Change the pickup location for a ride,0.67156017,0.67156017
+en-1-5B,en,Can I change where my taxi takes me?,5B,5A,5A,still_missed,Change the drop-off location for a ride,Change the pickup location for a ride,Change the pickup location for a ride,0.69406937,0.69406937
+en-1-6A,en,My order came but the cup wasn't there,6A,6A,6A,kept,Order arrived with a missing item,Order arrived with a missing item,Order arrived with a missing item,0.65889512,0.65889512
+en-1-6B,en,My order came but the cup was cracked,6B,6A,6B,fixed,Order arrived with a damaged item,Order arrived with a missing item,Order arrived with a damaged item,0.62046536,0.64701784
+en-1-7A,en,I can hear everyone but they can't hear me,7A,7B,7B,still_missed,Microphone problems during a meeting,Speaker problems during a meeting,Speaker problems during a meeting,0.59967588,0.59967588
+en-1-7B,en,Everyone can hear me but I can't hear them,7B,7B,7B,kept,Speaker problems during a meeting,Speaker problems during a meeting,Speaker problems during a meeting,0.59983078,0.59983078
+en-1-8A,en,How do I show subtitles?,8A,8A,8A,kept,Enable subtitles during playback,Enable subtitles during playback,Enable subtitles during playback,0.89148867,0.89148867
+en-1-8B,en,How do I hide subtitles?,8B,8B,8B,kept,Disable subtitles during playback,Disable subtitles during playback,Disable subtitles during playback,0.87802375,0.87802375
+en-2-1A,en,I left the cashpoint without my bank card because it wouldn't come out,1A,1A,1A,kept,Card retained by an ATM,Card retained by an ATM,Card retained by an ATM,0.59401020,0.59401020
+en-2-1B,en,The notes went back inside before I could take them,1B,1A,1A,still_missed,Cash retained by an ATM,Card retained by an ATM,Card retained by an ATM,0.37936452,0.37936452
+en-2-2A,en,I'm selling unit 7 but you've put up images of unit 9,2A,2A,2A,kept,Listing photos show the wrong property,Listing photos show the wrong property,Listing photos show the wrong property,0.35172948,0.35172948
+en-2-2B,en,That's our place but the photos are ten years old,2B,2B,2B,kept,Listing photos are out of date,Listing photos are out of date,Listing photos are out of date,0.47610282,0.47610282
+en-2-3A,en,This studio is 40 square metres and the page says 60,3A,3A,3A,kept,Correcting the floor area in a property listing,Correcting the floor area in a property listing,Correcting the floor area in a property listing,0.35389349,0.35389349
+en-2-3B,en,This studio is on level four and the page says six,3B,3B,3B,kept,Correcting the floor number in a property listing,Correcting the floor number in a property listing,Correcting the floor number in a property listing,0.31420094,0.31420094
+en-2-4A,en,I'm no longer interested in seeing that house so take me off the list,4A,4A,4A,kept,Cancel a property viewing,Cancel a property viewing,Cancel a property viewing,0.39323262,0.39323262
+en-2-4B,en,Can we see that house on Saturday instead of Sunday?,4B,4B,4B,kept,Reschedule a property viewing,Reschedule a property viewing,Reschedule a property viewing,0.31215102,0.31215102
+en-2-5A,en,I'll be waiting at the west gate instead of the east one for my ride,5A,5A,5A,kept,Change the pickup location for a ride,Change the pickup location for a ride,Change the pickup location for a ride,0.51132990,0.51132990
+en-2-5B,en,I need the ride to end at the west gate instead of the east one,5B,5B,5B,kept,Change the drop-off location for a ride,Change the drop-off location for a ride,Change the drop-off location for a ride,0.56674804,0.56674804
+en-2-6A,en,I ordered two plates and only one was delivered,6A,6A,6A,kept,Order arrived with a missing item,Order arrived with a missing item,Order arrived with a missing item,0.54347048,0.54347048
+en-2-6B,en,I ordered two plates and one arrived in pieces,6B,6A,6A,still_missed,Order arrived with a damaged item,Order arrived with a missing item,Order arrived with a missing item,0.47137991,0.47137991
+en-2-7A,en,When I talk in a meeting my input meter stays flat,7A,7B,7B,still_missed,Microphone problems during a meeting,Speaker problems during a meeting,Speaker problems during a meeting,0.59340357,0.59340357
+en-2-7B,en,When others talk in a meeting nothing comes out of my speakers,7B,7B,7B,kept,Speaker problems during a meeting,Speaker problems during a meeting,Speaker problems during a meeting,0.75052361,0.75052361
+en-2-8A,en,I'd like to see the dialogue written under the video,8A,8A,8A,kept,Enable subtitles during playback,Enable subtitles during playback,Enable subtitles during playback,0.34583563,0.34583563
+en-2-8B,en,I'd like to get rid of the dialogue written under the video,8B,8B,8B,kept,Disable subtitles during playback,Disable subtitles during playback,Disable subtitles during playback,0.43929762,0.43929762
+en-3-1A,en,The ATM never gave my debit card back,1A,1A,1A,kept,Card retained by an ATM,Card retained by an ATM,Card retained by an ATM,0.61928424,0.61928424
+en-3-1B,en,The ATM took the bills back in,1B,1B,1B,kept,Cash retained by an ATM,Cash retained by an ATM,Cash retained by an ATM,0.68217439,0.68217439
+en-3-2A,en,The building in my ad belongs to the neighbours,2A,3A,3A,still_missed,Listing photos show the wrong property,Correcting the floor area in a property listing,Correcting the floor area in a property listing,0.44784408,0.44784408
+en-3-2B,en,Our listing still shows the old kitchen we replaced last summer,2B,2B,2B,kept,Listing photos are out of date,Listing photos are out of date,Listing photos are out of date,0.34500605,0.34500605
+en-3-3A,en,Where do I update how big my apartment is on the site?,3A,3B,3B,still_missed,Correcting the floor area in a property listing,Correcting the floor number in a property listing,Correcting the floor number in a property listing,0.42247438,0.42247438
+en-3-3B,en,Where do I update which floor my apartment is on?,3B,3A,3A,still_missed,Correcting the floor number in a property listing,Correcting the floor area in a property listing,Correcting the floor area in a property listing,0.61833203,0.61833203
+en-3-4A,en,Please remove my booking to view the villa,4A,5B,5B,still_missed,Cancel a property viewing,Change the drop-off location for a ride,Change the drop-off location for a ride,0.44028548,0.44028548
+en-3-4B,en,Please give me a later slot to view the villa,4B,4B,4B,kept,Reschedule a property viewing,Reschedule a property viewing,Reschedule a property viewing,0.29790010,0.29790010
+en-3-5A,en,The start pin on my trip is wrong,5A,6A,6A,still_missed,Change the pickup location for a ride,Order arrived with a missing item,Order arrived with a missing item,0.34512704,0.34512704
+en-3-5B,en,The end pin on my trip is wrong,5B,1A,1A,still_missed,Change the drop-off location for a ride,Card retained by an ATM,Card retained by an ATM,0.39379076,0.39379076
+en-3-6A,en,The parcel has the lamp but no shade,6A,6A,6A,kept,Order arrived with a missing item,Order arrived with a missing item,Order arrived with a missing item,0.43521340,0.43521340
+en-3-6B,en,The parcel has the lamp but the shade is torn,6B,6B,6B,kept,Order arrived with a damaged item,Order arrived with a damaged item,Order arrived with a damaged item,0.44226661,0.44226661
+en-3-7A,en,My voice doesn't reach the other people in the video chat,7A,7A,7A,kept,Microphone problems during a meeting,Microphone problems during a meeting,Microphone problems during a meeting,0.57584764,0.57584764
+en-3-7B,en,Other people's voices don't reach me in the video chat,7B,7A,7A,still_missed,Speaker problems during a meeting,Microphone problems during a meeting,Microphone problems during a meeting,0.53057290,0.53057290
+en-3-8A,en,Where do I switch on the text at the bottom of a film?,8A,8A,8A,kept,Enable subtitles during playback,Enable subtitles during playback,Enable subtitles during playback,0.33541947,0.33541947
+en-3-8B,en,Where do I switch off the text at the bottom of a film?,8B,8A,8A,still_missed,Disable subtitles during playback,Enable subtitles during playback,Enable subtitles during playback,0.32596904,0.32596904
+fa-1-1A,fa,دستگاه کارتم رو قورت داد,1A,1A,1A,kept,ضبط کارت در خودپرداز,ضبط کارت در خودپرداز,ضبط کارت در خودپرداز,0.87106325,0.87106325
+fa-1-1B,fa,دستگاه پولم رو قورت داد,1B,1A,1A,still_missed,ضبط وجه نقد در خودپرداز,ضبط کارت در خودپرداز,ضبط کارت در خودپرداز,0.70613560,0.70613560
+fa-1-2A,fa,عکس‌ها یه آپارتمان دیگه رو نشون می‌دن,2A,2B,2B,still_missed,عکس‌های آگهی مربوط به ملک دیگری است,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,0.56539537,0.56539537
+fa-1-2B,fa,عکس‌ها آپارتمان رو قبل از بازسازی نشون می‌دن,2B,2B,2B,kept,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,0.66719217,0.66719217
+fa-1-3A,fa,لطفاً متراژ آگهی منو درست کنید,3A,3B,3B,still_missed,اصلاح متراژ ملک در آگهی,اصلاح شمارهٔ طبقه در آگهی ملک,اصلاح شمارهٔ طبقه در آگهی ملک,0.66290824,0.66290824
+fa-1-3B,fa,لطفاً طبقهٔ آگهی منو درست کنید,3B,3B,3B,kept,اصلاح شمارهٔ طبقه در آگهی ملک,اصلاح شمارهٔ طبقه در آگهی ملک,اصلاح شمارهٔ طبقه در آگهی ملک,0.63783530,0.63783530
+fa-1-4A,fa,می‌خوام بازدید آپارتمان رو لغو کنم,4A,4B,4B,still_missed,لغو بازدید از ملک,تغییر زمان بازدید از ملک,تغییر زمان بازدید از ملک,0.47082745,0.47082745
+fa-1-4B,fa,می‌خوام بازدید آپارتمان رو عقب بندازم,4B,4B,4B,kept,تغییر زمان بازدید از ملک,تغییر زمان بازدید از ملک,تغییر زمان بازدید از ملک,0.42722796,0.42722796
+fa-1-5A,fa,می‌تونم جایی رو که تاکسی دنبالم میاد عوض کنم؟,5A,5A,5A,kept,تغییر مبدأ سفر,تغییر مبدأ سفر,تغییر مبدأ سفر,0.58669106,0.58669106
+fa-1-5B,fa,می‌تونم جایی رو که تاکسی منو می‌بره عوض کنم؟,5B,5A,5A,still_missed,تغییر مقصد سفر,تغییر مبدأ سفر,تغییر مبدأ سفر,0.62493443,0.62493443
+fa-1-6A,fa,سفارشم اومد ولی فنجون توش نبود,6A,6A,6A,kept,کسری کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,0.66955775,0.66955775
+fa-1-6B,fa,سفارشم اومد ولی فنجون ترک خورده بود,6B,6A,6A,still_missed,آسیب‌دیدگی کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,0.59062995,0.59062995
+fa-1-7A,fa,من صدای همه رو دارم ولی اونا صدای منو ندارن,7A,7B,7B,still_missed,اشکال میکروفون در جلسه,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,0.50817474,0.50817474
+fa-1-7B,fa,همه صدای منو دارن ولی من صدای اونا رو ندارم,7B,7B,7B,kept,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,0.49167591,0.49167591
+fa-1-8A,fa,چطوری زیرنویس رو نشون بدم؟,8A,8A,8A,kept,فعال کردن زیرنویس هنگام پخش,فعال کردن زیرنویس هنگام پخش,فعال کردن زیرنویس هنگام پخش,0.53084482,0.53084482
+fa-1-8B,fa,چطوری زیرنویس رو مخفی کنم؟,8B,8B,8B,kept,غیرفعال کردن زیرنویس هنگام پخش,غیرفعال کردن زیرنویس هنگام پخش,غیرفعال کردن زیرنویس هنگام پخش,0.59990454,0.59990454
+fa-2-1A,fa,کارتم توی عابربانک موند و بیرون نیومد,1A,5A,5A,still_missed,ضبط کارت در خودپرداز,تغییر مبدأ سفر,تغییر مبدأ سفر,0.38662123,0.38662123
+fa-2-1B,fa,تا خواستم اسکناس‌ها رو بردارم دوباره رفتن توی عابربانک,1B,5A,5A,still_missed,ضبط وجه نقد در خودپرداز,تغییر مبدأ سفر,تغییر مبدأ سفر,0.59628659,0.59628659
+fa-2-2A,fa,من واحد ۷ رو برای فروش گذاشتم ولی عکس واحد ۹ رو زدید,2A,3A,3A,still_missed,عکس‌های آگهی مربوط به ملک دیگری است,اصلاح متراژ ملک در آگهی,اصلاح متراژ ملک در آگهی,0.41128016,0.41128016
+fa-2-2B,fa,اونجا خونهٔ ماست ولی عکس‌ها مال ده سال پیشه,2B,2B,2B,kept,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,0.60771368,0.60771368
+fa-2-3A,fa,این سوئیت ۴۰ متره ولی توی صفحه نوشته ۶۰ متر,3A,3A,3A,kept,اصلاح متراژ ملک در آگهی,اصلاح متراژ ملک در آگهی,اصلاح متراژ ملک در آگهی,0.29077865,0.29077865
+fa-2-3B,fa,این سوئیت طبقهٔ چهارمه ولی توی صفحه نوشته ششم,3B,3A,3A,still_missed,اصلاح شمارهٔ طبقه در آگهی ملک,اصلاح متراژ ملک در آگهی,اصلاح متراژ ملک در آگهی,0.34883519,0.34883519
+fa-2-4A,fa,دیگه نمی‌خوام اون خونه رو ببینم، اسممو از فهرست بازدید بردارید,4A,2B,2B,still_missed,لغو بازدید از ملک,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,0.52167289,0.52167289
+fa-2-4B,fa,می‌شه اون خونه رو به جای یکشنبه شنبه ببینیم؟,4B,4B,4B,kept,تغییر زمان بازدید از ملک,تغییر زمان بازدید از ملک,تغییر زمان بازدید از ملک,0.58418771,0.58418771
+fa-2-5A,fa,برای سوار شدن به ماشین به جای در شرقی دم در غربی منتظرم,5A,5A,5A,kept,تغییر مبدأ سفر,تغییر مبدأ سفر,تغییر مبدأ سفر,0.54883117,0.54883117
+fa-2-5B,fa,می‌خوام آخر سفر به جای در شرقی دم در غربی پیاده شم,5B,5B,5B,kept,تغییر مقصد سفر,تغییر مقصد سفر,تغییر مقصد سفر,0.54519018,0.54519018
+fa-2-6A,fa,دو تا بشقاب سفارش دادم فقط یکی رسید,6A,6A,6A,kept,کسری کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,0.43192206,0.43192206
+fa-2-6B,fa,دو تا بشقاب سفارش دادم یکی تیکه‌تیکه رسید,6B,6A,6A,still_missed,آسیب‌دیدگی کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,0.46663772,0.46663772
+fa-2-7A,fa,توی جلسه حرف می‌زنم ولی نشانگر صدای ورودی تکون نمی‌خوره,7A,7B,7B,still_missed,اشکال میکروفون در جلسه,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,0.70619874,0.70619874
+fa-2-7B,fa,توی جلسه بقیه حرف می‌زنن ولی از بلندگوهای من صدایی درنمیاد,7B,7B,7B,kept,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,0.75614402,0.75614402
+fa-2-8A,fa,می‌خوام حرف‌ها رو پایین ویدیو به شکل نوشته ببینم,8A,8A,8A,kept,فعال کردن زیرنویس هنگام پخش,فعال کردن زیرنویس هنگام پخش,فعال کردن زیرنویس هنگام پخش,0.52272579,0.52272579
+fa-2-8B,fa,می‌خوام نوشته‌های دیالوگ پایین ویدیو رو بردارم,8B,8A,8A,still_missed,غیرفعال کردن زیرنویس هنگام پخش,فعال کردن زیرنویس هنگام پخش,فعال کردن زیرنویس هنگام پخش,0.53792136,0.53792136
+fa-3-1A,fa,خودپرداز کارت بانکیمو پس نداد,1A,1A,1A,kept,ضبط کارت در خودپرداز,ضبط کارت در خودپرداز,ضبط کارت در خودپرداز,0.60664258,0.60664258
+fa-3-1B,fa,خودپرداز اسکناس‌ها رو کشید داخل,1B,1B,1B,kept,ضبط وجه نقد در خودپرداز,ضبط وجه نقد در خودپرداز,ضبط وجه نقد در خودپرداز,0.41078898,0.41078898
+fa-3-2A,fa,ساختمونی که تو عکس آگهی منه مال همسایه‌هاست,2A,2B,2B,still_missed,عکس‌های آگهی مربوط به ملک دیگری است,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,0.56565915,0.56565915
+fa-3-2B,fa,توی آگهی هنوز آشپزخونه‌ای رو می‌بینم که تابستون قبلی عوض کردیم,2B,2B,2B,kept,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,0.46891030,0.46891030
+fa-3-3A,fa,کجای سایت می‌تونم مساحت آپارتمانمو تغییر بدم؟,3A,2B,2B,still_missed,اصلاح متراژ ملک در آگهی,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,0.41796281,0.41796281
+fa-3-3B,fa,کجای سایت می‌تونم شماره طبقهٔ آپارتمانمو تغییر بدم؟,3B,2B,2B,still_missed,اصلاح شمارهٔ طبقه در آگهی ملک,عکس‌های آگهی قدیمی است,عکس‌های آگهی قدیمی است,0.41243067,0.41243067
+fa-3-4A,fa,لطفاً وقت بازدید ویلا رو حذف کنید,4A,4A,4A,kept,لغو بازدید از ملک,لغو بازدید از ملک,لغو بازدید از ملک,0.47306483,0.47306483
+fa-3-4B,fa,لطفاً برای بازدید ویلا یه وقت دیرتر بدین,4B,4B,4B,kept,تغییر زمان بازدید از ملک,تغییر زمان بازدید از ملک,تغییر زمان بازدید از ملک,0.51819693,0.51819693
+fa-3-5A,fa,نقطهٔ شروع سفرم روی نقشه اشتباهه,5A,5B,5B,still_missed,تغییر مبدأ سفر,تغییر مقصد سفر,تغییر مقصد سفر,0.58502066,0.58502066
+fa-3-5B,fa,نقطهٔ پایان سفرم روی نقشه اشتباهه,5B,5B,5B,kept,تغییر مقصد سفر,تغییر مقصد سفر,تغییر مقصد سفر,0.59506761,0.59506761
+fa-3-6A,fa,بسته رسید، پایهٔ آباژور هست ولی کلاهکش نیست,6A,6A,6A,kept,کسری کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,کسری کالا در سفارش تحویل‌شده,0.46252666,0.46252666
+fa-3-6B,fa,بسته رسید، پایهٔ آباژور هست ولی کلاهکش پاره شده,6B,3A,6B,fixed,آسیب‌دیدگی کالا در سفارش تحویل‌شده,اصلاح متراژ ملک در آگهی,آسیب‌دیدگی کالا در سفارش تحویل‌شده,0.54709518,0.66099130
+fa-3-7A,fa,توی تماس تصویری صدای من به بقیه نمی‌رسه,7A,7B,7B,still_missed,اشکال میکروفون در جلسه,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,0.62298796,0.62298796
+fa-3-7B,fa,توی تماس تصویری صدای بقیه به من نمی‌رسه,7B,7B,7B,kept,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,اشکال بلندگو در جلسه,0.58153332,0.58153332
+fa-3-8A,fa,از کجا متن پایین فیلم رو فعال کنم؟,8A,8A,8A,kept,فعال کردن زیرنویس هنگام پخش,فعال کردن زیرنویس هنگام پخش,فعال کردن زیرنویس هنگام پخش,0.43044074,0.43044074
+fa-3-8B,fa,از کجا متن پایین فیلم رو غیرفعال کنم؟,8B,8B,8B,kept,غیرفعال کردن زیرنویس هنگام پخش,غیرفعال کردن زیرنویس هنگام پخش,غیرفعال کردن زیرنویس هنگام پخش,0.48438963,0.48438963
+ar-1-1A,ar,سحب الجهاز بطاقتي ولم يعدها,1A,1A,1A,kept,احتجاز البطاقة في الصراف الآلي,احتجاز البطاقة في الصراف الآلي,احتجاز البطاقة في الصراف الآلي,0.88484207,0.88484207
+ar-1-1B,ar,سحب الجهاز نقودي ولم يعدها,1B,1A,1A,still_missed,احتجاز النقود في الصراف الآلي,احتجاز البطاقة في الصراف الآلي,احتجاز البطاقة في الصراف الآلي,0.63611856,0.63611856
+ar-1-2A,ar,الصور تعرض شقة مختلفة,2A,2B,2B,still_missed,صور الإعلان تخص عقارًا آخر,صور الإعلان قديمة,صور الإعلان قديمة,0.80794444,0.80794444
+ar-1-2B,ar,الصور تعرض الشقة قبل التجديد,2B,2B,2B,kept,صور الإعلان قديمة,صور الإعلان قديمة,صور الإعلان قديمة,0.79737310,0.79737310
+ar-1-3A,ar,صححوا عدد الأمتار المربعة في إعلاني لو سمحتم,3A,3B,3B,still_missed,تصحيح مساحة العقار في الإعلان,تصحيح رقم الطابق في إعلان العقار,تصحيح رقم الطابق في إعلان العقار,0.52928680,0.52928680
+ar-1-3B,ar,صححوا الطابق في إعلاني لو سمحتم,3B,3B,3B,kept,تصحيح رقم الطابق في إعلان العقار,تصحيح رقم الطابق في إعلان العقار,تصحيح رقم الطابق في إعلان العقار,0.64149387,0.64149387
+ar-1-4A,ar,أريد إلغاء زيارة الشقة,4A,4B,4B,still_missed,إلغاء موعد معاينة العقار,تغيير موعد معاينة العقار,تغيير موعد معاينة العقار,0.65569622,0.65569622
+ar-1-4B,ar,أريد تأجيل زيارة الشقة,4B,4B,4B,kept,تغيير موعد معاينة العقار,تغيير موعد معاينة العقار,تغيير موعد معاينة العقار,0.69715485,0.69715485
+ar-1-5A,ar,هل أقدر أغيّر المكان اللي تاخذني منه سيارة الأجرة؟,5A,5A,5A,kept,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.67711081,0.67711081
+ar-1-5B,ar,هل أقدر أغيّر المكان اللي توديني له سيارة الأجرة؟,5B,5A,5A,still_missed,تغيير وجهة الرحلة,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.55531366,0.55531366
+ar-1-6A,ar,وصل طلبي لكن الفنجان ما كان فيه,6A,5A,5A,still_missed,منتج ناقص في الطلب المستلم,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.51222312,0.51222312
+ar-1-6B,ar,وصل طلبي لكن الفنجان فيه شرخ,6B,5A,5A,still_missed,منتج تالف في الطلب المستلم,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.59592414,0.59592414
+ar-1-7A,ar,أسمع الجميع لكنهم لا يسمعونني,7A,7B,7B,still_missed,مشكلة في الميكروفون أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,0.57687664,0.57687664
+ar-1-7B,ar,الجميع يسمعونني لكنني لا أسمعهم,7B,7B,7B,kept,مشكلة في مكبر الصوت أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,0.58352423,0.58352423
+ar-1-8A,ar,كيف أُظهر الترجمة النصية؟,8A,8A,8A,kept,تشغيل الترجمة النصية أثناء العرض,تشغيل الترجمة النصية أثناء العرض,تشغيل الترجمة النصية أثناء العرض,0.86541823,0.86541823
+ar-1-8B,ar,كيف أُخفي الترجمة النصية؟,8B,8B,8B,kept,إيقاف الترجمة النصية أثناء العرض,إيقاف الترجمة النصية أثناء العرض,إيقاف الترجمة النصية أثناء العرض,0.78702258,0.78702258
+ar-2-1A,ar,غادرت الصراف وبطاقتي ما زالت عالقة فيه,1A,1A,1A,kept,احتجاز البطاقة في الصراف الآلي,احتجاز البطاقة في الصراف الآلي,احتجاز البطاقة في الصراف الآلي,0.73765035,0.73765035
+ar-2-1B,ar,أعاد الصراف سحب الأوراق النقدية قبل أن آخذها,1B,1B,1B,kept,احتجاز النقود في الصراف الآلي,احتجاز النقود في الصراف الآلي,احتجاز النقود في الصراف الآلي,0.62594840,0.62594840
+ar-2-2A,ar,أبيع الوحدة ٧ لكنكم عرضتم صور الوحدة ٩,2A,2A,2A,kept,صور الإعلان تخص عقارًا آخر,صور الإعلان تخص عقارًا آخر,صور الإعلان تخص عقارًا آخر,0.42761431,0.42761431
+ar-2-2B,ar,هذا بيتنا فعلًا لكن الصور عمرها عشر سنوات,2B,2B,2B,kept,صور الإعلان قديمة,صور الإعلان قديمة,صور الإعلان قديمة,0.64995659,0.64995659
+ar-2-3A,ar,مساحة الاستوديو ٤٠ مترًا مربعًا والموقع يقول ٦٠,3A,3A,3A,kept,تصحيح مساحة العقار في الإعلان,تصحيح مساحة العقار في الإعلان,تصحيح مساحة العقار في الإعلان,0.34592745,0.34592745
+ar-2-3B,ar,الاستوديو في الطابق الرابع والموقع يقول السادس,3B,3B,3B,kept,تصحيح رقم الطابق في إعلان العقار,تصحيح رقم الطابق في إعلان العقار,تصحيح رقم الطابق في إعلان العقار,0.56115393,0.56115393
+ar-2-4A,ar,لم أعد أرغب في رؤية المنزل فاحذفوا اسمي من قائمة الزيارات,4A,4B,4B,still_missed,إلغاء موعد معاينة العقار,تغيير موعد معاينة العقار,تغيير موعد معاينة العقار,0.46337478,0.46337478
+ar-2-4B,ar,هل نقدر نشوف البيت يوم السبت بدل الأحد؟,4B,4B,4B,kept,تغيير موعد معاينة العقار,تغيير موعد معاينة العقار,تغيير موعد معاينة العقار,0.52094469,0.52094469
+ar-2-5A,ar,سأنتظر السيارة عند البوابة الغربية بدل الشرقية,5A,5A,5A,kept,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.51483355,0.51483355
+ar-2-5B,ar,أريد أن تنتهي الرحلة عند البوابة الغربية بدل الشرقية,5B,5A,5A,still_missed,تغيير وجهة الرحلة,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.50669745,0.50669745
+ar-2-6A,ar,طلبت صحنين لكن وصلني واحد فقط,6A,5A,5A,still_missed,منتج ناقص في الطلب المستلم,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.48843375,0.48843375
+ar-2-6B,ar,طلبت صحنين ووصل أحدهما قطعًا,6B,5A,5A,still_missed,منتج تالف في الطلب المستلم,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.54703876,0.54703876
+ar-2-7A,ar,أتكلم في الاجتماع لكن مؤشر الصوت الوارد من الميكروفون لا يتحرك,7A,7A,7A,kept,مشكلة في الميكروفون أثناء الاجتماع,مشكلة في الميكروفون أثناء الاجتماع,مشكلة في الميكروفون أثناء الاجتماع,0.86193128,0.86193128
+ar-2-7B,ar,يتحدث الآخرون في الاجتماع لكن لا يخرج صوت من السماعات عندي,7B,7B,7B,kept,مشكلة في مكبر الصوت أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,0.71141608,0.71141608
+ar-2-8A,ar,أريد أن يظهر الحوار مكتوبًا أسفل الفيديو,8A,2A,2A,still_missed,تشغيل الترجمة النصية أثناء العرض,صور الإعلان تخص عقارًا آخر,صور الإعلان تخص عقارًا آخر,0.46896270,0.46896270
+ar-2-8B,ar,أريد إزالة الحوار المكتوب أسفل الفيديو,8B,8B,8B,kept,إيقاف الترجمة النصية أثناء العرض,إيقاف الترجمة النصية أثناء العرض,إيقاف الترجمة النصية أثناء العرض,0.49361307,0.49361307
+ar-3-1A,ar,الصراف ما رجّع لي بطاقة البنك,1A,1A,1A,kept,احتجاز البطاقة في الصراف الآلي,احتجاز البطاقة في الصراف الآلي,احتجاز البطاقة في الصراف الآلي,0.68264693,0.68264693
+ar-3-1B,ar,الصراف رجع وسحب الفلوس لجوا,1B,5A,5A,still_missed,احتجاز النقود في الصراف الآلي,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.48753428,0.48753428
+ar-3-2A,ar,المبنى الظاهر في صور إعلاني يخص الجيران,2A,2A,2A,kept,صور الإعلان تخص عقارًا آخر,صور الإعلان تخص عقارًا آخر,صور الإعلان تخص عقارًا آخر,0.65064377,0.65064377
+ar-3-2B,ar,ما زال الإعلان يُظهر المطبخ القديم الذي استبدلناه الصيف الماضي,2B,2B,2B,kept,صور الإعلان قديمة,صور الإعلان قديمة,صور الإعلان قديمة,0.48092051,0.48092051
+ar-3-3A,ar,أين أعدّل مساحة شقتي على الموقع؟,3A,3A,3A,kept,تصحيح مساحة العقار في الإعلان,تصحيح مساحة العقار في الإعلان,تصحيح مساحة العقار في الإعلان,0.67293244,0.67293244
+ar-3-3B,ar,أين أعدّل رقم الطابق الذي تقع فيه شقتي؟,3B,3B,3B,kept,تصحيح رقم الطابق في إعلان العقار,تصحيح رقم الطابق في إعلان العقار,تصحيح رقم الطابق في إعلان العقار,0.69797801,0.69797801
+ar-3-4A,ar,احذفوا حجز معاينة الفيلا من فضلكم,4A,4A,4A,kept,إلغاء موعد معاينة العقار,إلغاء موعد معاينة العقار,إلغاء موعد معاينة العقار,0.62688962,0.62688962
+ar-3-4B,ar,أعطوني موعدًا متأخرًا لمعاينة الفيلا من فضلكم,4B,4A,4A,still_missed,تغيير موعد معاينة العقار,إلغاء موعد معاينة العقار,إلغاء موعد معاينة العقار,0.61928409,0.61928409
+ar-3-5A,ar,علامة بداية الرحلة على الخريطة في المكان الخطأ,5A,5A,5A,kept,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.67253005,0.67253005
+ar-3-5B,ar,علامة نهاية الرحلة على الخريطة في المكان الخطأ,5B,5A,5A,still_missed,تغيير وجهة الرحلة,تغيير نقطة انطلاق الرحلة,تغيير نقطة انطلاق الرحلة,0.60283194,0.60283194
+ar-3-6A,ar,وصلت قاعدة المصباح في الطرد من دون الغطاء,6A,6A,6A,kept,منتج ناقص في الطلب المستلم,منتج ناقص في الطلب المستلم,منتج ناقص في الطلب المستلم,0.41748294,0.41748294
+ar-3-6B,ar,وصلت قاعدة المصباح في الطرد لكن الغطاء ممزق,6B,6A,6B,fixed,منتج تالف في الطلب المستلم,منتج ناقص في الطلب المستلم,منتج تالف في الطلب المستلم,0.42226670,0.59921731
+ar-3-7A,ar,صوتي لا يصل للآخرين في مكالمة الفيديو,7A,7B,7B,still_missed,مشكلة في الميكروفون أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,0.56207930,0.56207930
+ar-3-7B,ar,أصوات الآخرين لا تصلني في مكالمة الفيديو,7B,7B,7B,kept,مشكلة في مكبر الصوت أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,مشكلة في مكبر الصوت أثناء الاجتماع,0.55287038,0.55287038
+ar-3-8A,ar,من أين أفعّل النص أسفل الفيلم؟,8A,8A,8A,kept,تشغيل الترجمة النصية أثناء العرض,تشغيل الترجمة النصية أثناء العرض,تشغيل الترجمة النصية أثناء العرض,0.40714236,0.40714236
+ar-3-8B,ar,من أين أعطّل النص أسفل الفيلم؟,8B,2B,2B,still_missed,إيقاف الترجمة النصية أثناء العرض,صور الإعلان قديمة,صور الإعلان قديمة,0.39571484,0.39571484

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the study version and identify the example and wording version used."
+title: "Multilingual search evaluation for a help centre"
+version: "1.0.0"
+date-released: 2026-12-21
+type: software
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+abstract: "A reproducible comparison of 2,608 changes to a fictional help centre in English, Persian and Arabic. Includes an offline search regression checker, 144 held-out questions and 133 follow-up trials."
+keywords:
+  - semantic search
+  - multilingual retrieval
+  - search evaluation
+  - business AI
+  - regression testing
+repository-code: "https://github.com/ahmadreza-smdi/multilingual-search-evaluation"
+url: "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0"

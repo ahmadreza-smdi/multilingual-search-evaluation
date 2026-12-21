@@ -1,0 +1,65 @@
+id	version	en	fa	ar
+1A	0	the machine ate my card	دستگاه کارتم رو خورد	ابتلع الجهاز بطاقتي
+1B	0	the machine ate my cash	دستگاه پولم رو خورد	ابتلع الجهاز نقودي
+1A	1	The machine swallowed my card	دستگاه کارتم رو قورت داد	سحب الجهاز بطاقتي ولم يعدها
+1B	1	The machine swallowed my money	دستگاه پولم رو قورت داد	سحب الجهاز نقودي ولم يعدها
+1A	2	I left the cashpoint without my bank card because it wouldn't come out	کارتم توی عابربانک موند و بیرون نیومد	غادرت الصراف وبطاقتي ما زالت عالقة فيه
+1B	2	The notes went back inside before I could take them	تا خواستم اسکناس‌ها رو بردارم دوباره رفتن توی عابربانک	أعاد الصراف سحب الأوراق النقدية قبل أن آخذها
+1A	3	The ATM never gave my debit card back	خودپرداز کارت بانکیمو پس نداد	الصراف ما رجّع لي بطاقة البنك
+1B	3	The ATM took the bills back in	خودپرداز اسکناس‌ها رو کشید داخل	الصراف رجع وسحب الفلوس لجوا
+2A	0	These photos are of another flat	این عکسا مال یه خونه دیگه‌ست	هذه الصور لشقة ثانية
+2B	0	These photos are of the flat years ago	این عکسا مال چند سال پیش همین خونه‌ست	هذه الصور لنفس الشقة قبل سنوات
+2A	1	The pictures show a different apartment	عکس‌ها یه آپارتمان دیگه رو نشون می‌دن	الصور تعرض شقة مختلفة
+2B	1	The pictures show the apartment before the renovation	عکس‌ها آپارتمان رو قبل از بازسازی نشون می‌دن	الصور تعرض الشقة قبل التجديد
+2A	2	I'm selling unit 7 but you've put up images of unit 9	من واحد ۷ رو برای فروش گذاشتم ولی عکس واحد ۹ رو زدید	أبيع الوحدة ٧ لكنكم عرضتم صور الوحدة ٩
+2B	2	That's our place but the photos are ten years old	اونجا خونهٔ ماست ولی عکس‌ها مال ده سال پیشه	هذا بيتنا فعلًا لكن الصور عمرها عشر سنوات
+2A	3	The building in my ad belongs to the neighbours	ساختمونی که تو عکس آگهی منه مال همسایه‌هاست	المبنى الظاهر في صور إعلاني يخص الجيران
+2B	3	Our listing still shows the old kitchen we replaced last summer	توی آگهی هنوز آشپزخونه‌ای رو می‌بینم که تابستون قبلی عوض کردیم	ما زال الإعلان يُظهر المطبخ القديم الذي استبدلناه الصيف الماضي
+3A	0	You got the size of the flat wrong	متراژ خونه رو اشتباه زدین	كتبتم مساحة الشقة غلط
+3B	0	You got the floor of the flat wrong	طبقهٔ خونه رو اشتباه زدین	كتبتم طابق الشقة غلط
+3A	1	Please fix the square footage in my ad	لطفاً متراژ آگهی منو درست کنید	صححوا عدد الأمتار المربعة في إعلاني لو سمحتم
+3B	1	Please fix the storey in my ad	لطفاً طبقهٔ آگهی منو درست کنید	صححوا الطابق في إعلاني لو سمحتم
+3A	2	This studio is 40 square metres and the page says 60	این سوئیت ۴۰ متره ولی توی صفحه نوشته ۶۰ متر	مساحة الاستوديو ٤٠ مترًا مربعًا والموقع يقول ٦٠
+3B	2	This studio is on level four and the page says six	این سوئیت طبقهٔ چهارمه ولی توی صفحه نوشته ششم	الاستوديو في الطابق الرابع والموقع يقول السادس
+3A	3	Where do I update how big my apartment is on the site?	کجای سایت می‌تونم مساحت آپارتمانمو تغییر بدم؟	أين أعدّل مساحة شقتي على الموقع؟
+3B	3	Where do I update which floor my apartment is on?	کجای سایت می‌تونم شماره طبقهٔ آپارتمانمو تغییر بدم؟	أين أعدّل رقم الطابق الذي تقع فيه شقتي؟
+4A	0	Call off the flat tour	بازدید خونه رو کنسل کن	ألغِ زيارة الشقة
+4B	0	Move the flat tour to Friday	بازدید خونه رو بنداز جمعه	انقل زيارة الشقة إلى الجمعة
+4A	1	I want to cancel the apartment visit	می‌خوام بازدید آپارتمان رو لغو کنم	أريد إلغاء زيارة الشقة
+4B	1	I want to postpone the apartment visit	می‌خوام بازدید آپارتمان رو عقب بندازم	أريد تأجيل زيارة الشقة
+4A	2	I'm no longer interested in seeing that house so take me off the list	دیگه نمی‌خوام اون خونه رو ببینم، اسممو از فهرست بازدید بردارید	لم أعد أرغب في رؤية المنزل فاحذفوا اسمي من قائمة الزيارات
+4B	2	Can we see that house on Saturday instead of Sunday?	می‌شه اون خونه رو به جای یکشنبه شنبه ببینیم؟	هل نقدر نشوف البيت يوم السبت بدل الأحد؟
+4A	3	Please remove my booking to view the villa	لطفاً وقت بازدید ویلا رو حذف کنید	احذفوا حجز معاينة الفيلا من فضلكم
+4B	3	Please give me a later slot to view the villa	لطفاً برای بازدید ویلا یه وقت دیرتر بدین	أعطوني موعدًا متأخرًا لمعاينة الفيلا من فضلكم
+5A	0	Get the driver to pick me up somewhere else	به راننده بگید از یه جای دیگه سوارم کنه	خلوا السائق يركّبني من مكان ثانٍ
+5B	0	Get the driver to drop me off somewhere else	به راننده بگید یه جای دیگه پیاده‌م کنه	خلوا السائق ينزّلني في مكان ثانٍ
+5A	1	Can I change where my taxi collects me?	می‌تونم جایی رو که تاکسی دنبالم میاد عوض کنم؟	هل أقدر أغيّر المكان اللي تاخذني منه سيارة الأجرة؟
+5B	1	Can I change where my taxi takes me?	می‌تونم جایی رو که تاکسی منو می‌بره عوض کنم؟	هل أقدر أغيّر المكان اللي توديني له سيارة الأجرة؟
+5A	2	I'll be waiting at the west gate instead of the east one for my ride	برای سوار شدن به ماشین به جای در شرقی دم در غربی منتظرم	سأنتظر السيارة عند البوابة الغربية بدل الشرقية
+5B	2	I need the ride to end at the west gate instead of the east one	می‌خوام آخر سفر به جای در شرقی دم در غربی پیاده شم	أريد أن تنتهي الرحلة عند البوابة الغربية بدل الشرقية
+5A	3	The start pin on my trip is wrong	نقطهٔ شروع سفرم روی نقشه اشتباهه	علامة بداية الرحلة على الخريطة في المكان الخطأ
+5B	3	The end pin on my trip is wrong	نقطهٔ پایان سفرم روی نقشه اشتباهه	علامة نهاية الرحلة على الخريطة في المكان الخطأ
+6A	0	My mug was missing from the box	لیوانم توی جعبه نبود	الكوْب غير موجود في الصندوق
+6B	0	My mug was broken in the box	لیوانم توی جعبه شکسته بود	الكوْب مكسور في الصندوق
+6A	1	My order came but the cup wasn't there	سفارشم اومد ولی فنجون توش نبود	وصل طلبي لكن الفنجان ما كان فيه
+6B	1	My order came but the cup was cracked	سفارشم اومد ولی فنجون ترک خورده بود	وصل طلبي لكن الفنجان فيه شرخ
+6A	2	I ordered two plates and only one was delivered	دو تا بشقاب سفارش دادم فقط یکی رسید	طلبت صحنين لكن وصلني واحد فقط
+6B	2	I ordered two plates and one arrived in pieces	دو تا بشقاب سفارش دادم یکی تیکه‌تیکه رسید	طلبت صحنين ووصل أحدهما قطعًا
+6A	3	The parcel has the lamp but no shade	بسته رسید، پایهٔ آباژور هست ولی کلاهکش نیست	وصلت قاعدة المصباح في الطرد من دون الغطاء
+6B	3	The parcel has the lamp but the shade is torn	بسته رسید، پایهٔ آباژور هست ولی کلاهکش پاره شده	وصلت قاعدة المصباح في الطرد لكن الغطاء ممزق
+7A	0	Nobody can hear me on the call	توی تماس کسی صدای منو نمی‌شنوه	لا أحد يسمعني في المكالمة
+7B	0	I can't hear anybody on the call	توی تماس صدای کسی رو نمی‌شنوم	لا أسمع أحدًا في المكالمة
+7A	1	I can hear everyone but they can't hear me	من صدای همه رو دارم ولی اونا صدای منو ندارن	أسمع الجميع لكنهم لا يسمعونني
+7B	1	Everyone can hear me but I can't hear them	همه صدای منو دارن ولی من صدای اونا رو ندارم	الجميع يسمعونني لكنني لا أسمعهم
+7A	2	When I talk in a meeting my input meter stays flat	توی جلسه حرف می‌زنم ولی نشانگر صدای ورودی تکون نمی‌خوره	أتكلم في الاجتماع لكن مؤشر الصوت الوارد من الميكروفون لا يتحرك
+7B	2	When others talk in a meeting nothing comes out of my speakers	توی جلسه بقیه حرف می‌زنن ولی از بلندگوهای من صدایی درنمیاد	يتحدث الآخرون في الاجتماع لكن لا يخرج صوت من السماعات عندي
+7A	3	My voice doesn't reach the other people in the video chat	توی تماس تصویری صدای من به بقیه نمی‌رسه	صوتي لا يصل للآخرين في مكالمة الفيديو
+7B	3	Other people's voices don't reach me in the video chat	توی تماس تصویری صدای بقیه به من نمی‌رسه	أصوات الآخرين لا تصلني في مكالمة الفيديو
+8A	0	Turn the captions on	زیرنویس رو روشن کن	شغّل الترجمة
+8B	0	Turn the captions off	زیرنویس رو خاموش کن	أوقف الترجمة
+8A	1	How do I show subtitles?	چطوری زیرنویس رو نشون بدم؟	كيف أُظهر الترجمة النصية؟
+8B	1	How do I hide subtitles?	چطوری زیرنویس رو مخفی کنم؟	كيف أُخفي الترجمة النصية؟
+8A	2	I'd like to see the dialogue written under the video	می‌خوام حرف‌ها رو پایین ویدیو به شکل نوشته ببینم	أريد أن يظهر الحوار مكتوبًا أسفل الفيديو
+8B	2	I'd like to get rid of the dialogue written under the video	می‌خوام نوشته‌های دیالوگ پایین ویدیو رو بردارم	أريد إزالة الحوار المكتوب أسفل الفيديو
+8A	3	Where do I switch on the text at the bottom of a film?	از کجا متن پایین فیلم رو فعال کنم؟	من أين أفعّل النص أسفل الفيلم؟
+8B	3	Where do I switch off the text at the bottom of a film?	از کجا متن پایین فیلم رو غیرفعال کنم؟	من أين أعطّل النص أسفل الفيلم؟
