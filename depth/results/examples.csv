@@ -1,0 +1,5 @@
+name,edit,start,add
+screen,281,1A 2A 3A 4A 5A 6A 7A 8A,1B
+atm,2386,2A 2B 3A 3B 6A 6B 7A 7B,1B
+pickup,147,1A 1B 3A 3B 4A 4B 8A 8B,5A
+delivery,942,1A 2B 3A 4B 5A 6A 7B 8A,6B

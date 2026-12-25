@@ -1,0 +1,49 @@
+document	language	example	title
+en-1A	en	the machine ate my card	Card retained by an ATM
+en-1B	en	the machine ate my cash	Cash retained by an ATM
+en-2A	en		Listing photos show the wrong property
+en-2B	en		Listing photos are out of date
+en-3A	en	You got the size of the flat wrong	Correcting the floor area in a property listing
+en-3B	en	You got the floor of the flat wrong	Correcting the floor number in a property listing
+en-4A	en	Call off the flat tour	Cancel a property viewing
+en-4B	en	Move the flat tour to Friday	Reschedule a property viewing
+en-5A	en		Change the pickup location for a ride
+en-5B	en		Change the drop-off location for a ride
+en-6A	en		Order arrived with a missing item
+en-6B	en		Order arrived with a damaged item
+en-7A	en		Microphone problems during a meeting
+en-7B	en		Speaker problems during a meeting
+en-8A	en	Turn the captions on	Enable subtitles during playback
+en-8B	en	Turn the captions off	Disable subtitles during playback
+fa-1A	fa	دستگاه کارتم رو خورد	ضبط کارت در خودپرداز
+fa-1B	fa	دستگاه پولم رو خورد	ضبط وجه نقد در خودپرداز
+fa-2A	fa		عکس‌های آگهی مربوط به ملک دیگری است
+fa-2B	fa		عکس‌های آگهی قدیمی است
+fa-3A	fa	متراژ خونه رو اشتباه زدین	اصلاح متراژ ملک در آگهی
+fa-3B	fa	طبقهٔ خونه رو اشتباه زدین	اصلاح شمارهٔ طبقه در آگهی ملک
+fa-4A	fa	بازدید خونه رو کنسل کن	لغو بازدید از ملک
+fa-4B	fa	بازدید خونه رو بنداز جمعه	تغییر زمان بازدید از ملک
+fa-5A	fa		تغییر مبدأ سفر
+fa-5B	fa		تغییر مقصد سفر
+fa-6A	fa		کسری کالا در سفارش تحویل‌شده
+fa-6B	fa		آسیب‌دیدگی کالا در سفارش تحویل‌شده
+fa-7A	fa		اشکال میکروفون در جلسه
+fa-7B	fa		اشکال بلندگو در جلسه
+fa-8A	fa	زیرنویس رو روشن کن	فعال کردن زیرنویس هنگام پخش
+fa-8B	fa	زیرنویس رو خاموش کن	غیرفعال کردن زیرنویس هنگام پخش
+ar-1A	ar	ابتلع الجهاز بطاقتي	احتجاز البطاقة في الصراف الآلي
+ar-1B	ar	ابتلع الجهاز نقودي	احتجاز النقود في الصراف الآلي
+ar-2A	ar		صور الإعلان تخص عقارًا آخر
+ar-2B	ar		صور الإعلان قديمة
+ar-3A	ar	كتبتم مساحة الشقة غلط	تصحيح مساحة العقار في الإعلان
+ar-3B	ar	كتبتم طابق الشقة غلط	تصحيح رقم الطابق في إعلان العقار
+ar-4A	ar	ألغِ زيارة الشقة	إلغاء موعد معاينة العقار
+ar-4B	ar	انقل زيارة الشقة إلى الجمعة	تغيير موعد معاينة العقار
+ar-5A	ar		تغيير نقطة انطلاق الرحلة
+ar-5B	ar		تغيير وجهة الرحلة
+ar-6A	ar		منتج ناقص في الطلب المستلم
+ar-6B	ar		منتج تالف في الطلب المستلم
+ar-7A	ar		مشكلة في الميكروفون أثناء الاجتماع
+ar-7B	ar		مشكلة في مكبر الصوت أثناء الاجتماع
+ar-8A	ar	شغّل الترجمة	تشغيل الترجمة النصية أثناء العرض
+ar-8B	ar	أوقف الترجمة	إيقاف الترجمة النصية أثناء العرض

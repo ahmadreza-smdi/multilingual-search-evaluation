@@ -2,6 +2,8 @@
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · Business AI evaluation · [فارسی](fa.md) · [العربية](ar.md)
 
+[What if the screen shows three results?](depth/README.md) A follow-up kept all 77 first-place successes. A Persian question about a cracked cup still lost its article from the first three results.
+
 **A customer typed “The machine swallowed my card”. Search used to show the card article. After an edit it showed the cash article, even though the English, Persian and Arabic scores all improved.**
 
 The edit added one example to the cash article in each language. English gained two correct results and lost one. Persian did the same. Arabic gained two and lost none. The new English result even had a higher similarity score, 0.735 versus 0.614. The customer still needed the card page.

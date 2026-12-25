@@ -1,0 +1,17 @@
+id	en	fa	ar
+1A	Card retained by an ATM	ضبط کارت در خودپرداز	احتجاز البطاقة في الصراف الآلي
+1B	Cash retained by an ATM	ضبط وجه نقد در خودپرداز	احتجاز النقود في الصراف الآلي
+2A	Listing photos show the wrong property	عکس‌های آگهی مربوط به ملک دیگری است	صور الإعلان تخص عقارًا آخر
+2B	Listing photos are out of date	عکس‌های آگهی قدیمی است	صور الإعلان قديمة
+3A	Correcting the floor area in a property listing	اصلاح متراژ ملک در آگهی	تصحيح مساحة العقار في الإعلان
+3B	Correcting the floor number in a property listing	اصلاح شمارهٔ طبقه در آگهی ملک	تصحيح رقم الطابق في إعلان العقار
+4A	Cancel a property viewing	لغو بازدید از ملک	إلغاء موعد معاينة العقار
+4B	Reschedule a property viewing	تغییر زمان بازدید از ملک	تغيير موعد معاينة العقار
+5A	Change the pickup location for a ride	تغییر مبدأ سفر	تغيير نقطة انطلاق الرحلة
+5B	Change the drop-off location for a ride	تغییر مقصد سفر	تغيير وجهة الرحلة
+6A	Order arrived with a missing item	کسری کالا در سفارش تحویل‌شده	منتج ناقص في الطلب المستلم
+6B	Order arrived with a damaged item	آسیب‌دیدگی کالا در سفارش تحویل‌شده	منتج تالف في الطلب المستلم
+7A	Microphone problems during a meeting	اشکال میکروفون در جلسه	مشكلة في الميكروفون أثناء الاجتماع
+7B	Speaker problems during a meeting	اشکال بلندگو در جلسه	مشكلة في مكبر الصوت أثناء الاجتماع
+8A	Enable subtitles during playback	فعال کردن زیرنویس هنگام پخش	تشغيل الترجمة النصية أثناء العرض
+8B	Disable subtitles during playback	غیرفعال کردن زیرنویس هنگام پخش	إيقاف الترجمة النصية أثناء العرض

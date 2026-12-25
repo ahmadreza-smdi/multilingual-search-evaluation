@@ -1,0 +1,13 @@
+{
+  "commit": "159caa2e71f41a87a3132fd95fa5291f6cdc716d",
+  "download": "4866eedb4167f8f305b4794a50ebc94d7196b096b6469e17b2540fe7ac33a014",
+  "sha256": {
+    "data/Inputs.json": "5b7360c4a52b47ed5b304927cf48049b9b829e96f5f74821bafea56015c6ec7d",
+    "data/Runtime.json": "989d4ef91f39d75252bff12739437ff9b85003f81b30db0095724ab8df2612cc",
+    "data/Topics.tsv": "89c9b665bf36f7f01cbdf5b7bc511f6b3cee5cd4e872ec35ca3ac9489b729a3a",
+    "data/Questions.tsv": "9a706944ef9e6f1c45a047490266ad8cce7029560ff89820fe086262c26c39a6",
+    "data/vectors.bin": "5d7e1ecab34d1e93bd5824e0cff43a7fb88f7688338ad362eb13f12b86569125",
+    "results/edits.csv": "81acaa4e6800fc483acaf2096f5e553fb5f7883b78c51a5728d079a1aef5d71f",
+    "results/examples.csv": "67024019683a1de1b14da0fbbb0a4da601b49eb150d2ac773eeb35f43157fd0e"
+  }
+}

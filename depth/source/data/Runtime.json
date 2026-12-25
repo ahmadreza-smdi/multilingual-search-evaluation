@@ -1,0 +1,15 @@
+{
+  "python": "3.13.18",
+  "machine": "arm64",
+  "numpy": "2.5.5",
+  "onnxruntime": "1.31.1",
+  "tokenizers": "0.23.3",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "reverse_identical": true,
+  "inputs": 240,
+  "longest": 22,
+  "order_sha256": "fcecd50ebd4187c1ede207c455678b4c90ede19b6d62ea7eea0aaac248c58f09",
+  "vectors_sha256": "5d7e1ecab34d1e93bd5824e0cff43a7fb88f7688338ad362eb13f12b86569125"
+}

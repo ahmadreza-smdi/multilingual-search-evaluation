@@ -1,0 +1,18 @@
+{
+  "fixed": {
+    "Topics.tsv": "89c9b665bf36f7f01cbdf5b7bc511f6b3cee5cd4e872ec35ca3ac9489b729a3a",
+    "Questions.tsv": "9a706944ef9e6f1c45a047490266ad8cce7029560ff89820fe086262c26c39a6"
+  },
+  "model": {
+    "model_qint8_arm64.onnx": {
+      "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/onnx/model_qint8_arm64.onnx",
+      "bytes": 118412398,
+      "sha256": "783fea82d71a58179b830a4dbd2d58447e640609e98eedf9ffa12622d375a672"
+    },
+    "tokenizer.json": {
+      "url": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/tokenizer.json",
+      "bytes": 9081518,
+      "sha256": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+example,start,add,loss,fix,other,parallel,en_before,en_after,en_lost,fa_before,fa_after,fa_lost,ar_before,ar_after,ar_lost
+atm,2A 2B 3A 3B 6A 6B 7A 7B,1B,2,6,3,0,28,29,1,23,24,1,28,30,0
+pickup,1A 1B 3A 3B 4A 4B 8A 8B,5A,2,5,7,0,31,32,0,27,28,1,29,30,1
+delivery,1A 2B 3A 4B 5A 6A 7B 8A,6B,0,3,0,0,31,32,0,27,28,0,29,30,0

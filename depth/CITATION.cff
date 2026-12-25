@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite the supplement version, edit number, indexed wording and display limit. Include the query identifier for individual results."
+title: "Search results at the display limit"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+abstract: "A follow-up comparison of 2,608 edits to a fictional help centre. It includes paired ranked lists in English, Persian and Arabic, a checker for changed results and an offline interactive reader."
+keywords:
+  - multilingual search evaluation
+  - ranking regression
+  - search quality
+  - business AI
+references:
+  - type: software
+    title: "Multilingual search evaluation for a help centre"
+    version: "1.0.0"
+    authors:
+      - family-names: Samadi
+        given-names: Ahmadreza
+    url: "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0"
