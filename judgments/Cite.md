@@ -2,6 +2,10 @@
 
 [Version 1.0.0](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/review-judgments-v1.0.0) · [Plain text](citation.txt) · [CFF](CITATION.cff) · [RIS](citation.ris) · [BibTeX](citation.bib) · [CSL JSON](citation.csl.json)
 
+**Keeping a working link.** If your reference manager supports CSL JSON, import [citation.csl.json](citation.csl.json). In a local test with citeproc-py and Harvard Cite Them Right, the CSL version kept the URL and the BibTeX import omitted it. Always check the formatted result.
+
+The first ZIP contains the review URL in both the note and the URL field of the BibTeX entry. To avoid a repeated address in Pybtex, use the [single-link BibTeX file](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/review-judgments-v1.0.0/Samadi-Search-Judgments.bib) or the [entry in this folder](citation.bib). The data and calculations are unchanged.
+
 **Published rankings.** Samadi, Ahmadreza (2026). *Search results at the display limit*. Version 1.0.0. [Study files](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/display-depth-v1.0.0/depth) · [Release and data](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0)
 
 For the cracked cup, identify the screen example, edit 281, indexed wording 0, display limit 3 and the Persian query q095 (fa-1-6B). The corresponding English and Arabic query IDs are q107 and q106. Each article rank comes from the [released case table](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/display-depth-v1.0.0/depth/results/screen/cases.csv).
