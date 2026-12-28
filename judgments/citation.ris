@@ -1,0 +1,9 @@
+TY  - COMP
+AU  - Samadi, Ahmadreza
+TI  - Which AI search results need a review?
+PY  - 2026
+ET  - 1.0.0
+DA  - 2026/12/28
+UR  - https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/review-judgments-v1.0.0
+N1  - Offline tool and simulation. Input rankings come from the separate release display-depth-v1.0.0.
+ER  -

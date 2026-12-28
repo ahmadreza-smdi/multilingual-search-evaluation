@@ -1,0 +1,2 @@
+Samadi, Ahmadreza (2026). Which AI search results need a review? Version 1.0.0. Offline tool and simulation using rankings from display-depth-v1.0.0.
+https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/review-judgments-v1.0.0

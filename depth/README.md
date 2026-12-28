@@ -10,7 +10,7 @@ An editor added a cash withdrawal example to the ATM article in each of three la
 
 ## Try the screen your customer sees
 
-Open [Samadi-Search-Depth.html](Samadi-Search-Depth.html) locally in a browser. On GitHub, download the HTML file first. The reader works offline, including all 144 questions and the three language views.
+Open [Samadi-Search-Depth.html](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/display-depth-v1.0.0/Samadi-Search-Depth.html) locally in a browser. On GitHub, download the HTML file first. The reader works offline, including all 144 questions and the three language views.
 
 1. Leave the display at **3**. Notice the damaged-item article keeps its similarity score. Another article overtakes it. Select any question under **Lost** or **Gained** to see the corresponding lists.
 2. Choose **1**. Every previously correct first result remains correct. The cracked cup stays outside the display both times.
@@ -48,3 +48,9 @@ The worked example is edit 281, selected by file order using the [follow-up desi
 [Reproduce the study or compare your own rankings](Method.md) · [144 case records](results/screen/cases.csv) · [All display limits](results/depths.csv) · [Individual losses](results/lost-at-three.csv) · [How to cite](Cite.md)
 
 The [original study](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0) tested first-place results. This extension keeps its catalogue, inputs and ranking method. It asks which intended answers cross a display boundary.
+
+## Cite this comparison
+
+**Ahmadreza Samadi (2026).** [Search results at the display limit, version 1.0.0](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0). For the cracked cup example, cite edit 281, query q095, indexed wording 0 and a display limit of three.
+
+[Check the two rankings](Cite.md) · [Plain text](citation.txt) · [CSL-JSON](citation.csl.json) · [RIS](citation.ris) · [BibTeX](citation.bib)

@@ -1,0 +1,11 @@
+query_id,article_id,before,after,judgment
+q1,a,1,1,0
+q1,b,2,-,1
+q1,c,-,2,?
+q2,d,1,2,?
+q2,e,2,1,?
+q3,f,1,2,1
+q3,g,2,1,1
+q4,h,1,1,0
+q4,j,2,-,0
+q4,k,-,2,1

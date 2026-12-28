@@ -1,0 +1,40 @@
+series	Business AI · Search evaluation	هوش مصنوعی در کسب‌وکار · ارزیابی جست‌وجو	الذكاء الاصطناعي للأعمال · تقييم البحث
+language	Language	زبان	اللغة
+heading	Which AI search results need a review?	کدام نتایج جست‌وجو به بررسی نیاز دارند؟	أيّ نتائج البحث تحتاج إلى مراجعة؟
+lead	Compare the results a customer sees before and after an update. Check whether at least one useful answer is still on screen.	نتایج قابل مشاهده را پیش و پس از تغییر مقایسه کنید. آیا مشتری هنوز دست‌کم یک پاسخ مفید می‌بیند؟	قارن النتائج التي يراها العميل قبل التحديث وبعده. هل ما زال يرى إجابة مفيدة واحدة على الأقل؟
+basis	Starting evidence	اطلاعات اولیه	المعلومات الأولية
+depth	Results shown	تعداد نتایج	عدد النتائج
+import	Use my CSV	فایل خودم	ملف CSV خاص بي
+yourData	How to check my own results	روش بررسی نتایج خودم	كيف أراجع نتائجي؟
+instructions	Use anonymous IDs. Supply one row per question and article appearing in either list. Give ranks from 1 without gaps or ties. A dash means outside the supplied list. Use 1 for useful, 0 for unsuitable and ? for unknown. Keep the judgment the same across lists.	از شناسه‌های ناشناس استفاده کنید. برای هر جفت پرسش و مقاله در دو فهرست یک ردیف بنویسید. رتبه‌ها را از 1 بدون تکرار و فاصله وارد کنید. خط تیره یعنی خارج از فهرست. برای پاسخ مفید 1، نامناسب 0 و نامشخص ? بگذارید. ارزیابی هر جفت در دو فهرست یکسان است.	استخدم معرّفات مجهولة. اكتب صفًا واحدًا لكل زوج من سؤال ومقال يظهر في إحدى القائمتين. ابدأ الترتيب من 1 دون فجوات أو تكرار. تعني الشرطة أن المقال خارج القائمة المقدمة. استخدم 1 للمفيد و0 لغير المناسب و? للمجهول. يبقى الحكم على كل زوج ثابتًا في القائمتين.
+limits	Use unquoted UTF-8 CSV, up to 10,000 rows and 2 MB. IDs start with a Latin letter or digit. Use up to 48 Latin letters, digits, periods, hyphens or underscores. Keep leading zeros. Each rank is 1 to 999. Both lists must cover the display limit.	فایل UTF-8 بدون گیومه، حداکثر ۱۰ هزار ردیف و ۲ مگابایت. شناسه با حرف یا رقم لاتین آغاز می‌شود و تا ۴۸ حرف و رقم لاتین، نقطه، خط تیره یا زیرخط می‌پذیرد. صفرهای اول مهم‌اند. رتبه از 1 تا 999 است. هر دو فهرست باید به تعداد نمایش نتیجه داشته باشند.	استخدم CSV بترميز UTF-8 بلا علامات اقتباس، حتى ١٠ آلاف صف و٢ ميغابايت. يبدأ المعرّف بحرف أو رقم لاتيني ويقبل حتى ٤٨ حرفًا أو رقمًا لاتينيًا ونقطة وشرطة وشرطة سفلية. احتفظ بالأصفار الأولى. الترتيب من 1 إلى 999. يجب أن تغطي القائمتان عدد النتائج المعروضة.
+pick	Open a local CSV	انتخاب فایل محلی	فتح ملف محلي
+paste	Or paste rows with the header	یا ردیف‌ها را همراه سطر عنوان وارد کنید	أو الصق الصفوف مع سطر العناوين
+start	Check these rows	بررسی ردیف‌ها	فحص الصفوف
+sample	Load sample rows	مثال دو ردیفی در هر فهرست	تحميل صفوف المثال
+old	Before	پیش	قبل
+new	After	پس	بعد
+use	Useful?	مفید؟	مفيد؟
+option	Article	مقاله	المقال
+question	Inspect a question	بررسی پرسش	مراجعة سؤال
+next	Next open question	پرسش باز بعدی	السؤال التالي قيد المراجعة
+no	No	خیر	لا
+yes	Yes	بله	نعم
+unknown	Unjudged	نامشخص	لم يُقيّم
+replay	Use study label	طبق پژوهش	استخدم تقييم الدراسة
+undo	Undo	بازگشت	تراجع
+reset	Start over	از نو	البدء من جديد
+all	Replay study decisions	اجرای تصمیم‌های پژوهش	تطبيق قرارات الدراسة
+save	Keep the evidence	ذخیرهٔ شواهد	حفظ الأدلة
+saveHint	Save the rows to resume with the same display limit. The report lists each question’s possible outcomes. The page keeps no saved history.	برای ادامه، ردیف‌ها را ذخیره کنید و با همان تعداد نمایش باز کنید. گزارش، حالت‌های ممکن هر پرسش را نشان می‌دهد. صفحه تاریخچه را ذخیره نمی‌کند.	احفظ الصفوف للمتابعة بنفس عدد النتائج. يعرض التقرير الاحتمالات لكل سؤال. لا تحتفظ الصفحة بسجل.
+data	Save rows · CSV	ذخیرهٔ ردیف‌ها · CSV	حفظ الصفوف · CSV
+audit	Save report · CSV	ذخیرهٔ گزارش · CSV	حفظ التقرير · CSV
+method	How to read the ranges	تفسیر بازه‌ها	كيف أقرأ النطاقات؟
+definition	One or more articles can help. A gain means only the new screen helps. A loss means only the old screen helps. The same unknown article has one judgment for that question, even if it moves. Identical sets can settle the change while leaving both totals uncertain.	یک یا چند مقاله می‌تواند مفید باشد. بهبود یعنی فقط فهرست جدید مفید است و افت یعنی فقط فهرست قبلی مفید است. با تغییر رتبه، ارزیابی همان مقاله برای همان پرسش عوض نمی‌شود. برای دو مجموعهٔ یکسان، تغییر صفر است حتی اگر مجموع‌ها نامعلوم بمانند.	قد يفيد مقال أو أكثر. التحسّن يعني أن القائمة الجديدة وحدها مفيدة، والتراجع يعني أن القديمة وحدها مفيدة. يظل الحكم على المقال للسؤال نفسه ثابتًا مهما تغيّر ترتيبه. إذا تطابقت مجموعتا النتائج فلا يتغيّر الحكم حتى لو بقي مجموع كل منهما مجهولًا.
+conditions	These are possible counts, with no probability attached. Each endpoint can occur separately. Judge results under one stable rule. Exclude changed content or assign it a new ID. The test ignores order within a screen, usefulness beyond the limit, click behavior and business outcomes.	این بازه‌ها احتمال نیستند. هر سر بازه جداگانه ممکن است. با یک معیار ثابت قضاوت کنید. محتوای تغییرکرده را حذف کنید یا شناسهٔ جدید بدهید. ترتیب داخل فهرست، نتایج بیرون آن، کلیک و پیامد کسب‌وکار سنجیده نمی‌شوند.	هذه أعداد ممكنة بلا احتمالات. يمكن بلوغ كل حد على حدة. طبّق معيارًا ثابتًا وامنح المحتوى المتغيّر معرّفًا جديدًا أو استبعده. لا يشمل الاختبار الترتيب داخل الشاشة أو ما يتجاوزها أو النقرات أو نتائج العمل.
+format	The report uses gain, loss, both and neither. A question closes when the direction is known. Some individual judgments can remain open. Only use the study labels to replay its one-answer assumption.	گزارش با gain، loss، both و neither به ترتیب بهبود، افت، هر دو مفید و هیچ‌کدام را نشان می‌دهد. با روشن شدن تغییر، بررسی پرسش تمام می‌شود. ممکن است ارزیابی بعضی مقاله‌ها نامعلوم بماند. برچسب پژوهش فقط برای بازسازی فرض تک‌پاسخی است.	تعني gain وloss وboth وneither في التقرير التحسّن والتراجع وفائدة القائمتين وعدم فائدة أيّ منهما. تنتهي المراجعة عند معرفة اتجاه التغيّر حتى إن بقيت أحكام فردية مفتوحة. استخدم تقييم الدراسة فقط لمحاكاة فرضية الإجابة الواحدة.
+cite	Source and limitations	منبع و محدودیت‌ها	المصدر والقيود
+credit	This follow-up uses the same 144 fictional questions and one model. The study key accepts one intended article per question. Other articles may help in practice. Cite the published data separately from your own judgments and this local tool.	این بررسی از همان ۱۴۴ پرسش ساختگی و یک مدل استفاده می‌کند. کلید پژوهش برای هر پرسش یک مقاله را می‌پذیرد. در عمل پاسخ‌های دیگری هم ممکن است مفید باشند. ارجاع به داده‌های منتشرشده را از ارزیابی خود و این ابزار محلی جدا کنید.	تستخدم هذه المقارنة الأسئلة الافتراضية الـ١٤٤ نفسها ونموذجًا واحدًا. تعتمد الدراسة مقالًا واحدًا لكل سؤال، وقد تفيد مقالات أخرى في الواقع. افصل الإشارة إلى البيانات المنشورة عن تقييمك وهذه الأداة المحلية.
+notice	AI assisted with the analysis, code, writing and translations. There was no independent human review.	در تحلیل، برنامه‌نویسی، نگارش و ترجمه از هوش مصنوعی کمک گرفته شده است. بررسی مستقل انسانی انجام نشده است.	استُخدم الذكاء الاصطناعي في التحليل والبرمجة والكتابة والترجمة. لم تُجرَ مراجعة بشرية مستقلة.
+fonts	Font licences	مجوز قلم‌ها	تراخيص الخطوط
+offline	Runs offline	اجرا بدون اینترنت	يعمل دون اتصال

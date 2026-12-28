@@ -1,0 +1,14 @@
+# Which search results still need a human review?
+
+Ahmadreza Samadi · 25 December 2026 · Follow-up design
+
+The original display counts and worked loss in the [published support search experiment](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0) are already known. This design specifies a new exercise in hiding and revealing judgments. It was written locally before calculating its results. It has no public preregistration.
+
+1. Use all 144 fictional questions in the released screen example, edit 281, at three displayed results. A useful screen has at least one accepted article. Each article keeps its judgment for the same question across both lists. Different questions can have different judgments for the same article.
+2. Begin with only the intended article accepted for each question. Treat other displayed articles as unknown. For a second starting point reveal the old screen’s judgments. For a check reveal both screens. Simulate additional decisions by accepting only the intended article, as defined by the original evaluation. These are constructed labels. They say nothing about how real reviewers would judge alternatives.
+3. At each starting point report the range of possible changes in the number of successful questions, possible and certain losses, unresolved questions and the count of distinct unjudged question–article pairs in the two visible lists. Use one unknown variable per pair, including when its rank differs. Compare with subtracting the two independent count ranges.
+4. Seek each question’s direction of change, not every absolute outcome. Skip questions whose direction is fixed. While a direction is uncertain, check an unjudged result exclusive to an unresolved screen before checking a shared result. Break ties by earlier screen, rank and ID. Stop as soon as the direction is settled. Report how many simulated judgments were consulted. Do not claim minimum labour or time saved.
+5. Repeat for the ATM, pickup and delivery examples from the same release, and for display limits one through sixteen. Do not pool these repeated observations. At each cutoff compare all final counts with the released scorer. Verify the mathematical bounds by enumeration on small lists and exercise the alternative in which more than one article can help.
+6. Show q095, the original Persian cracked-cup example. Where informative, identify the first question in sorted order with matching visible sets and unresolved absolute value. Preserve the question IDs, both orders, the decision sequence and all skipped judgments for independent checks.
+
+These are simulations on one model’s existing rankings, using the same 144 questions repeatedly. They do not measure answer quality, support outcomes, human agreement or the reach of the study.

@@ -1,0 +1,8 @@
+Samadi, Ahmadreza (2026). Search results at the display limit. Version 1.0.0. GitHub, 25 December 2026.
+https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0
+
+Cracked cup example
+Edit 281, indexed wording 0, query q095 (fa-1-6B), display limit 3.
+In Ahmadreza Samadi’s fictional help centre, the intended article appeared in the first three results for 123 of 144 questions. After a search edit, that count rose to 126. Four questions gained their intended article and one lost it.
+One model, 144 fictional questions and one intended article per question. These counts do not estimate a customer failure rate.
+For the ranks, see lines 1505–1520 of results/screen/before.run and results/screen/after.run in the study ZIP.

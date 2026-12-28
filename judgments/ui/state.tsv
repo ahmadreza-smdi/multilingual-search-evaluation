@@ -1,0 +1,41 @@
+prior	Demo · Old results and key	نمونه · نتایج قبلی و کلید	مثال · النتائج السابقة والمفتاح
+target	Demo · Answer key only	نمونه · فقط کلید پاسخ	مثال · مفتاح الإجابات فقط
+none	Demo · No labels	نمونه · بدون ارزیابی	مثال · بلا تقييمات
+full	Demo · Complete study labels	نمونه · همهٔ ارزیابی‌های پژوهش	مثال · جميع تقييمات الدراسة
+file	My rows	ردیف‌های من	صفوفي
+demo	Fictional help centre, edit 281. The key accepts one article per question. Changing the evidence or limit resets manual choices. Save first.	مرکز پشتیبانی فرضی، تغییر ۲۸۱. کلید برای هر پرسش یک مقاله را می‌پذیرد. قبل از تغییر اطلاعات اولیه یا تعداد نتایج، تصمیم‌های خود را ذخیره کنید تا از دست نروند.	مركز دعم افتراضي، تعديل ٢٨١. يقبل المفتاح مقالًا واحدًا لكل سؤال. احفظ اختياراتك قبل تغيير المعلومات الأولية أو عدد النتائج لأن ذلك يعيد ضبطها.
+local	Working with local IDs. Use the original content to judge each pair. Save your choices before switching examples or loading new rows.	شناسه‌های محلی فعال‌اند. هر جفت را با متن اصلی ارزیابی کنید. پیش از تغییر مثال یا ورود ردیف جدید تصمیم‌ها را ذخیره کنید.	تستخدم الآن معرّفاتك المحلية. راجع المحتوى الأصلي لتقييم كل زوج. احفظ اختياراتك قبل تغيير المثال أو تحميل صفوف جديدة.
+delta	Net change	تغییر خالص	صافي التغيّر
+losses	Losses	موارد افت	حالات التراجع
+counts	Across {n} questions, {g} gain a useful result and {l} lose one.	از {n} پرسش، تعداد موارد بهبود {g} و تعداد موارد افت {l} است.	من أصل {n} سؤالًا، عدد حالات التحسّن {g} وعدد حالات التراجع {l}.
+remaining	{u} questions still need review. {p} visible pairs remain unjudged.	تعداد پرسش‌های نیازمند بررسی {u} است. هنوز {p} جفت قابل مشاهده ارزیابی نشده‌اند.	عدد الأسئلة التي تحتاج إلى مراجعة {u}. بقي {p} زوجًا ظاهرًا بلا تقييم.
+done	The direction is settled for every question. Unjudged pairs remaining on screen · {p}	تغییر برای هر پرسش مشخص شد. جفت‌های ارزیابی‌نشدهٔ قابل مشاهده · {p}	اتجاه التغيّر محسوم لكل سؤال. أزواج ظاهرة لم تُقيّم بعد · {p}
+loss	Loss	افت	تراجع
+gain	Gain	بهبود	تحسّن
+both	Useful in both	هر دو مفید	كلتاهما مفيدة
+neither	Neither helps	هیچ‌کدام مفید نیست	لا فائدة في أيّ منهما
+unchanged	No change in usefulness	بدون تغییر در مفید بودن	لا تغيّر في الفائدة
+open	Needs review	نیازمند بررسی	تحتاج إلى مراجعة
+possible	Possible outcomes	حالت‌های ممکن	النتائج الممكنة
+q095	The intended answer fell from third to fourth. Can the new third article help?	سفارش رسیده اما فنجان ترک خورده است. مقالهٔ مورد انتظار از رتبهٔ سوم به چهارم رفت.	وصل الطلب لكن الكوب كان متصدّعًا. تراجع المقال المقصود من المرتبة الثالثة إلى الرابعة.
+q035	The same three article IDs appear on both screens. Their usefulness may still be unknown.	در هر دو فهرست همان سه شناسه دیده می‌شود. ممکن است مفید بودنشان هنوز نامعلوم باشد.	تظهر المعرّفات الثلاثة نفسها على الشاشتين. وقد تبقى فائدتها مجهولة.
+hint	A dash means outside this screen. One row covers both lists.	خط تیره یعنی بیرون از محدودهٔ نمایش. هر ردیف مربوط به هر دو فهرست است.	الشرطة تعني أن النتيجة خارج الشاشة. يمثّل الصف القائمتين معًا.
+ask	Does {id} answer this question?	آیا {id} پاسخ این پرسش را می‌دهد؟	هل يجيب {id} عن هذا السؤال؟
+noMore	No further decision is needed for this question.	این پرسش به ارزیابی دیگری نیاز ندارد.	لا حاجة إلى حكم آخر لهذا السؤال.
+action	Recorded {n} decisions. Use Undo to reverse the last action.	تعداد تصمیم‌های ثبت‌شده در این مرحله {n} است. بازگشت آخرین اقدام را لغو می‌کند.	عدد الأحكام المسجّلة في هذه الخطوة {n}. استخدم التراجع لإلغاء الخطوة الأخيرة.
+applied	Simulated decisions using the study rule · {n}. Existing choices were kept.	تعداد ارزیابی‌های شبیه‌سازی‌شده طبق پژوهش {n} است. تصمیم‌های قبلی حفظ شدند.	عدد الأحكام المحاكية لقاعدة الدراسة {n}. احتُفظ بالاختيارات السابقة.
+undoDone	Last action undone.	آخرین اقدام لغو شد.	أُلغي الإجراء الأخير.
+explain	Subtracting the independent ranges would give {i}. Pairing the same questions and articles narrows or matches that range at {c}.	تفریق دو بازهٔ مستقل {i} می‌شود. با تطبیق پرسش‌ها و مقاله‌های یکسان، بازهٔ تغییر {c} است.	طرح النطاقين بصورة منفصلة يعطي {i}. بعد مطابقة الأسئلة والمقالات نفسها يصبح نطاق التغيّر {c}.
+header	Check the header and row count.	سطر عنوان و تعداد ردیف‌ها را بررسی کنید.	تحقق من العناوين وعدد الصفوف.
+record	Invalid row	ردیف نامعتبر	صف غير صالح
+duplicate	Repeated pair on row	جفت تکراری در ردیف	زوج مكرّر في الصف
+ranks	Missing list, repeated rank or gap	فهرست ناقص، رتبهٔ تکراری یا فاصله در ترتیب	قائمة ناقصة أو ترتيب مكرّر أو فجوة
+short	List shorter than the display limit	تعداد نتایج فهرست کمتر از حد نمایش است	القائمة أقصر من عدد النتائج المطلوب
+limit	Enter a whole number from 1 to 999.	عدد صحیح از 1 تا 999 وارد کنید.	أدخل عددًا صحيحًا من 1 إلى 999.
+size	Use a file up to 2 MB.	فایل حداکثر ۲ مگابایت باشد.	استخدم ملفًا لا يتجاوز ٢ ميغابايت.
+error	Could not read this input. Your previous results are unchanged.	این ورودی خوانده نشد. نتایج قبلی تغییر نکردند.	تعذّرت قراءة هذه البيانات. لم تتغيّر النتائج السابقة.
+loaded	File ready. Select Check these rows.	فایل آماده است. بررسی ردیف‌ها را انتخاب کنید.	الملف جاهز. اختر فحص الصفوف.
+remove	Clear my data	پاک کردن داده‌های من	مسح بياناتي
+to	to	تا	إلى
+family	Compare the same request in three languages	مقایسهٔ یک درخواست به سه زبان	قارن الطلب نفسه بثلاث لغات
+paired	The numbers show the intended article’s rank before and after. The study uses parallel wordings. Each question keeps its own judgments.	عددها رتبهٔ مقالهٔ مورد انتظار را پیش و پس از تغییر نشان می‌دهند. جمله‌ها از نمونه‌های هم‌موضوع پژوهش هستند. هر پرسش جداگانه ارزیابی می‌شود.	تبيّن الأرقام ترتيب المقال المقصود قبل التغيير وبعده. تستخدم الدراسة صيغًا متقابلة للطلب نفسه. يُقيّم كل سؤال على حدة.

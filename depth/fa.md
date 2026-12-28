@@ -8,7 +8,7 @@
 
 ## خودتان امتحان کنید
 
-[فایل تعاملی](Samadi-Search-Depth.html) را دریافت کنید، در مرورگر باز کنید و «فارسی» را بزنید. همهٔ داده‌ها در همان فایل هستند.
+[فایل تعاملی](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/display-depth-v1.0.0/Samadi-Search-Depth.html) را دریافت کنید، در مرورگر باز کنید و «فارسی» را بزنید. همهٔ داده‌ها در همان فایل هستند.
 
 - با نمایش **۳ نتیجه**، پاسخ درست برای ۱۲۳ پرسش از ۱۴۴ پرسش دیده می‌شد و اکنون برای ۱۲۶ پرسش دیده می‌شود. چهار پاسخ به فهرست راه یافتند و یک پاسخ از دید خارج شد. همان پرسش فنجان ترک‌خورده بود.
 - با نمایش **۱ نتیجه**، هیچ پاسخ درست قبلی از دست نرفت. راهنمای فنجان در هر دو حالت خارج از دید بود.
@@ -25,3 +25,11 @@
 پژوهش بر یک مدل و داده‌های فرضی تکیه دارد. در تهیهٔ متن، ترجمه، تحلیل و کد از هوش مصنوعی استفاده شده و بررسی انسانی مستقل انجام نشده است.
 
 [۱۴۴ پرسش و رتبه‌هایشان](results/screen/cases.csv) · [روش و کد](Method.md) · [استناد](Cite.md) · [پژوهش پایه](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0)
+
+## استناد به این مقایسه
+
+[احمدرضا صمدی، نتایج جست‌وجو در محدودهٔ نمایش، نسخهٔ ۱٫۰٫۰، ۲۵ دسامبر ۲۰۲۶](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0)
+
+برای نمونهٔ فنجان ترک‌خورده، شمارهٔ تغییر ۲۸۱، شناسهٔ پرسش `q095`، نسخهٔ صفرِ عبارت‌های نمایه‌سازی و حد نمایش سه نتیجه را ذکر کنید. رتبهٔ راهنمای کالای آسیب‌دیده از سوم به چهارم رسید. راهنمای پول نقدِ گیرکرده در خودپرداز از رتبهٔ شانزدهم به سوم رسید.
+
+[رتبه‌های پیش از تغییر](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/d682a6435a25aad7bedbc7301837528bdc62aa4f/depth/results/screen/before.run#L1505-L1520) · [رتبه‌های پس از تغییر](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/d682a6435a25aad7bedbc7301837528bdc62aa4f/depth/results/screen/after.run#L1505-L1520) · [متن استناد به انگلیسی](citation.txt) · [CSL-JSON](citation.csl.json) · [RIS](citation.ris) · [BibTeX](citation.bib)

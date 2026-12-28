@@ -1,0 +1,145 @@
+query_id,intended,old,new,possible,consulted,skipped,checks,change
+q001,ar-8B,ar-8B ar-8A ar-7A,ar-8B ar-8A ar-7A,both,,ar-7A ar-8A,0,0
+q002,fa-5B,fa-5B fa-5A fa-3A,fa-5B fa-5A fa-3A,both,,fa-3A fa-5A,0,0
+q003,en-1B,en-1B en-1A en-6A,en-1B en-1A en-6A,both,,en-1A en-6A,0,0
+q004,fa-2B,fa-2B fa-2A fa-3A,fa-2B fa-2A fa-3A,both,,fa-2A fa-3A,0,0
+q005,en-6B,en-6B en-6A en-2A,en-6B en-6A en-2A,both,,en-2A en-6A,0,0
+q006,ar-1B,ar-1A ar-6A ar-4A,ar-1B ar-1A ar-6A,gain both,ar-4A=0 ar-1A=0 ar-6A=0,,3,1
+q007,en-4A,en-4A en-5B en-5A,en-4A en-5B en-5A,both,,en-5A en-5B,0,0
+q008,fa-7A,fa-7A fa-6A fa-5A,fa-7A fa-1B fa-6A,both,,fa-1B fa-5A fa-6A,0,0
+q009,fa-8A,fa-8A fa-8B fa-2A,fa-8A fa-8B fa-2A,both,,fa-2A fa-8B,0,0
+q010,en-7A,en-7A en-7B en-8A,en-7A en-7B en-8A,both,,en-7B en-8A,0,0
+q011,ar-5B,ar-5A ar-5B ar-4A,ar-5A ar-5B ar-4A,both,,ar-4A ar-5A,0,0
+q012,en-1A,en-1A en-1B en-6A,en-1A en-1B en-6A,both,,en-1B en-6A,0,0
+q013,fa-4B,fa-4A fa-4B fa-5B,fa-4A fa-4B fa-5B,both,,fa-4A fa-5B,0,0
+q014,fa-3A,fa-2A fa-3A fa-2B,fa-2A fa-3A fa-2B,both,,fa-2A fa-2B,0,0
+q015,ar-7B,ar-7A ar-7B ar-5A,ar-7A ar-7B ar-5A,both,,ar-5A ar-7A,0,0
+q016,en-3B,en-3A en-3B en-2A,en-3A en-3B en-2A,both,,en-2A en-3A,0,0
+q017,en-6A,en-6A en-6B en-2A,en-6A en-6B en-2A,both,,en-2A en-6B,0,0
+q018,fa-2A,fa-2A fa-4A fa-2B,fa-2A fa-4A fa-2B,both,,fa-2B fa-4A,0,0
+q019,en-3B,en-3A en-3B en-8A,en-3A en-3B en-8A,both,,en-3A en-8A,0,0
+q020,en-4B,en-4B en-3B en-3A,en-4B en-3B en-3A,both,,en-3A en-3B,0,0
+q021,ar-2A,ar-2A ar-3B ar-1A,ar-2A ar-3B ar-1B,both,,ar-1A ar-1B ar-3B,0,0
+q022,ar-1A,ar-1A ar-1B ar-3B,ar-1A ar-1B ar-3B,both,,ar-1B ar-3B,0,0
+q023,fa-8A,fa-8A fa-8B fa-2B,fa-8A fa-8B fa-2B,both,,fa-2B fa-8B,0,0
+q024,ar-2A,ar-2A ar-2B ar-4A,ar-2A ar-2B ar-4A,both,,ar-2B ar-4A,0,0
+q025,fa-7A,fa-7B fa-7A fa-8B,fa-7B fa-7A fa-8B,both,,fa-7B fa-8B,0,0
+q026,ar-4B,ar-4A ar-3A ar-4B,ar-4A ar-3A ar-4B,both,,ar-3A ar-4A,0,0
+q027,ar-2B,ar-2B ar-2A ar-3A,ar-2B ar-2A ar-3A,both,,ar-2A ar-3A,0,0
+q028,fa-8B,fa-8B fa-8A fa-2B,fa-8B fa-8A fa-2B,both,,fa-2B fa-8A,0,0
+q029,ar-3B,ar-3B ar-2A ar-2B,ar-3B ar-2A ar-2B,both,,ar-2A ar-2B,0,0
+q030,en-6A,en-6A en-6B en-1A,en-6A en-6B en-1A,both,,en-1A en-6B,0,0
+q031,en-3A,en-2A en-3A en-2B,en-2A en-3A en-2B,both,,en-2A en-2B,0,0
+q032,en-5A,en-5A en-5B en-4A,en-5A en-5B en-4A,both,,en-4A en-5B,0,0
+q033,fa-5A,fa-5B fa-5A fa-3A,fa-5B fa-5A fa-3A,both,,fa-3A fa-5B,0,0
+q034,fa-6A,fa-6A fa-8B fa-8A,fa-6A fa-8B fa-8A,both,,fa-8A fa-8B,0,0
+q035,fa-4B,fa-3A fa-5B fa-2A,fa-3A fa-5B fa-2A,both neither,,fa-2A fa-3A fa-5B,0,0
+q036,fa-5A,fa-5A fa-5B fa-4B,fa-5A fa-5B fa-4B,both,,fa-4B fa-5B,0,0
+q037,ar-7A,ar-7A ar-7B ar-8B,ar-7A ar-7B ar-8B,both,,ar-7B ar-8B,0,0
+q038,fa-1A,fa-1A fa-6A fa-3A,fa-1A fa-6A fa-1B,both,,fa-1B fa-3A fa-6A,0,0
+q039,fa-4A,fa-4A fa-5B fa-2A,fa-4A fa-5B fa-2A,both,,fa-2A fa-5B,0,0
+q040,en-7B,en-7A en-7B en-8A,en-7A en-7B en-8A,both,,en-7A en-8A,0,0
+q041,ar-3B,ar-3B ar-3A ar-4A,ar-3B ar-3A ar-4A,both,,ar-3A ar-4A,0,0
+q042,fa-1B,fa-1B fa-8A fa-3A,fa-1B fa-8A fa-3A,both,,fa-3A fa-8A,0,0
+q043,ar-6B,ar-5A ar-1A ar-3A,ar-5A ar-1B ar-1A,loss gain both neither,ar-3A=0 ar-1B=0,ar-1A ar-5A,2,0
+q044,ar-4B,ar-4A ar-4B ar-5A,ar-4A ar-4B ar-5A,both,,ar-4A ar-5A,0,0
+q045,en-4B,en-4B en-4A en-5B,en-4B en-4A en-5B,both,,en-4A en-5B,0,0
+q046,en-1A,en-1A en-1B en-7A,en-1A en-1B en-7A,both,,en-1B en-7A,0,0
+q047,fa-6B,fa-3A fa-6B fa-1A,fa-3A fa-1B fa-6B,both,,fa-1A fa-1B fa-3A,0,0
+q048,ar-2A,ar-2A ar-2B ar-4A,ar-2A ar-2B ar-4A,both,,ar-2B ar-4A,0,0
+q049,fa-6B,fa-6A fa-6B fa-3A,fa-6A fa-1B fa-6B,both,,fa-1B fa-3A fa-6A,0,0
+q050,ar-5A,ar-5A ar-5B ar-2B,ar-5A ar-5B ar-2B,both,,ar-2B ar-5B,0,0
+q051,en-8B,en-8B en-7A en-8A,en-8B en-7A en-8A,both,,en-7A en-8A,0,0
+q052,en-3A,en-3B en-3A en-2A,en-3B en-3A en-2A,both,,en-2A en-3B,0,0
+q053,ar-2B,ar-2A ar-2B ar-4A,ar-2A ar-2B ar-4A,both,,ar-2A ar-4A,0,0
+q054,ar-3A,ar-2A ar-3A ar-3B,ar-2A ar-3A ar-3B,both,,ar-2A ar-3B,0,0
+q055,fa-6A,fa-6A fa-3A fa-5A,fa-6A fa-1B fa-3A,both,,fa-1B fa-3A fa-5A,0,0
+q056,ar-3A,ar-3A ar-4A ar-2A,ar-3A ar-4A ar-2A,both,,ar-2A ar-4A,0,0
+q057,en-1A,en-1A en-6A en-6B,en-1A en-1B en-6A,both,,en-1B en-6A en-6B,0,0
+q058,ar-2B,ar-2A ar-3A ar-2B,ar-2A ar-3A ar-2B,both,,ar-2A ar-3A,0,0
+q059,en-1B,en-1A en-1B en-6A,en-1B en-1A en-6A,both,,en-1A en-6A,0,0
+q060,fa-7B,fa-7A fa-6A fa-5A,fa-7A fa-6A fa-5A,both neither,,fa-5A fa-6A fa-7A,0,0
+q061,en-7A,en-7A en-7B en-8B,en-7A en-7B en-8B,both,,en-7B en-8B,0,0
+q062,ar-7B,ar-7B ar-7A ar-8B,ar-7B ar-7A ar-8B,both,,ar-7A ar-8B,0,0
+q063,en-3A,en-2A en-3A en-3B,en-2A en-3A en-3B,both,,en-2A en-3B,0,0
+q064,ar-6A,ar-5A ar-4A ar-1A,ar-5A ar-4A ar-1A,both neither,,ar-1A ar-4A ar-5A,0,0
+q065,ar-1B,ar-1B ar-4A ar-1A,ar-1B ar-4A ar-1A,both,,ar-1A ar-4A,0,0
+q066,ar-8A,ar-8A ar-8B ar-2B,ar-8A ar-8B ar-2B,both,,ar-2B ar-8B,0,0
+q067,ar-4A,ar-4A ar-5A ar-1A,ar-4A ar-1B ar-5A,both,,ar-1A ar-1B ar-5A,0,0
+q068,fa-6A,fa-6A fa-1A fa-7A,fa-6A fa-1B fa-1A,both,,fa-1A fa-1B fa-7A,0,0
+q069,fa-3B,fa-2A fa-3A fa-4A,fa-2A fa-3A fa-4A,both neither,,fa-2A fa-3A fa-4A,0,0
+q070,fa-5B,fa-5A fa-5B fa-4B,fa-5A fa-5B fa-4B,both,,fa-4B fa-5A,0,0
+q071,en-5B,en-5A en-5B en-4A,en-5A en-5B en-4A,both,,en-4A en-5A,0,0
+q072,ar-3A,ar-3B ar-2A ar-3A,ar-3B ar-2A ar-3A,both,,ar-2A ar-3B,0,0
+q073,fa-4A,fa-2A fa-5A fa-3A,fa-2A fa-5A fa-3A,both neither,,fa-2A fa-3A fa-5A,0,0
+q074,fa-5B,fa-5B fa-5A fa-4B,fa-5B fa-5A fa-4B,both,,fa-4B fa-5A,0,0
+q075,en-4A,en-4A en-3B en-5A,en-4A en-3B en-5A,both,,en-3B en-5A,0,0
+q076,ar-8B,ar-8B ar-8A ar-2A,ar-8B ar-8A ar-2A,both,,ar-2A ar-8A,0,0
+q077,ar-6A,ar-5A ar-1A ar-3A,ar-5A ar-1A ar-3A,both neither,,ar-1A ar-3A ar-5A,0,0
+q078,en-3B,en-3B en-3A en-2A,en-3B en-3A en-2A,both,,en-2A en-3A,0,0
+q079,fa-5A,fa-5A fa-5B fa-4A,fa-5A fa-5B fa-4A,both,,fa-4A fa-5B,0,0
+q080,fa-3A,fa-2A fa-5B fa-3A,fa-2A fa-5B fa-3A,both,,fa-2A fa-5B,0,0
+q081,en-1B,en-1A en-6A en-1B,en-1B en-1A en-6A,both,,en-1A en-6A,0,0
+q082,en-8A,en-8A en-8B en-7A,en-8A en-8B en-7A,both,,en-7A en-8B,0,0
+q083,en-2A,en-2A en-3A en-3B,en-2A en-3A en-3B,both,,en-3A en-3B,0,0
+q084,en-8B,en-8B en-8A en-7A,en-8B en-8A en-7A,both,,en-7A en-8A,0,0
+q085,fa-2B,fa-2A fa-2B fa-3A,fa-2A fa-2B fa-3A,both,,fa-2A fa-3A,0,0
+q086,fa-1B,fa-5A fa-4A fa-8A,fa-5A fa-4A fa-1B,gain both,fa-8A=0 fa-5A=0 fa-4A=0,,3,1
+q087,fa-4B,fa-2A fa-3A fa-4A,fa-2A fa-3A fa-4A,both neither,,fa-2A fa-3A fa-4A,0,0
+q088,en-7B,en-7B en-7A en-8B,en-7B en-7A en-8B,both,,en-7A en-8B,0,0
+q089,en-2A,en-3A en-3B en-2A,en-3A en-3B en-2A,both,,en-3A en-3B,0,0
+q090,en-4A,en-5B en-4A en-5A,en-5B en-4A en-5A,both,,en-5A en-5B,0,0
+q091,ar-8B,ar-2B ar-2A ar-3B,ar-2B ar-2A ar-3B,both neither,,ar-2A ar-2B ar-3B,0,0
+q092,fa-3B,fa-3B fa-3A fa-2B,fa-3B fa-3A fa-2B,both,,fa-2B fa-3A,0,0
+q093,ar-7B,ar-7A ar-7B ar-8B,ar-7A ar-7B ar-8B,both,,ar-7A ar-8B,0,0
+q094,en-5B,en-1A en-6A en-5B,en-1A en-6A en-5B,both,,en-1A en-6A,0,0
+q095,fa-6B,fa-6A fa-1A fa-6B,fa-6A fa-1A fa-1B,loss both,fa-1B=0 fa-6A=0 fa-1A=0,,3,-1
+q096,fa-1B,fa-1A fa-3A fa-8A,fa-1B fa-1A fa-3A,gain both,fa-8A=0 fa-1A=0 fa-3A=0,,3,1
+q097,en-7B,en-7A en-7B en-8B,en-7A en-7B en-8B,both,,en-7A en-8B,0,0
+q098,en-2B,en-3A en-6A en-3B,en-3A en-6A en-3B,both neither,,en-3A en-3B en-6A,0,0
+q099,en-7A,en-7B en-7A en-1A,en-7B en-7A en-1A,both,,en-1A en-7B,0,0
+q100,ar-1A,ar-1A ar-4A ar-6A,ar-1A ar-1B ar-4A,both,,ar-1B ar-4A ar-6A,0,0
+q101,fa-8B,fa-8B fa-8A fa-6A,fa-8B fa-8A fa-6A,both,,fa-6A fa-8A,0,0
+q102,ar-5B,ar-5A ar-5B ar-2B,ar-5A ar-5B ar-2B,both,,ar-2B ar-5A,0,0
+q103,ar-5A,ar-5A ar-5B ar-4A,ar-5A ar-5B ar-4A,both,,ar-4A ar-5B,0,0
+q104,fa-8B,fa-8A fa-8B fa-2A,fa-8A fa-8B fa-2A,both,,fa-2A fa-8A,0,0
+q105,en-4B,en-2A en-4B en-5B,en-2A en-4B en-5B,both,,en-2A en-5B,0,0
+q106,ar-6B,ar-5A ar-4A ar-1A,ar-5A ar-4A ar-1B,loss gain both neither,ar-1A=0 ar-1B=0,ar-4A ar-5A,2,0
+q107,en-6B,en-6A en-6B en-1A,en-6A en-6B en-1A,both,,en-1A en-6A,0,0
+q108,fa-1A,fa-5A fa-6A fa-3A,fa-1B fa-5A fa-6A,loss gain both neither,fa-3A=0 fa-1B=0,fa-5A fa-6A,2,0
+q109,fa-7A,fa-7A fa-7B fa-5A,fa-7A fa-7B fa-5A,both,,fa-5A fa-7B,0,0
+q110,en-5A,en-6A en-5B en-1A,en-6A en-5B en-1A,both neither,,en-1A en-5B en-6A,0,0
+q111,ar-7A,ar-7A ar-7B ar-5A,ar-7A ar-7B ar-5A,both,,ar-5A ar-7B,0,0
+q112,fa-2A,fa-2A fa-2B fa-4A,fa-2A fa-2B fa-4A,both,,fa-2B fa-4A,0,0
+q113,ar-1A,ar-1A ar-1B ar-3A,ar-1A ar-1B ar-3A,both,,ar-1B ar-3A,0,0
+q114,ar-4A,ar-4A ar-5A ar-3A,ar-4A ar-5A ar-3A,both,,ar-3A ar-5A,0,0
+q115,ar-8A,ar-8A ar-8B ar-2A,ar-8A ar-8B ar-2A,both,,ar-2A ar-8B,0,0
+q116,ar-6A,ar-6A ar-4A ar-2A,ar-6A ar-1B ar-4A,both,,ar-1B ar-2A ar-4A,0,0
+q117,ar-5A,ar-5A ar-4A ar-4B,ar-5A ar-4A ar-4B,both,,ar-4A ar-4B,0,0
+q118,en-2B,en-2A en-3A en-3B,en-2A en-3A en-3B,both neither,,en-2A en-3A en-3B,0,0
+q119,ar-7A,ar-7B ar-7A ar-8B,ar-7B ar-7A ar-8B,both,,ar-7B ar-8B,0,0
+q120,en-6B,en-6A en-6B en-3A,en-6A en-6B en-3A,both,,en-3A en-6A,0,0
+q121,en-8B,en-8A en-8B en-3A,en-8A en-8B en-3A,both,,en-3A en-8A,0,0
+q122,ar-4B,ar-4A ar-4B ar-3A,ar-4A ar-4B ar-3A,both,,ar-3A ar-4A,0,0
+q123,ar-5B,ar-5A ar-5B ar-4A,ar-5A ar-5B ar-4A,both,,ar-4A ar-5A,0,0
+q124,en-8A,en-8A en-7A en-8B,en-8A en-7A en-8B,both,,en-7A en-8B,0,0
+q125,ar-1B,ar-5A ar-4A ar-5B,ar-1B ar-5A ar-4A,gain both,ar-5B=0 ar-5A=0 ar-4A=0,,3,1
+q126,en-8A,en-8A en-3A en-5B,en-8A en-3A en-5B,both,,en-3A en-5B,0,0
+q127,ar-4A,ar-4A ar-3A ar-5A,ar-4A ar-3A ar-5A,both,,ar-3A ar-5A,0,0
+q128,fa-7B,fa-7A fa-7B fa-5A,fa-7A fa-7B fa-5A,both,,fa-5A fa-7A,0,0
+q129,en-5B,en-5B en-5A en-4A,en-5B en-5A en-4A,both,,en-4A en-5A,0,0
+q130,fa-3B,fa-2A fa-4A fa-3A,fa-2A fa-4A fa-3A,both neither,,fa-2A fa-3A fa-4A,0,0
+q131,fa-2A,fa-3A fa-5A fa-6A,fa-1B fa-3A fa-5A,loss gain both neither,fa-6A=0 fa-1B=0,fa-3A fa-5A,2,0
+q132,fa-2B,fa-2A fa-2B fa-4A,fa-2A fa-2B fa-4A,both,,fa-2A fa-4A,0,0
+q133,en-2B,en-2B en-2A en-3A,en-2B en-2A en-3A,both,,en-2A en-3A,0,0
+q134,fa-4A,fa-4A fa-8A fa-4B,fa-4A fa-8A fa-4B,both,,fa-4B fa-8A,0,0
+q135,fa-1A,fa-1A fa-3A fa-8A,fa-1A fa-1B fa-3A,both,,fa-1B fa-3A fa-8A,0,0
+q136,ar-3B,ar-3B ar-2A ar-7A,ar-3B ar-2A ar-7A,both,,ar-2A ar-7A,0,0
+q137,en-2A,en-2A en-3B en-3A,en-2A en-3B en-3A,both,,en-3A en-3B,0,0
+q138,fa-8A,fa-8A fa-4A fa-8B,fa-8A fa-4A fa-8B,both,,fa-4A fa-8B,0,0
+q139,en-5A,en-5A en-5B en-6A,en-5A en-5B en-6A,both,,en-5B en-6A,0,0
+q140,ar-8A,ar-2A ar-8A ar-2B,ar-2A ar-8A ar-2B,both,,ar-2A ar-2B,0,0
+q141,fa-3A,fa-3B fa-3A fa-2B,fa-3B fa-3A fa-2B,both,,fa-2B fa-3B,0,0
+q142,en-6A,en-6A en-6B en-1A,en-6A en-6B en-1A,both,,en-1A en-6B,0,0
+q143,ar-6B,ar-6A ar-3A ar-1A,ar-1B ar-6A ar-3A,loss gain both neither,ar-1A=0 ar-1B=0,ar-3A ar-6A,2,0
+q144,fa-7B,fa-7B fa-7A fa-8B,fa-7B fa-7A fa-8B,both,,fa-7A fa-8B,0,0

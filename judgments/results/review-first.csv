@@ -1,0 +1,7 @@
+query_id,limit,priority,possible_outcomes,next_article
+q095,3,check_possible_loss,loss|both,fa-1B
+q043,3,check_possible_gain,gain|neither,ar-1B
+q106,3,check_possible_gain,gain|neither,ar-1B
+q108,3,check_possible_gain,gain|neither,fa-1B
+q131,3,check_possible_gain,gain|neither,fa-1B
+q143,3,check_possible_gain,gain|neither,ar-1B

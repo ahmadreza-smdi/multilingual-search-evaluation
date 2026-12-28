@@ -8,7 +8,7 @@
 
 ## جرّب عدد النتائج الظاهرة
 
-نزّل [الملف التفاعلي](Samadi-Search-Depth.html) وافتحه في المتصفح واختر «العربية». يعمل دون اتصال بالإنترنت.
+نزّل [الملف التفاعلي](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/display-depth-v1.0.0/Samadi-Search-Depth.html) وافتحه في المتصفح واختر «العربية». يعمل دون اتصال بالإنترنت.
 
 - عند عرض **٣ نتائج** ظهرت المقالة المطلوبة في ١٢٣ سؤالًا من أصل ١٤٤ قبل التعديل وفي ١٢٦ بعده. دخلت أربع إجابات إلى القائمة وخرجت إجابة واحدة تخص الفنجان المشروخ.
 - عند عرض **نتيجة واحدة** لم تختفِ أي إجابة صحيحة كانت في الصدارة. بقيت إرشادات الفنجان خارج الشاشة في الحالتين.
@@ -25,3 +25,11 @@
 تعتمد الدراسة على نموذج واحد وأسئلة افتراضية. استُخدم الذكاء الاصطناعي للمساعدة في الكتابة والترجمة والتحليل والبرمجة. لم تُجرَ مراجعة بشرية مستقلة.
 
 [الأسئلة الـ١٤٤ وترتيبها](results/screen/cases.csv) · [الطريقة والشفرة](Method.md) · [طريقة الاستشهاد](Cite.md) · [الدراسة الأصلية](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/tree/v1.0.0)
+
+## الاستشهاد بهذه المقارنة
+
+[أحمدرضا صمدي، نتائج البحث عند حدّ العرض، الإصدار ١٫٠٫٠، ٢٥ ديسمبر ٢٠٢٦](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0)
+
+عند الاستشهاد بمثال الفنجان المشروخ، اذكر التعديل ٢٨١ والسؤال `q095` والصياغة رقم صفر المستخدمة في الفهرسة وحدّ العرض البالغ ثلاث نتائج. تراجعت مقالة السلعة التالفة من المرتبة الثالثة إلى الرابعة. وتقدّمت مقالة احتجاز الصرّاف الآلي للنقود من المرتبة السادسة عشرة إلى الثالثة.
+
+[الترتيب قبل التعديل](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/d682a6435a25aad7bedbc7301837528bdc62aa4f/depth/results/screen/before.run#L1505-L1520) · [الترتيب بعد التعديل](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/d682a6435a25aad7bedbc7301837528bdc62aa4f/depth/results/screen/after.run#L1505-L1520) · [نص المرجع بالإنجليزية](citation.txt) · [CSL-JSON](citation.csl.json) · [RIS](citation.ris) · [BibTeX](citation.bib)

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "Samadi2026DisplayLimit",
+    "type": "software",
+    "title": "Search results at the display limit",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    },
+    "publisher": "GitHub",
+    "version": "1.0.0",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0",
+    "language": "en",
+    "note": "Version 1.0.0. The worked example uses edit 281, indexed wording 0, query q095, cutoff 3. One model and 144 fictional questions."
+  }
+]

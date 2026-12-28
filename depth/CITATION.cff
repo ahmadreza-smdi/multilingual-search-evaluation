@@ -3,6 +3,9 @@ message: "Cite the supplement version, edit number, indexed wording and display 
 title: "Search results at the display limit"
 type: software
 version: "1.0.0"
+date-released: 2026-12-25
+url: "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0"
+commit: "d682a6435a25aad7bedbc7301837528bdc62aa4f"
 authors:
   - family-names: Samadi
     given-names: Ahmadreza

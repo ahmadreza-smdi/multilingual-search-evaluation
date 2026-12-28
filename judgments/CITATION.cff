@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Cite this tool separately from the published input rankings. Include the starting judgments, display limit and case identifiers."
+title: "Which AI search results need a review?"
+type: software
+version: "1.0.0"
+date-released: 2026-12-28
+url: "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/review-judgments-v1.0.0"
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+abstract: "An offline tool for bounding search gains and losses with incomplete relevance judgments. Includes paired rankings for 144 fictional questions and a reproducible decision queue."
+keywords:
+  - search evaluation
+  - relevance judgments
+  - information retrieval
+  - business AI
+  - multilingual search
+references:
+  - type: software
+    title: "Search results at the display limit"
+    version: "1.0.0"
+    authors:
+      - family-names: Samadi
+        given-names: Ahmadreza
+    url: "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0"

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "Samadi2026SearchJudgments",
+    "type": "software",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "Which AI search results need a review?",
+    "version": "1.0.0",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "note": "Offline tool and simulation. Input rankings come from the separate release display-depth-v1.0.0.",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/review-judgments-v1.0.0"
+  }
+]

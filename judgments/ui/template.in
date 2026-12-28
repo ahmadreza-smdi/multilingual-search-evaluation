@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'; object-src 'none'">
+<meta name="author" content="Ahmadreza Samadi">
+<title>Which AI search results need a review? · Ahmadreza Samadi</title>
+<style>
+@font-face{font-family:Sora;font-weight:100 800;src:url(data:font/woff2;base64,@@sora@@)}
+@font-face{font-family:Vazir;font-weight:100 900;src:url(data:font/woff2;base64,@@vazir@@)}
+@@css@@
+</style></head>
+<body><main>
+<header><div class="identity"><strong>Ahmadreza Samadi</strong><span data-i="series"></span></div>
+<label><span class="sr" data-i="language"></span><select id="language"><option value="en">English</option><option lang="fa" value="fa">فارسی</option><option lang="ar" value="ar">العربية</option></select></label></header>
+<section class="intro"><h1 data-i="heading"></h1><p data-i="lead"></p></section>
+<div class="bar">
+<label class="grow"><span data-i="basis"></span><select id="mode"></select></label>
+<label><span data-i="depth"></span><select id="k"></select></label>
+<button id="custom" data-i="import"></button><button id="remove" data-i="remove" hidden></button>
+</div>
+<details id="input"><summary data-i="yourData"></summary>
+<p data-i="instructions"></p>
+<pre dir="ltr">query_id,article_id,before,after,judgment
+q1,a,1,1,0
+q1,b,2,-,1
+q1,c,-,2,?</pre>
+<p data-i="limits"></p><label for="upload" data-i="pick"></label><input type="file" id="upload" accept=".csv,text/csv,text/plain">
+<label for="paste" data-i="paste"></label><textarea dir="ltr" id="paste" spellcheck="false" autocomplete="off" autocapitalize="off" rows="5"></textarea>
+<div class="controls"><label><span data-i="depth"></span><input id="number" type="number" step="1" min="1" max="999" value="2"></label>
+<button data-i="start" class="primary" id="start"></button><button data-i="sample" id="sample"></button></div>
+<p id="inputmessage" role="alert"></p>
+</details>
+<p id="origin"></p>
+<section id="results" aria-label="Summary">
+<div class="numbers" id="stats"></div>
+<p class="story" id="story"></p>
+<div class="progress"><div id="fill"></div></div>
+<p id="progress"></p>
+</section>
+<section id="inspector">
+<div class="switch"><label class="grow"><span data-i="question"></span><select id="case"></select></label><button id="next" data-i="next"></button></div>
+<div class="detail"><p id="situation"></p><h2 id="query" dir="auto"></h2><p id="parallel"></p><p id="context"></p></div>
+<table id="matrix"><thead><tr><th data-i="option" scope="col"></th><th data-i="old" scope="col"></th><th data-i="new" scope="col"></th><th data-i="use" scope="col"></th></tr></thead>
+<tbody id="rows"></tbody></table>
+<p id="hint"></p>
+<div class="ask" id="ask">
+<h3 id="prompt"></h3>
+<div class="controls"><button id="no" data-i="no"></button><button id="yes" data-i="yes"></button><button id="rule" data-i="replay"></button></div></div>
+<div class="controls"><button id="undo" data-i="undo"></button><button id="reset" data-i="reset"></button><button id="finish" data-i="all"></button></div>
+<p class="note" id="status" role="status"></p>
+<div id="family"><h3 data-i="family"></h3><p data-i="paired"></p><div class="controls" id="languages"></div></div>
+</section>
+<section class="downloads"><h2 data-i="save"></h2><p data-i="saveHint"></p><div class="controls"><button id="sheet" data-i="data"></button><button id="audit" data-i="audit"></button></div></section>
+<details><summary data-i="method"></summary><p id="explanation"></p><p data-i="definition"></p><p data-i="conditions"></p><p data-i="format"></p></details>
+<details id="source"><summary data-i="cite"></summary><p data-i="credit"></p><p dir="ltr">Samadi, Ahmadreza (2026). <i>Which AI search results need a review?</i> Local analysis of edit 281, display-depth-v1.0.0. Original study and data</p><code dir="ltr">https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/display-depth-v1.0.0</code><p data-i="notice"></p><details><summary data-i="fonts"></summary><pre dir="ltr">@@license@@</pre></details></details>
+<footer>Ahmadreza Samadi · 2026 <span data-i="offline"></span></footer>
+<noscript>Open this file in a browser with JavaScript enabled. The Python version is included in the project.</noscript>
+</main>
+<script>@@engine@@
+const payload=@@content@@;
+@@script@@</script></body></html>
