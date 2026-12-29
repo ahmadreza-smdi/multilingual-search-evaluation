@@ -54,6 +54,10 @@ I tried all seven remaining additions after each of those 19 edits. This extra t
 
 See the [133 follow-up trials](results/repairs.csv). After a fix, rerun the entire question list.
 
+## How do I test a semantic search repair?
+
+An edit can keep every recent success and leave an earlier mistake in place. In this follow-up, 44 of 133 trials kept every correct answer from the last edit. Only 4 also kept every correct answer from the original version. [Compare three search exports offline](REPAIR.md) or inspect the [trial decisions](results/retention.csv).
+
 ## Check your own exports
 
 Download and extract the [versioned study](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/archive/refs/tags/v1.0.0.zip). From the folder, run this example with Python 3.12 or later. No package installation, model or network is needed.
