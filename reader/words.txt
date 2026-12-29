@@ -1,0 +1,46 @@
+tag|Search regression test|آزمون افت کیفیت جست‌وجو|اختبار تراجع جودة البحث
+title|Did the fix bring back the right answer?|آیا اصلاح جست‌وجو پاسخ درست را برگرداند؟|هل أعاد التعديل الإجابة الصحيحة؟
+lead|Compare the first result for the same questions in three versions. Keep track of every answer that worked in either earlier version.|نتیجهٔ اول جست‌وجوی پرسش‌های یکسان را در سه نسخه مقایسه کنید. پاسخ‌های درست هر دو نسخهٔ قبلی را در نظر بگیرید.|قارن أول نتيجة للأسئلة نفسها في ثلاث نسخ. تتبّع كل إجابة كانت صحيحة في أيّ من النسختين السابقتين.
+choose|Try a change|یک تغییر را امتحان کنید|جرّب تعديلًا
+dropoff|Taxi destination|مقصد تاکسی|وجهة الرحلة
+card|Bank card|کارت بانکی|البطاقة المصرفية
+own|My data|داده‌های من|بياناتي
+dropoffStory|After an edit about cash, two questions about a bank card went to the wrong page. Adding a taxi example kept every recent success. Did that help the cardholders?|بعد از تغییر مثال پول نقد، دو پرسش دربارهٔ کارت بانکی به صفحهٔ اشتباه رسیدند. افزودن مثال تاکسی همهٔ پاسخ‌های درست نسخهٔ قبلی را حفظ کرد. آیا مشکل کارت هم حل شد؟|بعد تعديل عن النقود، صار سؤالان عن البطاقة يقودان إلى الصفحة الخطأ. أبقى مثال سيارة الأجرة كل إجابات النسخة السابقة الصحيحة. فهل حلّ مشكلة البطاقة؟
+cardStory|Try a card example instead. Both lost answers return. A third question, in Persian, gets the right answer for the first time.|با افزودن مثال کارت، هر دو پاسخ از دست رفته برمی‌گردند. یک پرسش فارسی دیگر هم برای نخستین بار پاسخ درست می‌گیرد.|مع إضافة مثال البطاقة تعود الإجابتان المفقودتان. ويحصل سؤال آخر بالفارسية على إجابة صحيحة لأول مرة.
+ownStory|Use the same question IDs and expected pages throughout. One correct page per question. If several pages are valid, review them separately.|شناسهٔ پرسش و صفحهٔ درست را ثابت نگه دارید. برای هر پرسش یک صفحهٔ درست در نظر بگیرید. اگر چند پاسخ معتبرند، آن‌ها را جدا بررسی کنید.|ثبّت معرّف كل سؤال وصفحته الصحيحة في النسخ الثلاث. إذا كان للسؤال أكثر من صفحة صحيحة فراجعه على حدة.
+inputs|View or edit the four lists|مشاهده یا ویرایش چهار فهرست|عرض القوائم الأربع أو تعديلها
+format|Keep each header. Paste 1–10,000 rows of comma-separated codes. Start each code with an English letter or digit. Use up to 96 letters, digits, dots, underscores or hyphens. No quotes or spaces. Case matters. Use a distinct code for no result.|سطر عنوان را حفظ کنید. از ۱ تا ۱۰٬۰۰۰ سطر با ویرگول انگلیسی وارد کنید. هر کد با حرف یا رقم انگلیسی شروع شود. حداکثر ۹۶ حرف و رقم انگلیسی، نقطه، زیرخط یا خط تیره مجاز است. فاصله یا گیومه نگذارید. بزرگی حروف مهم است. برای جست‌وجوی بی‌نتیجه کدی جدا بگذارید.|اترك عناوين الأعمدة وأدخل من ١ إلى ١٠٬٠٠٠ صف بفواصل إنجليزية. ابدأ كل رمز بحرف أو رقم إنجليزي. استخدم حتى ٩٦ حرفًا أو رقمًا إنجليزيًا أو نقطة أو شرطة سفلية أو شرطة. تجنّب الفراغات وعلامات الاقتباس. يهمّ حجم الحرف. خصص رمزًا لغياب النتيجة.
+privacy|Use anonymous IDs. Calculations stay in this file. Reports include IDs. Check long numbers and leading zeros when importing CSV into spreadsheets.|شناسه‌های ناشناس وارد کنید. محاسبات در همین فایل انجام می‌شود. گزارش شامل شناسه‌هاست. هنگام ورود فایل به صفحه‌گسترده، اعداد بلند و صفرهای ابتدایی را بررسی کنید.|استخدم معرّفات مجهولة. تتم الحسابات في هذا الملف. تتضمن التقارير المعرّفات. راجع الأرقام الطويلة والأصفار في البداية عند استيراد الملف إلى جداول البيانات.
+manifest|Answer key|کلید پاسخ|مفتاح الإجابة
+original|Original|نسخهٔ اولیه|الأصل
+edit|First edit|تغییر اول|التعديل الأول
+candidate|Proposed fix|اصلاح پیشنهادی|الإصلاح المقترح
+check|Compare|مقایسه|قارن
+clear|Clear my data|پاک کردن داده‌های من|امسح بياناتي
+size|Enter 1–10,000 rows.|از ۱ تا ۱۰٬۰۰۰ سطر وارد کنید.|أدخل من ١ إلى ١٠٬٠٠٠ صف.
+head|Use the exact header shown in the example.|سطر عنوان را دقیقاً از نمونه بردارید.|انسخ عنوان الأعمدة من المثال كما هو.
+bad|Check the codes or a repeated ID on row {0}.|کدها یا شناسهٔ تکراری سطر {0} را بررسی کنید.|تحقق من الرموز أو المعرّف المكرّر في الصف {0}.
+wrong|Use every case ID from the key exactly once.|هر شناسهٔ کلید پاسخ را دقیقاً یک بار بیاورید.|أدخل كل معرّف في المفتاح مرة واحدة فقط.
+pending|Press Compare after editing the lists.|پس از ویرایش فهرست‌ها، مقایسه را بزنید.|اضغط على «قارن» بعد تعديل القوائم.
+checked|Checked {0} questions.|{0} پرسش بررسی شد.|عدد الأسئلة التي فُحصت {0}.
+empty|No earlier correct answer to check|پاسخ درست قبلی برای بررسی وجود ندارد|لا توجد إجابة سابقة صحيحة لفحصها
+regress|{0} of {1} earlier successes are missing|از {1} پاسخ درست قبلی، {0} مورد از دست رفته است|غابت {0} من أصل {1} إجابة كانت صحيحة من قبل
+kept|All {0} earlier successes retained|هر {0} پاسخ درست قبلی حفظ شد|بقيت الإجابات الصحيحة السابقة كلها وعددها {0}
+prior|Compared with the first edit alone, {0} of its {1} correct answers were lost.|در مقایسه با تغییر اول به‌تنهایی، از {1} پاسخ درست آن، {0} مورد از دست رفت.|بالمقارنة مع التعديل الأول وحده، فُقدت {0} من إجاباته الصحيحة البالغ عددها {1}.
+missed|The proposed fix misses {0} questions. All three versions missed {1}.|اصلاح پیشنهادی در {0} مورد خطا دارد. هر سه نسخه در {1} مورد خطا داشتند.|أخطأ الإصلاح المقترح في {0} من الأسئلة. وأخطأت النسخ الثلاث في {1} منها.
+trace|Which questions changed?|کدام پرسش‌ها تغییر کردند؟|أين تغيّرت الإجابة؟
+open|Original loss still open|خطای تغییر اول که هنوز باقی است|خسارة من التعديل الأول لم تُعالج
+gainLost|New improvement lost|بهبود از دست رفته|تحسّن لم يدم
+bothLost|Failed after two successes|خطا پس از دو پاسخ درست|خطأ بعد نجاحين
+fixed|Original answer restored|پاسخ درست اولیه بازگشت|عادت الإجابة الأصلية الصحيحة
+fresh|First correct on proposed fix|اولین پاسخ درست در اصلاح پیشنهادی|أول نجاح مع الإصلاح المقترح
+bothKept|Correct in all three|درست در هر سه نسخه|صحيحة في النسخ الثلاث
+gainKept|New improvement retained|بهبود حفظ شد|تحسّن مستمر
+never|Wrong in all three|خطا در هر سه نسخه|خاطئة في النسخ الثلاث
+limit|Counts cover all rows. Open a group to see up to 30 case IDs. Save the CSV for every row. The three figures above count correct answers.|شمارش شامل همهٔ سطرهاست. برای دیدن حداکثر ۳۰ شناسه هر گروه را باز کنید. برای همهٔ سطرها فایل را ذخیره کنید. سه عدد بالا شمار پاسخ‌های درست‌اند.|تشمل الأعداد كل الصفوف. افتح المجموعة لرؤية ما يصل إلى ٣٠ معرّفًا. احفظ الملف لجميع الصفوف. الأعداد الثلاثة أعلاه تخصّ الإجابات الصحيحة.
+save|Save results (CSV)|ذخیرهٔ نتایج (CSV)|حفظ النتائج (CSV)
+print|Print summary|چاپ خلاصه|طباعة الملخص
+why|Why compare both versions?|چرا هر دو نسخه را بررسی کنیم؟|لماذا نقارن بالنسختين؟
+facts|In 133 follow-up trials, 44 changes kept every correct result from the last version. Only four of those 44 kept every earlier success. The examples share the same 144 fictional questions.|در ۱۳۳ آزمون تکمیلی، ۴۴ تغییر همهٔ پاسخ‌های درست آخرین نسخه را حفظ کردند. از این ۴۴ تغییر فقط چهار مورد همهٔ پاسخ‌های درست هر دو نسخه را حفظ کردند. در مثال‌ها همان ۱۴۴ پرسش فرضی تکرار شده‌اند.|في ١٣٣ تجربة متابعة حافظ ٤٤ تعديلًا على كل الإجابات الصحيحة للنسخة السابقة. ومن هذه التعديلات حافظت أربعة فقط على كل الإجابات الصحيحة في النسختين. تتكرر الأسئلة الافتراضية نفسها وعددها ١٤٤.
+boundary|One model and 19 starting edits. These counts cannot predict a supplier’s error rate. AI assisted with the examples, code and translations. No independent review.|یک مدل و ۱۹ تغییر اولیه بررسی شد. این اعداد نرخ خطای تأمین‌کننده را پیش‌بینی نمی‌کنند. هوش مصنوعی در تهیهٔ مثال‌ها، کد و ترجمه کمک کرد. بازبینی مستقل انجام نشده است.|نموذج واحد و١٩ تعديلًا أوليًا. لا تتنبأ هذه الأعداد بمعدل خطأ المورّد. ساعد الذكاء الاصطناعي في إعداد الأمثلة والبرمجة والترجمة. لم تُجرَ مراجعة مستقلة.
+cite|Study, code and examples on GitHub|مطالعه، کد و مثال‌ها در گیت‌هاب|الدراسة والكود والأمثلة على GitHub

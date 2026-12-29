@@ -58,6 +58,8 @@ See the [133 follow-up trials](results/repairs.csv). After a fix, rerun the enti
 
 An edit can keep every recent success and leave an earlier mistake in place. In this follow-up, 44 of 133 trials kept every correct answer from the last edit. Only 4 also kept every correct answer from the original version. [Compare three search exports offline](REPAIR.md) or inspect the [trial decisions](results/retention.csv).
 
+[Try both repairs without Python](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html). Save the HTML file and open it locally. Switch between the taxi and card examples or paste anonymous IDs from three searches.
+
 ## Check your own exports
 
 Download and extract the [versioned study](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/archive/refs/tags/v1.0.0.zip). From the folder, run this example with Python 3.12 or later. No package installation, model or network is needed.

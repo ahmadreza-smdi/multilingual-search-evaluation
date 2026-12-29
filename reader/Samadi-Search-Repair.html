@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ahmadreza Samadi">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Z+EXaC0gCYipKCWNC+lP1tS361n82C7D26sqVywIOQA='; style-src 'sha256-SYVi8jooYyweEC+xTxkvQWI1YPqN6sznwNBxpU9Qee0='; base-uri 'none'; form-action 'none'">
+<title>Search regression test | Ahmadreza Samadi</title>
+<style>*{box-sizing:border-box}
+body{margin:0;color:#153a43;background:linear-gradient(125deg,#d9f9e9,#eef7ff);font:1.04rem/1.6 system-ui,sans-serif}
+main{width:min(100%,61rem);margin:auto;padding:clamp(.65rem,3vw,2rem);min-height:100vh;overflow-wrap:anywhere}
+header,.line{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}
+header{padding-bottom:1rem;border-bottom:1px solid #8fc0b6}
+.intro{color:#075953;font-weight:650;margin-bottom:.6rem}
+h1,h2{line-height:1.18;text-wrap:balance;margin:0 0 .85rem}
+h1{font-size:clamp(1.86rem,4.7vw,3rem);max-width:29ch;letter-spacing:-.03em}
+[dir=rtl] h1,[dir=rtl] h2{letter-spacing:normal;line-height:1.55}
+section{padding:clamp(.7rem,3.8vw,1.7rem);background:white;border:1px solid #aacfc8;border-radius:1.3rem;margin-block:1.3rem}
+button,select,textarea{padding:.52rem .7rem;max-width:100%;border:1px solid #437078;border-radius:.65rem;background:white;color:#113e45;font:inherit;min-height:2.9rem}
+button,select{cursor:pointer}
+button,label{font-weight:650}
+button:hover,button[aria-pressed=true]{background:#064f4c;color:white}
+:focus-visible{outline:3px solid #a03703;outline-offset:3px}
+input{display:block;width:100%;margin-top:.25rem;font-variant-numeric:tabular-nums}
+input[aria-invalid=true]{border:2px solid #982e04;background:#fff2eb}
+#warning{color:#8f2d00;font-weight:650}
+.pair{display:grid;grid-template-columns:1.04fr 1fr;gap:1.2rem}
+.pair>*{min-width:0}
+.pair section{margin-top:0}
+.fields,.totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.6rem),1fr));gap:.75rem}
+label{min-width:0}
+h3{font-size:1.05rem;margin-bottom:.6rem}
+.totals div{padding:.75rem;border-radius:.65rem;background:#e2f5ef}
+.totals strong,.best{display:block;color:#044e47;font-size:1.38rem;line-height:1.35;font-variant-numeric:tabular-nums}
+.best{font-weight:680}
+#split{font-weight:650}
+footer{padding-block:1.4rem;border-top:1px solid #8fc0b6}
+a{color:#004678;text-underline-offset:.18em}
+@media(max-width:46rem){.pair{grid-template-columns:1fr}}
+@media print{body{background:white;color:black;font-size:10pt}button,select,#examples{display:none}.pair{grid-template-columns:1fr 1fr}section{break-inside:avoid;padding:8pt}}
+
+textarea{display:block;width:100%;margin-top:.5rem;font:1rem/1.5 ui-monospace,monospace;resize:vertical;min-height:8rem}
+textarea[aria-invalid=true]{border:2px solid #982e04;background:#fff2eb}
+details{margin:1rem auto}
+summary{cursor:pointer;color:#004678;text-decoration:underline;text-underline-offset:.2rem}
+[data-match=false]{color:#8f2d00!important}
+li+li{margin-block-start:.7rem}
+
+#choices .line{justify-content:flex-start}.pair{margin-block:1.2rem}
+#status{margin-top:.7rem;font-weight:650}#status:empty{margin:0}
+.codes{font:1rem/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+#report .totals{grid-template-columns:repeat(auto-fit,minmax(min(100%,12.3rem),1fr))}
+#check{background:#064f4c;color:white}
+#trace details{margin:.5rem 0;border-bottom:1px solid #d5e7e2}
+#trace summary{padding-block:.46rem;text-decoration:none}
+#trace summary:hover{text-decoration:underline}
+#trace details[open] summary{font-weight:650}
+@media print{#panel,#status,#limit,header select{display:none}#report{break-inside:auto}}
+</style>
+</head>
+<body><main>
+<header><bdi><strong>Ahmadreza Samadi</strong> / Business AI</bdi><select id="lang" dir="ltr" aria-label="Language · زبان · اللغة"><option value="en">English</option><option value="fa">فارسی</option><option value="ar">العربية</option></select></header>
+<p class="intro" data-copy="tag"></p>
+<h1 data-copy="title"></h1>
+<p data-copy="lead"></p>
+<noscript>Enable JavaScript locally to compare runs. The taxi example keeps all 83 recent successes but misses two earlier answers. The card example keeps all 85 and gets one more right.</noscript>
+<section id="choices">
+<h2 data-copy="choose"></h2>
+<div class="line"><button id="dropoff" data-copy="dropoff"></button><button id="card" data-copy="card"></button><button id="own" data-copy="own"></button></div>
+<p id="story"></p>
+<details id="panel">
+<summary data-copy="inputs"></summary>
+<p id="format" data-copy="format"></p><p data-copy="privacy"></p>
+<div class="pair"><div><label for="manifest" data-copy="manifest"></label><textarea id="manifest" rows="5" spellcheck="false" dir="ltr" autocomplete="off" autocapitalize="off" aria-describedby="format"></textarea></div><div><label for="original" data-copy="original"></label><textarea id="original" rows="5" spellcheck="false" dir="ltr" autocomplete="off" autocapitalize="off" aria-describedby="format"></textarea></div><div><label for="edit" data-copy="edit"></label><textarea id="edit" rows="5" spellcheck="false" dir="ltr" autocomplete="off" autocapitalize="off" aria-describedby="format"></textarea></div><div><label for="candidate" data-copy="candidate"></label><textarea id="candidate" rows="5" spellcheck="false" dir="ltr" autocomplete="off" autocapitalize="off" aria-describedby="format"></textarea></div></div>
+<div class="line"><button id="check" data-copy="check"></button><button id="clear" data-copy="clear"></button></div>
+</details>
+<div id="warning" role="alert"></div><div id="status" role="status" aria-atomic="true"></div>
+</section>
+<section id="report" hidden>
+<h2 id="verdict"></h2>
+<div class="totals"><div><span data-copy="original"></span><strong dir="ltr" id="count0"></strong></div><div><span data-copy="edit"></span><strong dir="ltr" id="count1"></strong></div><div><span data-copy="candidate"></span><strong dir="ltr" id="count2"></strong></div></div>
+<p id="prior"></p><p id="caution"></p>
+<h3 data-copy="trace"></h3>
+<div id="trace"></div>
+<p id="limit" data-copy="limit"></p>
+<div class="line"><button id="save" data-copy="save"></button><button id="print" data-copy="print"></button></div>
+</section>
+<section>
+<h2 data-copy="why"></h2><p data-copy="facts"></p><p data-copy="boundary"></p>
+<a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/REPAIR.md" rel="noreferrer" data-copy="cite"></a>
+</section>
+</main><script>"use strict";
+function read(text, header) {
+  if(text.length > 3000000) throw new Error("size");
+  const lines=text.replace(/^\uFEFF/,"").replace(/\r\n/g,"\n").split("\n");
+  if(lines.at(-1)==="") lines.pop();
+  if(lines.shift()!==header) throw new Error("head");
+  if(!lines.length || lines.length>10000) throw new Error("size");
+  const out=new Map(), n=header.split(",").length;
+  for(const [i,line] of lines.entries()) {
+    const row=line.split(",");
+    if(row.length!==n || !row.every(x=>/^[A-Za-z0-9][A-Za-z0-9._-]{0,95}$/.test(x)) || out.has(row[0])) {
+      const problem=new Error("bad");
+      problem.line=i+2;
+      throw problem;
+    }
+    out.set(row[0], row.slice(1));
+  }
+  return out;
+}
+
+const keys=["manifest","original","edit","candidate"];
+const headers=["case,language,expected","case,result","case,result","case,result"];
+const bins=["never","fresh","gainLost","gainKept","open","fixed","bothLost","bothKept"];
+function assess(inputs) {
+  const maps=[];
+  for(const [i,key] of keys.entries()) {
+    try {
+      const data=read(inputs[i],headers[i]);
+      if(i && (data.size!==maps[0].size || [...data.keys()].some(k=>!maps[0].has(k)))) {
+        throw new Error("wrong");
+      }
+      maps.push(data);
+    } catch(e) { e.field=key; throw e; }
+  }
+  const sets=bins.map(()=>[]), scores=[0,0,0], rows=[];
+  const [book,...runs]=maps;
+  for(const [id,[language,expected]] of book) {
+    const answers=runs.map(m=>m.get(id)[0]);
+    const status=answers.map((value,i)=>{
+      const right=Number(value===expected);
+      scores[i]+=right;
+      return right;
+    }).reduce((n,k)=>2*n+k,0);
+    sets[status].push(id);
+    rows.push([id,language,expected,...answers,bins[status]].join(","));
+  }
+  const earlier=book.size-sets[0].length-sets[1].length;
+  const lost=sets[2].length+sets[4].length+sets[6].length;
+  return {scores,sets,rows,earlier,lost,total:book.size};
+}
+
+(() => {
+  const copy={"en":{"tag":"Search regression test","title":"Did the fix bring back the right answer?","lead":"Compare the first result for the same questions in three versions. Keep track of every answer that worked in either earlier version.","choose":"Try a change","dropoff":"Taxi destination","card":"Bank card","own":"My data","dropoffStory":"After an edit about cash, two questions about a bank card went to the wrong page. Adding a taxi example kept every recent success. Did that help the cardholders?","cardStory":"Try a card example instead. Both lost answers return. A third question, in Persian, gets the right answer for the first time.","ownStory":"Use the same question IDs and expected pages throughout. One correct page per question. If several pages are valid, review them separately.","inputs":"View or edit the four lists","format":"Keep each header. Paste 1–10,000 rows of comma-separated codes. Start each code with an English letter or digit. Use up to 96 letters, digits, dots, underscores or hyphens. No quotes or spaces. Case matters. Use a distinct code for no result.","privacy":"Use anonymous IDs. Calculations stay in this file. Reports include IDs. Check long numbers and leading zeros when importing CSV into spreadsheets.","manifest":"Answer key","original":"Original","edit":"First edit","candidate":"Proposed fix","check":"Compare","clear":"Clear my data","size":"Enter 1–10,000 rows.","head":"Use the exact header shown in the example.","bad":"Check the codes or a repeated ID on row {0}.","wrong":"Use every case ID from the key exactly once.","pending":"Press Compare after editing the lists.","checked":"Checked {0} questions.","empty":"No earlier correct answer to check","regress":"{0} of {1} earlier successes are missing","kept":"All {0} earlier successes retained","prior":"Compared with the first edit alone, {0} of its {1} correct answers were lost.","missed":"The proposed fix misses {0} questions. All three versions missed {1}.","trace":"Which questions changed?","open":"Original loss still open","gainLost":"New improvement lost","bothLost":"Failed after two successes","fixed":"Original answer restored","fresh":"First correct on proposed fix","bothKept":"Correct in all three","gainKept":"New improvement retained","never":"Wrong in all three","limit":"Counts cover all rows. Open a group to see up to 30 case IDs. Save the CSV for every row. The three figures above count correct answers.","save":"Save results (CSV)","print":"Print summary","why":"Why compare both versions?","facts":"In 133 follow-up trials, 44 changes kept every correct result from the last version. Only four of those 44 kept every earlier success. The examples share the same 144 fictional questions.","boundary":"One model and 19 starting edits. These counts cannot predict a supplier’s error rate. AI assisted with the examples, code and translations. No independent review.","cite":"Study, code and examples on GitHub"},"fa":{"tag":"آزمون افت کیفیت جست‌وجو","title":"آیا اصلاح جست‌وجو پاسخ درست را برگرداند؟","lead":"نتیجهٔ اول جست‌وجوی پرسش‌های یکسان را در سه نسخه مقایسه کنید. پاسخ‌های درست هر دو نسخهٔ قبلی را در نظر بگیرید.","choose":"یک تغییر را امتحان کنید","dropoff":"مقصد تاکسی","card":"کارت بانکی","own":"داده‌های من","dropoffStory":"بعد از تغییر مثال پول نقد، دو پرسش دربارهٔ کارت بانکی به صفحهٔ اشتباه رسیدند. افزودن مثال تاکسی همهٔ پاسخ‌های درست نسخهٔ قبلی را حفظ کرد. آیا مشکل کارت هم حل شد؟","cardStory":"با افزودن مثال کارت، هر دو پاسخ از دست رفته برمی‌گردند. یک پرسش فارسی دیگر هم برای نخستین بار پاسخ درست می‌گیرد.","ownStory":"شناسهٔ پرسش و صفحهٔ درست را ثابت نگه دارید. برای هر پرسش یک صفحهٔ درست در نظر بگیرید. اگر چند پاسخ معتبرند، آن‌ها را جدا بررسی کنید.","inputs":"مشاهده یا ویرایش چهار فهرست","format":"سطر عنوان را حفظ کنید. از ۱ تا ۱۰٬۰۰۰ سطر با ویرگول انگلیسی وارد کنید. هر کد با حرف یا رقم انگلیسی شروع شود. حداکثر ۹۶ حرف و رقم انگلیسی، نقطه، زیرخط یا خط تیره مجاز است. فاصله یا گیومه نگذارید. بزرگی حروف مهم است. برای جست‌وجوی بی‌نتیجه کدی جدا بگذارید.","privacy":"شناسه‌های ناشناس وارد کنید. محاسبات در همین فایل انجام می‌شود. گزارش شامل شناسه‌هاست. هنگام ورود فایل به صفحه‌گسترده، اعداد بلند و صفرهای ابتدایی را بررسی کنید.","manifest":"کلید پاسخ","original":"نسخهٔ اولیه","edit":"تغییر اول","candidate":"اصلاح پیشنهادی","check":"مقایسه","clear":"پاک کردن داده‌های من","size":"از ۱ تا ۱۰٬۰۰۰ سطر وارد کنید.","head":"سطر عنوان را دقیقاً از نمونه بردارید.","bad":"کدها یا شناسهٔ تکراری سطر {0} را بررسی کنید.","wrong":"هر شناسهٔ کلید پاسخ را دقیقاً یک بار بیاورید.","pending":"پس از ویرایش فهرست‌ها، مقایسه را بزنید.","checked":"{0} پرسش بررسی شد.","empty":"پاسخ درست قبلی برای بررسی وجود ندارد","regress":"از {1} پاسخ درست قبلی، {0} مورد از دست رفته است","kept":"هر {0} پاسخ درست قبلی حفظ شد","prior":"در مقایسه با تغییر اول به‌تنهایی، از {1} پاسخ درست آن، {0} مورد از دست رفت.","missed":"اصلاح پیشنهادی در {0} مورد خطا دارد. هر سه نسخه در {1} مورد خطا داشتند.","trace":"کدام پرسش‌ها تغییر کردند؟","open":"خطای تغییر اول که هنوز باقی است","gainLost":"بهبود از دست رفته","bothLost":"خطا پس از دو پاسخ درست","fixed":"پاسخ درست اولیه بازگشت","fresh":"اولین پاسخ درست در اصلاح پیشنهادی","bothKept":"درست در هر سه نسخه","gainKept":"بهبود حفظ شد","never":"خطا در هر سه نسخه","limit":"شمارش شامل همهٔ سطرهاست. برای دیدن حداکثر ۳۰ شناسه هر گروه را باز کنید. برای همهٔ سطرها فایل را ذخیره کنید. سه عدد بالا شمار پاسخ‌های درست‌اند.","save":"ذخیرهٔ نتایج (CSV)","print":"چاپ خلاصه","why":"چرا هر دو نسخه را بررسی کنیم؟","facts":"در ۱۳۳ آزمون تکمیلی، ۴۴ تغییر همهٔ پاسخ‌های درست آخرین نسخه را حفظ کردند. از این ۴۴ تغییر فقط چهار مورد همهٔ پاسخ‌های درست هر دو نسخه را حفظ کردند. در مثال‌ها همان ۱۴۴ پرسش فرضی تکرار شده‌اند.","boundary":"یک مدل و ۱۹ تغییر اولیه بررسی شد. این اعداد نرخ خطای تأمین‌کننده را پیش‌بینی نمی‌کنند. هوش مصنوعی در تهیهٔ مثال‌ها، کد و ترجمه کمک کرد. بازبینی مستقل انجام نشده است.","cite":"مطالعه، کد و مثال‌ها در گیت‌هاب"},"ar":{"tag":"اختبار تراجع جودة البحث","title":"هل أعاد التعديل الإجابة الصحيحة؟","lead":"قارن أول نتيجة للأسئلة نفسها في ثلاث نسخ. تتبّع كل إجابة كانت صحيحة في أيّ من النسختين السابقتين.","choose":"جرّب تعديلًا","dropoff":"وجهة الرحلة","card":"البطاقة المصرفية","own":"بياناتي","dropoffStory":"بعد تعديل عن النقود، صار سؤالان عن البطاقة يقودان إلى الصفحة الخطأ. أبقى مثال سيارة الأجرة كل إجابات النسخة السابقة الصحيحة. فهل حلّ مشكلة البطاقة؟","cardStory":"مع إضافة مثال البطاقة تعود الإجابتان المفقودتان. ويحصل سؤال آخر بالفارسية على إجابة صحيحة لأول مرة.","ownStory":"ثبّت معرّف كل سؤال وصفحته الصحيحة في النسخ الثلاث. إذا كان للسؤال أكثر من صفحة صحيحة فراجعه على حدة.","inputs":"عرض القوائم الأربع أو تعديلها","format":"اترك عناوين الأعمدة وأدخل من ١ إلى ١٠٬٠٠٠ صف بفواصل إنجليزية. ابدأ كل رمز بحرف أو رقم إنجليزي. استخدم حتى ٩٦ حرفًا أو رقمًا إنجليزيًا أو نقطة أو شرطة سفلية أو شرطة. تجنّب الفراغات وعلامات الاقتباس. يهمّ حجم الحرف. خصص رمزًا لغياب النتيجة.","privacy":"استخدم معرّفات مجهولة. تتم الحسابات في هذا الملف. تتضمن التقارير المعرّفات. راجع الأرقام الطويلة والأصفار في البداية عند استيراد الملف إلى جداول البيانات.","manifest":"مفتاح الإجابة","original":"الأصل","edit":"التعديل الأول","candidate":"الإصلاح المقترح","check":"قارن","clear":"امسح بياناتي","size":"أدخل من ١ إلى ١٠٬٠٠٠ صف.","head":"انسخ عنوان الأعمدة من المثال كما هو.","bad":"تحقق من الرموز أو المعرّف المكرّر في الصف {0}.","wrong":"أدخل كل معرّف في المفتاح مرة واحدة فقط.","pending":"اضغط على «قارن» بعد تعديل القوائم.","checked":"عدد الأسئلة التي فُحصت {0}.","empty":"لا توجد إجابة سابقة صحيحة لفحصها","regress":"غابت {0} من أصل {1} إجابة كانت صحيحة من قبل","kept":"بقيت الإجابات الصحيحة السابقة كلها وعددها {0}","prior":"بالمقارنة مع التعديل الأول وحده، فُقدت {0} من إجاباته الصحيحة البالغ عددها {1}.","missed":"أخطأ الإصلاح المقترح في {0} من الأسئلة. وأخطأت النسخ الثلاث في {1} منها.","trace":"أين تغيّرت الإجابة؟","open":"خسارة من التعديل الأول لم تُعالج","gainLost":"تحسّن لم يدم","bothLost":"خطأ بعد نجاحين","fixed":"عادت الإجابة الأصلية الصحيحة","fresh":"أول نجاح مع الإصلاح المقترح","bothKept":"صحيحة في النسخ الثلاث","gainKept":"تحسّن مستمر","never":"خاطئة في النسخ الثلاث","limit":"تشمل الأعداد كل الصفوف. افتح المجموعة لرؤية ما يصل إلى ٣٠ معرّفًا. احفظ الملف لجميع الصفوف. الأعداد الثلاثة أعلاه تخصّ الإجابات الصحيحة.","save":"حفظ النتائج (CSV)","print":"طباعة الملخص","why":"لماذا نقارن بالنسختين؟","facts":"في ١٣٣ تجربة متابعة حافظ ٤٤ تعديلًا على كل الإجابات الصحيحة للنسخة السابقة. ومن هذه التعديلات حافظت أربعة فقط على كل الإجابات الصحيحة في النسختين. تتكرر الأسئلة الافتراضية نفسها وعددها ١٤٤.","boundary":"نموذج واحد و١٩ تعديلًا أوليًا. لا تتنبأ هذه الأعداد بمعدل خطأ المورّد. ساعد الذكاء الاصطناعي في إعداد الأمثلة والبرمجة والترجمة. لم تُجرَ مراجعة مستقلة.","cite":"الدراسة والكود والأمثلة على GitHub"}}, samples={"manifest":"case,language,expected\nen-1-1A,en,1A\nen-1-1B,en,1B\nen-1-2A,en,2A\nen-1-2B,en,2B\nen-1-3A,en,3A\nen-1-3B,en,3B\nen-1-4A,en,4A\nen-1-4B,en,4B\nen-1-5A,en,5A\nen-1-5B,en,5B\nen-1-6A,en,6A\nen-1-6B,en,6B\nen-1-7A,en,7A\nen-1-7B,en,7B\nen-1-8A,en,8A\nen-1-8B,en,8B\nen-2-1A,en,1A\nen-2-1B,en,1B\nen-2-2A,en,2A\nen-2-2B,en,2B\nen-2-3A,en,3A\nen-2-3B,en,3B\nen-2-4A,en,4A\nen-2-4B,en,4B\nen-2-5A,en,5A\nen-2-5B,en,5B\nen-2-6A,en,6A\nen-2-6B,en,6B\nen-2-7A,en,7A\nen-2-7B,en,7B\nen-2-8A,en,8A\nen-2-8B,en,8B\nen-3-1A,en,1A\nen-3-1B,en,1B\nen-3-2A,en,2A\nen-3-2B,en,2B\nen-3-3A,en,3A\nen-3-3B,en,3B\nen-3-4A,en,4A\nen-3-4B,en,4B\nen-3-5A,en,5A\nen-3-5B,en,5B\nen-3-6A,en,6A\nen-3-6B,en,6B\nen-3-7A,en,7A\nen-3-7B,en,7B\nen-3-8A,en,8A\nen-3-8B,en,8B\nfa-1-1A,fa,1A\nfa-1-1B,fa,1B\nfa-1-2A,fa,2A\nfa-1-2B,fa,2B\nfa-1-3A,fa,3A\nfa-1-3B,fa,3B\nfa-1-4A,fa,4A\nfa-1-4B,fa,4B\nfa-1-5A,fa,5A\nfa-1-5B,fa,5B\nfa-1-6A,fa,6A\nfa-1-6B,fa,6B\nfa-1-7A,fa,7A\nfa-1-7B,fa,7B\nfa-1-8A,fa,8A\nfa-1-8B,fa,8B\nfa-2-1A,fa,1A\nfa-2-1B,fa,1B\nfa-2-2A,fa,2A\nfa-2-2B,fa,2B\nfa-2-3A,fa,3A\nfa-2-3B,fa,3B\nfa-2-4A,fa,4A\nfa-2-4B,fa,4B\nfa-2-5A,fa,5A\nfa-2-5B,fa,5B\nfa-2-6A,fa,6A\nfa-2-6B,fa,6B\nfa-2-7A,fa,7A\nfa-2-7B,fa,7B\nfa-2-8A,fa,8A\nfa-2-8B,fa,8B\nfa-3-1A,fa,1A\nfa-3-1B,fa,1B\nfa-3-2A,fa,2A\nfa-3-2B,fa,2B\nfa-3-3A,fa,3A\nfa-3-3B,fa,3B\nfa-3-4A,fa,4A\nfa-3-4B,fa,4B\nfa-3-5A,fa,5A\nfa-3-5B,fa,5B\nfa-3-6A,fa,6A\nfa-3-6B,fa,6B\nfa-3-7A,fa,7A\nfa-3-7B,fa,7B\nfa-3-8A,fa,8A\nfa-3-8B,fa,8B\nar-1-1A,ar,1A\nar-1-1B,ar,1B\nar-1-2A,ar,2A\nar-1-2B,ar,2B\nar-1-3A,ar,3A\nar-1-3B,ar,3B\nar-1-4A,ar,4A\nar-1-4B,ar,4B\nar-1-5A,ar,5A\nar-1-5B,ar,5B\nar-1-6A,ar,6A\nar-1-6B,ar,6B\nar-1-7A,ar,7A\nar-1-7B,ar,7B\nar-1-8A,ar,8A\nar-1-8B,ar,8B\nar-2-1A,ar,1A\nar-2-1B,ar,1B\nar-2-2A,ar,2A\nar-2-2B,ar,2B\nar-2-3A,ar,3A\nar-2-3B,ar,3B\nar-2-4A,ar,4A\nar-2-4B,ar,4B\nar-2-5A,ar,5A\nar-2-5B,ar,5B\nar-2-6A,ar,6A\nar-2-6B,ar,6B\nar-2-7A,ar,7A\nar-2-7B,ar,7B\nar-2-8A,ar,8A\nar-2-8B,ar,8B\nar-3-1A,ar,1A\nar-3-1B,ar,1B\nar-3-2A,ar,2A\nar-3-2B,ar,2B\nar-3-3A,ar,3A\nar-3-3B,ar,3B\nar-3-4A,ar,4A\nar-3-4B,ar,4B\nar-3-5A,ar,5A\nar-3-5B,ar,5B\nar-3-6A,ar,6A\nar-3-6B,ar,6B\nar-3-7A,ar,7A\nar-3-7B,ar,7B\nar-3-8A,ar,8A\nar-3-8B,ar,8B\n","before":"case,result\nen-1-1A,1A\nen-1-1B,6B\nen-1-2A,2A\nen-1-2B,2A\nen-1-3A,2A\nen-1-3B,3A\nen-1-4A,4A\nen-1-4B,4B\nen-1-5A,5A\nen-1-5B,5A\nen-1-6A,6A\nen-1-6B,6B\nen-1-7A,7A\nen-1-7B,7A\nen-1-8A,8A\nen-1-8B,8B\nen-2-1A,1A\nen-2-1B,6A\nen-2-2A,2A\nen-2-2B,2B\nen-2-3A,2A\nen-2-3B,3B\nen-2-4A,4A\nen-2-4B,4B\nen-2-5A,5B\nen-2-5B,5B\nen-2-6A,6A\nen-2-6B,6A\nen-2-7A,7B\nen-2-7B,7B\nen-2-8A,8A\nen-2-8B,8B\nen-3-1A,1A\nen-3-1B,1B\nen-3-2A,3A\nen-3-2B,2B\nen-3-3A,3B\nen-3-3B,3A\nen-3-4A,5B\nen-3-4B,2A\nen-3-5A,6A\nen-3-5B,1A\nen-3-6A,6A\nen-3-6B,6B\nen-3-7A,7A\nen-3-7B,7A\nen-3-8A,3A\nen-3-8B,8B\nfa-1-1A,1A\nfa-1-1B,3A\nfa-1-2A,2A\nfa-1-2B,2A\nfa-1-3A,3B\nfa-1-3B,3B\nfa-1-4A,5B\nfa-1-4B,3B\nfa-1-5A,5B\nfa-1-5B,5B\nfa-1-6A,6A\nfa-1-6B,6A\nfa-1-7A,7B\nfa-1-7B,7A\nfa-1-8A,8A\nfa-1-8B,8B\nfa-2-1A,6A\nfa-2-1B,3A\nfa-2-2A,3A\nfa-2-2B,2B\nfa-2-3A,2A\nfa-2-3B,3B\nfa-2-4A,2A\nfa-2-4B,2B\nfa-2-5A,2B\nfa-2-5B,5B\nfa-2-6A,6A\nfa-2-6B,6A\nfa-2-7A,7B\nfa-2-7B,7B\nfa-2-8A,8A\nfa-2-8B,8A\nfa-3-1A,6A\nfa-3-1B,1B\nfa-3-2A,2B\nfa-3-2B,2B\nfa-3-3A,2A\nfa-3-3B,3B\nfa-3-4A,4A\nfa-3-4B,4B\nfa-3-5A,5B\nfa-3-5B,5B\nfa-3-6A,6A\nfa-3-6B,6B\nfa-3-7A,7B\nfa-3-7B,7A\nfa-3-8A,8A\nfa-3-8B,8B\nar-1-1A,1A\nar-1-1B,6B\nar-1-2A,2A\nar-1-2B,2B\nar-1-3A,3B\nar-1-3B,3B\nar-1-4A,4A\nar-1-4B,4A\nar-1-5A,5B\nar-1-5B,5B\nar-1-6A,4A\nar-1-6B,4A\nar-1-7A,7A\nar-1-7B,7A\nar-1-8A,8A\nar-1-8B,8B\nar-2-1A,1A\nar-2-1B,1B\nar-2-2A,2A\nar-2-2B,2B\nar-2-3A,2A\nar-2-3B,3B\nar-2-4A,4A\nar-2-4B,4A\nar-2-5A,4A\nar-2-5B,5A\nar-2-6A,3B\nar-2-6B,3B\nar-2-7A,7A\nar-2-7B,7B\nar-2-8A,2A\nar-2-8B,8B\nar-3-1A,1A\nar-3-1B,5A\nar-3-2A,2A\nar-3-2B,2B\nar-3-3A,3A\nar-3-3B,3B\nar-3-4A,4A\nar-3-4B,4A\nar-3-5A,5A\nar-3-5B,5A\nar-3-6A,6A\nar-3-6B,6B\nar-3-7A,7B\nar-3-7B,7A\nar-3-8A,8A\nar-3-8B,2B\n","after":"case,result\nar-3-8B,2B\nar-3-8A,8A\nar-3-7B,7A\nar-3-7A,7B\nar-3-6B,6B\nar-3-6A,6A\nar-3-5B,5A\nar-3-5A,5A\nar-3-4B,4A\nar-3-4A,4A\nar-3-3B,3B\nar-3-3A,3A\nar-3-2B,2B\nar-3-2A,2A\nar-3-1B,1B\nar-3-1A,1A\nar-2-8B,8B\nar-2-8A,2A\nar-2-7B,7B\nar-2-7A,7A\nar-2-6B,1B\nar-2-6A,3B\nar-2-5B,5A\nar-2-5A,4A\nar-2-4B,4A\nar-2-4A,4A\nar-2-3B,3B\nar-2-3A,2A\nar-2-2B,2B\nar-2-2A,2A\nar-2-1B,1B\nar-2-1A,1A\nar-1-8B,8B\nar-1-8A,8A\nar-1-7B,7A\nar-1-7A,7A\nar-1-6B,4A\nar-1-6A,4A\nar-1-5B,5B\nar-1-5A,5B\nar-1-4B,4A\nar-1-4A,4A\nar-1-3B,3B\nar-1-3A,3B\nar-1-2B,2B\nar-1-2A,2A\nar-1-1B,1B\nar-1-1A,1A\nfa-3-8B,8B\nfa-3-8A,8A\nfa-3-7B,7A\nfa-3-7A,7B\nfa-3-6B,6B\nfa-3-6A,6A\nfa-3-5B,5B\nfa-3-5A,5B\nfa-3-4B,4B\nfa-3-4A,4A\nfa-3-3B,3B\nfa-3-3A,2A\nfa-3-2B,2B\nfa-3-2A,2B\nfa-3-1B,1B\nfa-3-1A,6A\nfa-2-8B,8A\nfa-2-8A,8A\nfa-2-7B,7B\nfa-2-7A,7B\nfa-2-6B,6A\nfa-2-6A,6A\nfa-2-5B,5B\nfa-2-5A,2B\nfa-2-4B,2B\nfa-2-4A,2A\nfa-2-3B,3B\nfa-2-3A,2A\nfa-2-2B,2B\nfa-2-2A,1B\nfa-2-1B,1B\nfa-2-1A,1B\nfa-1-8B,8B\nfa-1-8A,8A\nfa-1-7B,7A\nfa-1-7A,7B\nfa-1-6B,6A\nfa-1-6A,6A\nfa-1-5B,5B\nfa-1-5A,5B\nfa-1-4B,3B\nfa-1-4A,5B\nfa-1-3B,3B\nfa-1-3A,3B\nfa-1-2B,2A\nfa-1-2A,2A\nfa-1-1B,1B\nfa-1-1A,1B\nen-3-8B,8B\nen-3-8A,3A\nen-3-7B,7A\nen-3-7A,7A\nen-3-6B,6B\nen-3-6A,6A\nen-3-5B,1A\nen-3-5A,6A\nen-3-4B,2A\nen-3-4A,5B\nen-3-3B,3A\nen-3-3A,3B\nen-3-2B,2B\nen-3-2A,3A\nen-3-1B,1B\nen-3-1A,1A\nen-2-8B,8B\nen-2-8A,8A\nen-2-7B,7B\nen-2-7A,7B\nen-2-6B,6A\nen-2-6A,6A\nen-2-5B,5B\nen-2-5A,5B\nen-2-4B,4B\nen-2-4A,4A\nen-2-3B,3B\nen-2-3A,2A\nen-2-2B,2B\nen-2-2A,2A\nen-2-1B,1B\nen-2-1A,1A\nen-1-8B,8B\nen-1-8A,8A\nen-1-7B,7A\nen-1-7A,7A\nen-1-6B,6B\nen-1-6A,6A\nen-1-5B,5A\nen-1-5A,5A\nen-1-4B,4B\nen-1-4A,4A\nen-1-3B,3A\nen-1-3A,2A\nen-1-2B,2A\nen-1-2A,2A\nen-1-1B,1B\nen-1-1A,1B\n","dropoff":"case,result\nen-1-1A,1B\nen-1-1B,1B\nen-1-2A,2A\nen-1-2B,2A\nen-1-3A,2A\nen-1-3B,3A\nen-1-4A,4A\nen-1-4B,4B\nen-1-5A,5A\nen-1-5B,5A\nen-1-6A,6A\nen-1-6B,6B\nen-1-7A,7A\nen-1-7B,7A\nen-1-8A,8A\nen-1-8B,8B\nen-2-1A,1A\nen-2-1B,1B\nen-2-2A,2A\nen-2-2B,2B\nen-2-3A,2A\nen-2-3B,3B\nen-2-4A,4A\nen-2-4B,4B\nen-2-5A,5B\nen-2-5B,5B\nen-2-6A,6A\nen-2-6B,6A\nen-2-7A,7B\nen-2-7B,7B\nen-2-8A,8A\nen-2-8B,8B\nen-3-1A,1A\nen-3-1B,1B\nen-3-2A,3A\nen-3-2B,2B\nen-3-3A,3B\nen-3-3B,3A\nen-3-4A,5B\nen-3-4B,2A\nen-3-5A,6A\nen-3-5B,1A\nen-3-6A,6A\nen-3-6B,6B\nen-3-7A,7A\nen-3-7B,7A\nen-3-8A,3A\nen-3-8B,8B\nfa-1-1A,1B\nfa-1-1B,1B\nfa-1-2A,2A\nfa-1-2B,2A\nfa-1-3A,3B\nfa-1-3B,3B\nfa-1-4A,5B\nfa-1-4B,3B\nfa-1-5A,5B\nfa-1-5B,5B\nfa-1-6A,6A\nfa-1-6B,6A\nfa-1-7A,7B\nfa-1-7B,7A\nfa-1-8A,8A\nfa-1-8B,8B\nfa-2-1A,1B\nfa-2-1B,1B\nfa-2-2A,1B\nfa-2-2B,2B\nfa-2-3A,2A\nfa-2-3B,3B\nfa-2-4A,2A\nfa-2-4B,2B\nfa-2-5A,5B\nfa-2-5B,5B\nfa-2-6A,6A\nfa-2-6B,6A\nfa-2-7A,7B\nfa-2-7B,7B\nfa-2-8A,8A\nfa-2-8B,8A\nfa-3-1A,6A\nfa-3-1B,1B\nfa-3-2A,2B\nfa-3-2B,2B\nfa-3-3A,2A\nfa-3-3B,3B\nfa-3-4A,4A\nfa-3-4B,4B\nfa-3-5A,5B\nfa-3-5B,5B\nfa-3-6A,6A\nfa-3-6B,6B\nfa-3-7A,7B\nfa-3-7B,7A\nfa-3-8A,8A\nfa-3-8B,8B\nar-1-1A,1A\nar-1-1B,1B\nar-1-2A,2A\nar-1-2B,2B\nar-1-3A,3B\nar-1-3B,3B\nar-1-4A,4A\nar-1-4B,4A\nar-1-5A,5B\nar-1-5B,5B\nar-1-6A,4A\nar-1-6B,5B\nar-1-7A,7A\nar-1-7B,7A\nar-1-8A,8A\nar-1-8B,8B\nar-2-1A,1A\nar-2-1B,1B\nar-2-2A,2A\nar-2-2B,2B\nar-2-3A,2A\nar-2-3B,3B\nar-2-4A,4A\nar-2-4B,4A\nar-2-5A,5B\nar-2-5B,5A\nar-2-6A,5B\nar-2-6B,5B\nar-2-7A,7A\nar-2-7B,7B\nar-2-8A,2A\nar-2-8B,8B\nar-3-1A,1A\nar-3-1B,1B\nar-3-2A,2A\nar-3-2B,2B\nar-3-3A,3A\nar-3-3B,3B\nar-3-4A,4A\nar-3-4B,4A\nar-3-5A,5A\nar-3-5B,5A\nar-3-6A,6A\nar-3-6B,6B\nar-3-7A,7B\nar-3-7B,7A\nar-3-8A,8A\nar-3-8B,2B\n","card":"case,result\nen-1-1A,1A\nen-1-1B,1B\nen-1-2A,2A\nen-1-2B,2A\nen-1-3A,2A\nen-1-3B,3A\nen-1-4A,4A\nen-1-4B,4B\nen-1-5A,5A\nen-1-5B,5A\nen-1-6A,6A\nen-1-6B,6B\nen-1-7A,7A\nen-1-7B,7A\nen-1-8A,8A\nen-1-8B,8B\nen-2-1A,1A\nen-2-1B,1B\nen-2-2A,2A\nen-2-2B,2B\nen-2-3A,2A\nen-2-3B,3B\nen-2-4A,4A\nen-2-4B,4B\nen-2-5A,5B\nen-2-5B,5B\nen-2-6A,6A\nen-2-6B,6A\nen-2-7A,7B\nen-2-7B,7B\nen-2-8A,8A\nen-2-8B,8B\nen-3-1A,1A\nen-3-1B,1B\nen-3-2A,3A\nen-3-2B,2B\nen-3-3A,3B\nen-3-3B,3A\nen-3-4A,5B\nen-3-4B,2A\nen-3-5A,6A\nen-3-5B,1A\nen-3-6A,6A\nen-3-6B,6B\nen-3-7A,7A\nen-3-7B,7A\nen-3-8A,3A\nen-3-8B,8B\nfa-1-1A,1A\nfa-1-1B,1B\nfa-1-2A,2A\nfa-1-2B,2A\nfa-1-3A,3B\nfa-1-3B,3B\nfa-1-4A,5B\nfa-1-4B,3B\nfa-1-5A,5B\nfa-1-5B,5B\nfa-1-6A,6A\nfa-1-6B,6A\nfa-1-7A,7B\nfa-1-7B,7A\nfa-1-8A,8A\nfa-1-8B,8B\nfa-2-1A,1B\nfa-2-1B,1B\nfa-2-2A,1B\nfa-2-2B,2B\nfa-2-3A,2A\nfa-2-3B,3B\nfa-2-4A,2A\nfa-2-4B,2B\nfa-2-5A,2B\nfa-2-5B,5B\nfa-2-6A,6A\nfa-2-6B,6A\nfa-2-7A,7B\nfa-2-7B,7B\nfa-2-8A,8A\nfa-2-8B,8A\nfa-3-1A,1A\nfa-3-1B,1B\nfa-3-2A,2B\nfa-3-2B,2B\nfa-3-3A,2A\nfa-3-3B,3B\nfa-3-4A,4A\nfa-3-4B,4B\nfa-3-5A,5B\nfa-3-5B,5B\nfa-3-6A,6A\nfa-3-6B,6B\nfa-3-7A,7B\nfa-3-7B,7A\nfa-3-8A,8A\nfa-3-8B,8B\nar-1-1A,1A\nar-1-1B,1B\nar-1-2A,2A\nar-1-2B,2B\nar-1-3A,3B\nar-1-3B,3B\nar-1-4A,4A\nar-1-4B,4A\nar-1-5A,5B\nar-1-5B,5B\nar-1-6A,4A\nar-1-6B,4A\nar-1-7A,7A\nar-1-7B,7A\nar-1-8A,8A\nar-1-8B,8B\nar-2-1A,1A\nar-2-1B,1B\nar-2-2A,2A\nar-2-2B,2B\nar-2-3A,2A\nar-2-3B,3B\nar-2-4A,4A\nar-2-4B,4A\nar-2-5A,4A\nar-2-5B,5A\nar-2-6A,1A\nar-2-6B,1B\nar-2-7A,7A\nar-2-7B,7B\nar-2-8A,2A\nar-2-8B,8B\nar-3-1A,1A\nar-3-1B,1B\nar-3-2A,2A\nar-3-2B,2B\nar-3-3A,3A\nar-3-3B,3B\nar-3-4A,4A\nar-3-4B,4A\nar-3-5A,5A\nar-3-5B,5A\nar-3-6A,6A\nar-3-6B,6B\nar-3-7A,7B\nar-3-7B,7A\nar-3-8A,8A\nar-3-8B,2B\n"};
+  const el=id=>document.getElementById(id);
+  const fields=keys.map(el);
+  const language=()=>el("lang").value;
+  const digits=n=>String(n).replace(/[0-9]/g,k=>({en:"0123456789",fa:"۰۱۲۳۴۵۶۷۸۹",ar:"٠١٢٣٤٥٦٧٨٩"})[language()][k]);
+  const tr=(key,...values)=>copy[language()][key].replace(/\{(\d+)\}/g,(_,i)=>values[i]);
+  let mode="dropoff", report=null, draft=headers.map(x=>x+"\n"), problem=null;
+  function refresh() {
+    document.documentElement.lang=language();
+    document.documentElement.dir=language()==="en"?"ltr":"rtl";
+    document.title=tr("tag")+" | Ahmadreza Samadi";
+    for(const node of document.querySelectorAll("[data-copy]")) node.textContent=tr(node.dataset.copy);
+    for(const key of ["dropoff","card","own"]) el(key).setAttribute("aria-pressed",String(key===mode));
+    el("story").textContent=tr(mode+"Story");
+    el("report").hidden=!report;
+    el("trace").replaceChildren();
+    el("warning").textContent=problem?tr(problem.field)+" · "+tr(problem.message,digits(problem.line||0)):"";
+    for(const field of fields) field.setAttribute("aria-invalid",String(problem?.field===field.id));
+    if(!report) {
+      el("status").textContent=problem?"":tr("pending");
+      return;
+    }
+    const {scores,sets,total,lost,earlier}=report;
+    const message=!earlier?tr("empty"):lost?tr("regress",digits(lost),digits(earlier)):tr("kept",digits(earlier));
+    el("status").textContent=tr("checked",digits(total))+" "+message;
+    el("verdict").textContent=message;
+    el("verdict").dataset.match=String(!lost && earlier>0);
+    for(const [i,n] of scores.entries()) el("count"+i).textContent=digits(n)+" / "+digits(total);
+    el("prior").textContent=tr("prior",digits(sets[2].length+sets[6].length),digits(scores[1]));
+    el("caution").textContent=tr("missed",digits(total-scores[2]),digits(sets[0].length));
+    for(const i of [4,2,6,5,1,7,3,0]) {
+      const block=document.createElement("details"), label=document.createElement("summary");
+      label.textContent=tr(bins[i])+" · "+digits(sets[i].length);
+      block.append(label);
+      if(sets[i].length) {
+        const ids=document.createElement("p");
+        ids.dir="ltr";
+        ids.className="codes";
+        ids.textContent=sets[i].slice(0,30).join(", ");
+        block.append(ids);
+        block.open=[2,4,6].includes(i);
+      }
+      el("trace").append(block);
+    }
+  }
+  function check() {
+    problem=null;report=null;
+    try { report=assess(fields.map(f=>f.value)); }
+    catch(e) { if(!e.field) throw e; problem=e; el("panel").open=true; }
+    refresh();
+    if(problem) el(problem.field).focus();
+  }
+  function select(key) {
+    mode=key;
+    el("panel").open=mode==="own";
+    const values=mode==="own"?draft:[samples.manifest,samples.before,samples.after,samples[mode]];
+    fields.forEach((f,i)=>{f.value=values[i];});
+    if(mode!=="own") check();
+    else {problem=null;report=null;refresh();}
+  }
+  for(const field of fields) field.addEventListener("input",()=>{
+    mode="own";draft=fields.map(f=>f.value);problem=null;report=null;refresh();
+  });
+  for(const key of ["dropoff","card","own"]) el(key).addEventListener("click",()=>select(key));
+  el("clear").addEventListener("click",()=>{draft=headers.map(x=>x+"\n");select("own");fields[0].focus();});
+  el("check").addEventListener("click",check);
+  el("lang").addEventListener("change",refresh);
+  el("print").addEventListener("click",()=>{if(report) window.print();});
+  el("save").addEventListener("click",()=>{
+    if(!report) return;
+    const body=["case,language,expected,original,edit,candidate,outcome",...report.rows,""].join("\r\n");
+    const a=document.createElement("a");
+    a.download="search-comparison.csv";
+    a.href=URL.createObjectURL(new Blob([body],{type:"text/csv;charset=utf-8"}));
+    document.body.append(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  });
+  select("dropoff");
+})();
+</script></body></html>

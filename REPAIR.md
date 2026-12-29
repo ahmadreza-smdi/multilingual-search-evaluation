@@ -17,6 +17,14 @@ The original answered 79 of 144 fictional questions correctly. The cash edit fix
 
 Only the card addition meets this retention rule. It also gets one more Persian question right. The remaining 58 questions are still wrong. Passing this check establishes retention on these cases. A buyer still needs a quality target for the entire test.
 
+## Try both repairs in a browser
+
+[Save the HTML checker](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html) and open it locally. Switch between **Taxi destination** and **Bank card**. The first leaves two failures open. The second restores both. Select **My data** to paste your answer key and three runs or open the four sample lists to edit them. You can switch languages without changing the inputs.
+
+Use plain, unquoted CSV with the exact headers and 1 to 10,000 rows per list. Use anonymous codes. All calculations run locally. The exported CSV includes your IDs and results. Import ID columns as text to preserve long codes and leading zeros. The tool checks the codes supplied. A person still needs to verify the questions and expected pages.
+
+To verify the saved file, run `python3 -B reader/build.py` in the project folder. Use `node reader/test.cjs` to check the comparison logic with Node.js. The Python commands below work independently of the HTML reader.
+
 ## Run it locally
 
 [Download the current project](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/archive/refs/heads/main.zip) and extract it. Run the following separately from the top folder with Python 3.12 or later. These commands use the standard library and local files.

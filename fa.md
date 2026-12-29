@@ -38,6 +38,8 @@
 
 اگر فقط با نسخهٔ قبلی مقایسه کنیم، ممکن است خطایی قدیمی را نبینیم. در ۴۴ مورد از ۱۳۳ آزمایش، همهٔ پاسخ‌های درست نسخهٔ قبلی حفظ شدند. فقط در ۴ مورد از این ۴۴ آزمایش، همهٔ پاسخ‌های درست نسخهٔ اولیه هم حفظ شدند. [نتیجهٔ هر آزمایش](results/retention.csv)
 
+[دریافت ابزار مقایسه بدون نیاز به پایتون](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html). فایل را ذخیره و در مرورگر باز کنید. فارسی را انتخاب کنید و دو مثال کارت بانکی و مقصد تاکسی را مقایسه کنید.
+
 [نسخهٔ فعلی پروژه](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/archive/refs/heads/main.zip) را از حالت فشرده خارج کنید. در پوشهٔ اصلی با پایتون ۳٫۱۲ یا بالاتر این دستور را اجرا کنید.
 
 ~~~sh

@@ -38,6 +38,8 @@
 
 قد تُخفي المقارنة مع النسخة السابقة وحدها خطأً أقدم. في ٤٤ تجربة من أصل ١٣٣ بقيت كل إجابات النسخة السابقة الصحيحة سليمة. وفي ٤ تجارب فقط من تلك التجارب حافظ البحث أيضًا على كل الإجابات الصحيحة في النسخة الأصلية. [نتائج التجارب](results/retention.csv)
 
+[نزّل أداة المقارنة من دون بايثون](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-repair-v1.0.0/Samadi-Search-Repair.html). احفظ الملف وافتحه في المتصفح، ثم اختر العربية وقارن مثال البطاقة المصرفية بمثال وجهة الرحلة.
+
 فكّ ضغط [النسخة الحالية من المشروع](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/archive/refs/heads/main.zip) وشغّل هذا الأمر من المجلد الرئيسي باستخدام بايثون ٣٫١٢ أو إصدار أحدث.
 
 ~~~sh

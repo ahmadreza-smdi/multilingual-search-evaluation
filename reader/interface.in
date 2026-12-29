@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ahmadreza Samadi">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@JS@'; style-src 'sha256-@CSS@'; base-uri 'none'; form-action 'none'">
+<title>Search regression test | Ahmadreza Samadi</title>
+<style>@STYLE@</style>
+</head>
+<body><main>
+<header><bdi><strong>Ahmadreza Samadi</strong> / Business AI</bdi><select id="lang" dir="ltr" aria-label="Language · زبان · اللغة"><option value="en">English</option><option value="fa">فارسی</option><option value="ar">العربية</option></select></header>
+<p class="intro" data-copy="tag"></p>
+<h1 data-copy="title"></h1>
+<p data-copy="lead"></p>
+<noscript>Enable JavaScript locally to compare runs. The taxi example keeps all 83 recent successes but misses two earlier answers. The card example keeps all 85 and gets one more right.</noscript>
+<section id="choices">
+<h2 data-copy="choose"></h2>
+<div class="line"><button id="dropoff" data-copy="dropoff"></button><button id="card" data-copy="card"></button><button id="own" data-copy="own"></button></div>
+<p id="story"></p>
+<details id="panel">
+<summary data-copy="inputs"></summary>
+<p id="format" data-copy="format"></p><p data-copy="privacy"></p>
+<div class="pair">@AREAS@</div>
+<div class="line"><button id="check" data-copy="check"></button><button id="clear" data-copy="clear"></button></div>
+</details>
+<div id="warning" role="alert"></div><div id="status" role="status" aria-atomic="true"></div>
+</section>
+<section id="report" hidden>
+<h2 id="verdict"></h2>
+<div class="totals">@TOTALS@</div>
+<p id="prior"></p><p id="caution"></p>
+<h3 data-copy="trace"></h3>
+<div id="trace"></div>
+<p id="limit" data-copy="limit"></p>
+<div class="line"><button id="save" data-copy="save"></button><button id="print" data-copy="print"></button></div>
+</section>
+<section>
+<h2 data-copy="why"></h2><p data-copy="facts"></p><p data-copy="boundary"></p>
+<a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/blob/search-repair-v1.0.0/REPAIR.md" rel="noreferrer" data-copy="cite"></a>
+</section>
+</main><script>@CODE@</script></body></html>
