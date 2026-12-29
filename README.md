@@ -6,6 +6,8 @@
 
 [Which results still need human review?](judgments/README.md) In a simulation with prior judgments, six decisions were open and only one could reveal a loss. Try your own ranked lists in the offline checker.
 
+[Can rounded search scores hide a missing answer?](ranking-ties/README.md) Re-sorting a two-decimal export changed 75 review decisions across 2,608 simulated edits with three visible results and lower IDs first. Compare ranked lists with the Python checker for TREC runs and qrels. [Which question should you review first?](https://a-samadi.com/studies/ai-multilingual-search-evaluation/#review-order)
+
 **A customer typed “The machine swallowed my card”. Search used to show the card article. After an edit it showed the cash article, even though the English, Persian and Arabic scores all improved.**
 
 The edit added one example to the cash article in each language. English gained two correct results and lost one. Persian did the same. Arabic gained two and lost none. The new English result even had a higher similarity score, 0.735 versus 0.614. The customer still needed the card page.

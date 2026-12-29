@@ -1,0 +1,25 @@
+[
+  {
+    "id": "Samadi2026RankingTies",
+    "type": "software",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "Can rounded search scores change which answer appears?",
+    "version": "1.0.0",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "Exploratory analysis of fictional search results from display-depth-v1.0.0.",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/ranking-ties-v1.0.0"
+  }
+]

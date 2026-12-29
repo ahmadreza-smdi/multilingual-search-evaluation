@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: software
+message: Cite the release, display limit, decimal places and tie rule. For a worked example give the edit and query ID.
+title: Can rounded search scores change which answer appears?
+authors:
+- family-names: Samadi
+  given-names: Ahmadreza
+version: 1.0.0
+date-released: '2026-12-29'
+url: https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/ranking-ties-v1.0.0
+repository-code: https://github.com/ahmadreza-smdi/multilingual-search-evaluation

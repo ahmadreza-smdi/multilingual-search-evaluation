@@ -1,0 +1,1 @@
+Samadi, Ahmadreza (2026, December 29). Can rounded search scores change which answer appears? Version 1.0.0. GitHub. https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/ranking-ties-v1.0.0

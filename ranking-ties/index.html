@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Ahmadreza Samadi">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-m0Py8pGSr2pWionyoM9O/91mhvOxi77WoZ+b/P4pg7Q='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Can rounded search scores change which answer appears? · Ahmadreza Samadi</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#142f3f;background:#f1f7f8;font:1rem/1.6 system-ui,sans-serif}
+main,header,footer{margin:auto;max-width:65rem;padding:1.3rem clamp(1rem,4vw,3rem)}
+header,.line{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+header{border-bottom:1px solid #bdd3dc}
+header b{font-size:1.06rem}
+a{color:#07527a;text-underline-offset:.2em}
+h1,h2,p{margin:0 0 .85rem}
+h1{font-size:clamp(1.95rem,4vw,3.3rem);line-height:1.17;max-width:26ch;letter-spacing:-.03em}
+h2{font-size:1.35rem;line-height:1.35}
+:lang(ar) h1,:lang(fa) h1{letter-spacing:normal;line-height:1.55}
+section{margin-top:1.7rem;padding:clamp(1rem,3vw,2rem);background:white;border:1px solid #c1d9e3;border-radius:1.2rem}
+.eyebrow,dt{font-weight:650;color:#135464}
+.small,footer{font-size:.94rem;color:#35546a}
+label{display:flex;flex-direction:column;gap:.32rem;font-weight:600;flex:1 1 11rem;min-width:0}
+select{max-width:100%;font:inherit;font-weight:500;min-height:2.9rem;color:inherit;background:#f6fafb;border:1px solid #6d8d9f;padding:.4rem;border-radius:.5rem}
+:focus-visible{outline:3px solid #1457b9;outline-offset:3px}
+dl,.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.9rem}
+dl>div{background:#e5f5f2;padding:1rem;border-radius:.8rem}
+dl>div:first-child{background:#163648;color:white}
+dl>div:first-child dt{color:#c4f6ed}
+dd{font-size:2rem;font-weight:690;margin:0;font-variant-numeric:tabular-nums}
+.panel{padding:.75rem 1rem;border-inline-start:4px solid #007467;background:#edf8f7}
+blockquote{margin:1rem 0;font-size:1.24rem;font-weight:580}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:start;border-bottom:1px solid #d6e5ea;padding:.48rem .25rem;overflow-wrap:anywhere}
+th{font-weight:620}
+td bdi{font-family:ui-monospace,monospace}
+caption{text-align:start;font-weight:700;color:#135464}
+tr.focus{background:#d7f3ed}
+tr.cut{border-bottom:2px dashed #21516b}
+.pair{grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));margin-block:1rem}
+footer{padding-top:0;overflow-wrap:anywhere}
+@media(max-width:430px){table{font-size:.88rem}th,td{padding:.45rem .1rem}header,main{padding-block:.95rem}dl{grid-template-columns:1fr 1fr}dd{font-size:1.7rem}dt{font-size:.87rem}}
+@media print{body{background:white}header,section{break-inside:avoid}select{border:0}.line{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><bdi dir="ltr"><b>Ahmadreza Samadi</b> / Business AI</bdi><select id="lang" aria-label="Language · زبان · اللغة" dir="ltr"><option value="en">English</option><option value="fa">فارسی</option><option value="ar">العربية</option></select></header>
+<main>
+<p class="eyebrow" data-ui="tag"></p>
+<h1 data-ui="title"></h1>
+<p data-ui="intro"></p>
+<noscript>Enable local JavaScript to change settings. The guides and summary.csv in the ZIP contain the results in text.</noscript>
+<section aria-labelledby="study">
+<h2 id="study" data-ui="study"></h2>
+<div class="line">
+<label><span data-ui="slots"></span><select id="slots" dir="ltr"><option>1</option><option selected>3</option><option>5</option></select></label>
+<label><span data-ui="decimal"></span><select id="precision" dir="ltr"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>6</option><option>8</option></select></label>
+<label><span data-ui="rule"></span><select id="rule"><option value="asc" data-ui="asc"></option><option value="desc" data-ui="desc"></option></select></label>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<dl>
+<div><dt data-ui="change"></dt><dd id="total"></dd></div>
+<div><dt data-ui="drop"></dt><dd id="removed"></dd></div>
+<div><dt data-ui="add"></dt><dd id="added"></dd></div>
+<div><dt data-ui="questions"></dt><dd id="different"></dd></div>
+</dl>
+<p id="sentence"></p>
+</div>
+<p class="small" data-ui="note"></p>
+</section>
+<section aria-labelledby="story">
+<h2 id="story" data-ui="story"></h2>
+<p data-ui="fixed"></p>
+<div class="line">
+<label><span data-ui="example"></span><select id="example" dir="ltr"></select></label>
+<label><span data-ui="point"></span><select id="point"><option value="before" data-ui="before"></option><option value="after" data-ui="after" selected></option></select></label>
+</div>
+<div aria-live="polite">
+<blockquote id="quote" dir="auto"></blockquote>
+<p id="hint"></p>
+<div class="pair" id="pair"></div>
+<p data-ui="boundary" class="small"></p>
+<p id="lesson" class="panel"></p>
+</div>
+</section>
+<section><h2 data-ui="action"></h2><p data-ui="ask"></p><p data-ui="limits" class="small"></p></section>
+</main>
+<footer><span data-ui="source"></span> · <a href="https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/ranking-ties-v1.0.0"><bdi>GitHub / ranking-ties-v1.0.0</bdi></a> · <bdi>2026-12-29</bdi></footer>
+<script>"use strict";
+const {labels, totals, examples} = {"labels":{"en":{"tag":"Search evaluation · 144 fictional questions","title":"Can rounded search scores change which answer appears?","intro":"We flag an edit for review if any question loses its intended article from the visible results. Test what happens when someone rebuilds the ranking from a rounded export.","study":"Compare 2,608 edits","slots":"Visible results","decimal":"Decimal places","rule":"When scores tie","asc":"Lower ID first","desc":"Higher ID first","change":"Decisions changed","drop":"Flags removed","add":"Flags added","questions":"Distinct questions¹","summary":"The eight-decimal order flagged {0} edits. The export flagged {1}. The list of lost answers changed for {2} edits, including {3} that stayed flagged.","note":"¹ Questions added to or removed from a loss list. Each question can recur across edits. Both orders use the same case set. Scores are rounded before sorting.","story":"What happened at third place?","fixed":"These examples always show three results and two decimals. The settings above affect the totals only.","example":"Edit / question / ID order","point":"View","before":"Before the edit","after":"After the edit","hint":"Intended article","rank":"Rank","doc":"ID","score":"Score","original":"Eight decimals","export":"Rebuilt order","boundary":"The dashed line marks the last visible result. An asterisk marks the intended article. Both tables show the first five ranks.","1600":"The card article fell from third to fourth. After the edit the two scores round to 0.25. Putting 1A first keeps the article visible in the rebuilt list and hides the loss.","1605":"A separate starting list for the same card question. The article moved from fourth to fifth. Rounding had put it third before the edit, creating an apparent loss.","585":"Old photos and photos of the wrong property both round to 0.28 before the edit. The lower ID puts the intended article fourth too early and hides its later loss.","2447":"The missing-item article dropped out of the first three. After rounding, both 6A and 3B score 0.37. Putting the higher ID first keeps 6A in view.","action":"Before approving an update","ask":"Ask for the order the user saw, the full scores and the rule used to resolve ties. Recheck the question IDs that disagree. If the last exported score is part of the tie, request more rows.","limits":"One model and a fictional help centre. These repeated simulations cannot predict customer impact. Prepared with AI assistance without independent review.","source":"Source and Python checker"},"fa":{"tag":"ارزیابی جست‌وجو · ۱۴۴ پرسش فرضی","title":"آیا گرد کردن امتیازها پاسخ‌های قابل مشاهده را تغییر می‌دهد؟","intro":"اگر بعد از یک تغییر، مقالهٔ مورد نظر حتی برای یک پرسش از نتایج قابل مشاهده خارج شود، آن تغییر را برای بررسی علامت می‌زنیم. ببینید بازسازی رتبه‌ها از امتیازهای گرد شده چه اثری دارد.","study":"مقایسهٔ ۲٬۶۰۸ تغییر","slots":"نتایج قابل مشاهده","decimal":"رقم اعشار","rule":"در صورت برابری امتیاز","asc":"شناسهٔ کوچک‌تر اول","desc":"شناسهٔ بزرگ‌تر اول","change":"تصمیم تغییر کرد","drop":"علامت حذف شد","add":"علامت اضافه شد","questions":"پرسش‌های متمایز¹","summary":"با هشت رقم اعشار، {0} تغییر نیاز به بررسی داشت. در خروجی جدید این تعداد {1} شد. فهرست پاسخ‌های از دست رفته برای {2} تغییر عوض شد که {3} مورد از آن‌ها همچنان نیاز به بررسی داشتند.","note":"¹ پرسش‌هایی که به فهرست افت‌ها اضافه یا از آن حذف شدند. یک پرسش ممکن است در چند تغییر تکرار شود. موارد آزمایش یکسان‌اند و پیش از مرتب‌سازی امتیازها گرد می‌شوند.","story":"در رتبهٔ سوم چه اتفاقی افتاد؟","fixed":"در این مثال‌ها سه نتیجه و دو رقم اعشار ثابت است. تنظیمات بالا فقط بر جمع‌ها اثر دارند.","example":"تغییر / پرسش / ترتیب شناسه","point":"زمان مشاهده","before":"پیش از تغییر","after":"پس از تغییر","hint":"مقالهٔ مورد نظر","rank":"رتبه","doc":"شناسه","score":"امتیاز","original":"هشت رقم اعشار","export":"رتبه‌بندی بازسازی‌شده","boundary":"خط‌چین زیر آخرین نتیجهٔ قابل مشاهده است. ستاره کنار مقالهٔ مورد نظر است. هر دو جدول پنج رتبهٔ اول را نشان می‌دهند.","1600":"راهنمای کارت از رتبهٔ سوم به چهارم افتاد. پس از تغییر، دو امتیاز به ۰٫۲۵ گرد می‌شوند. اولویت دادن به 1A راهنمای کارت را در فهرست بازسازی‌شده نگه می‌دارد و افت دیده نمی‌شود.","1605":"همان پرسش دربارهٔ کارت با فهرست اولیهٔ متفاوت. راهنما از رتبهٔ چهارم به پنجم رفت. گرد کردن، رتبهٔ پیش از تغییر را سوم نشان داد و افتی ظاهری ایجاد کرد.","585":"پیش از تغییر، امتیاز عکس قدیمی و عکس ملک دیگر هر دو به ۰٫۲۸ گرد می‌شود. تقدم شناسهٔ کوچک‌تر، راهنمای مورد نظر را از ابتدا چهارم نشان می‌دهد و افت بعدی پنهان می‌ماند.","2447":"راهنمای کسری کالا از سه نتیجهٔ اول خارج شد. پس از گرد کردن، امتیاز 6A و 3B هر دو ۰٫۳۷ می‌شود. اولویت شناسهٔ بزرگ‌تر، 6A را در دید نگه می‌دارد.","action":"پیش از تأیید تغییر","ask":"ترتیب نتایج روی صفحه، امتیازهای کامل و قاعدهٔ رفع تساوی را بخواهید. شناسهٔ پرسش‌های متفاوت را بررسی کنید. اگر تساوی تا آخرین ردیف خروجی ادامه دارد، ردیف‌های بیشتری بخواهید.","limits":"یک مدل و یک مرکز راهنمای فرضی. این شبیه‌سازی‌های تکراری اثر بر مشتری را پیش‌بینی نمی‌کنند. با کمک هوش مصنوعی و بدون بازبینی مستقل تهیه شده است.","source":"منبع و ابزار بررسی پایتون"},"ar":{"tag":"تقييم البحث · ١٤٤ سؤالًا افتراضيًا","title":"هل يغيّر تقريب درجات البحث الإجابة التي تظهر؟","intro":"نضع التعديل قيد المراجعة إذا اختفى المقال المقصود من النتائج الظاهرة لأي سؤال. جرّب إعادة ترتيب النتائج بالاعتماد على درجات مقربة.","study":"مقارنة ٢٬٦٠٨ تعديلات","slots":"عدد النتائج الظاهرة","decimal":"المنازل العشرية","rule":"عند تساوي الدرجات","asc":"المعرّف الأصغر أولًا","desc":"المعرّف الأكبر أولًا","change":"قرارات تغيّرت","drop":"تنبيهات أُزيلت","add":"تنبيهات أُضيفت","questions":"أسئلة مختلفة¹","summary":"أُحيل {0} من التعديلات للمراجعة بدقة ثماني منازل عشرية و{1} عند إعادة الترتيب. اختلفت قائمة الإجابات المفقودة في {2} من التعديلات، منها {3} ظلّت قيد المراجعة.","note":"¹ أسئلة أُضيفت إلى قائمة الفقد أو حُذفت منها. قد يتكرر السؤال في عدة تعديلات. نستخدم الحالات نفسها ونقرّب الدرجات قبل الترتيب.","story":"ماذا حدث في المرتبة الثالثة؟","fixed":"تستخدم الأمثلة دائمًا ثلاث نتائج ومنزلتين عشريتين. تؤثر الإعدادات السابقة في الأعداد الإجمالية فقط.","example":"التعديل / السؤال / ترتيب المعرّف","point":"وقت العرض","before":"قبل التعديل","after":"بعد التعديل","hint":"المقال المقصود","rank":"الرتبة","doc":"المعرّف","score":"الدرجة","original":"ثماني منازل عشرية","export":"الترتيب الجديد","boundary":"يفصل الخط المتقطع النتائج الظاهرة عن المخفية. تشير النجمة إلى المقال المقصود. يعرض الجدولان المراتب الخمس الأولى.","1600":"تراجع مقال البطاقة من الثالث إلى الرابع. بعد التعديل تقرّب الدرجتان إلى ٠٫٢٥. تقديم 1A يبقي المقال ظاهرًا عند إعادة الترتيب ويخفي الفقد.","1605":"السؤال نفسه عن البطاقة مع قائمة أولية مختلفة. انتقل المقال من الرابع إلى الخامس. وضعه التقريب في المرتبة الثالثة قبل التعديل فأظهر فقدًا ظاهريًا.","585":"قبل التعديل تتساوى درجة الصور القديمة وصور عقار آخر عند ٠٫٢٨. تقديم المعرّف الأصغر يضع المقال المقصود رابعًا منذ البداية ويخفي فقده لاحقًا.","2447":"خرج مقال المنتج الناقص من أول ثلاث نتائج. بعد التقريب تساوت درجتا 6A و3B عند ٠٫٣٧. تقديم المعرّف الأكبر يبقي 6A ظاهرًا.","action":"قبل اعتماد التحديث","ask":"اطلب الترتيب الذي ظهر للمستخدم والدرجات الكاملة وقاعدة حسم التعادل. راجع معرّفات الأسئلة التي اختلفت نتائجها. إذا امتدّ التعادل إلى آخر صف مصدّر فاطلب صفوفًا إضافية.","limits":"نموذج واحد ومركز مساعدة افتراضي. لا تتنبأ هذه المحاكاة المتكررة بالأثر على العملاء. أُعدّت بمساعدة الذكاء الاصطناعي دون مراجعة مستقلة.","source":"المصدر وأداة الفحص بلغة بايثون"}},"totals":[{"places":"1","order":"asc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1735","removed":"397","added":"515","changed_loss_sets":"1663","changed_gain_sets":"1770","distinct_loss_queries":"32","distinct_edits_by_article":"15"},{"places":"1","order":"asc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1023","removed":"578","added":"161","changed_loss_sets":"1370","changed_gain_sets":"1075","distinct_loss_queries":"23","distinct_edits_by_article":"14"},{"places":"1","order":"asc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1274","removed":"367","added":"508","changed_loss_sets":"1510","changed_gain_sets":"440","distinct_loss_queries":"21","distinct_edits_by_article":"16"},{"places":"1","order":"desc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1558","removed":"362","added":"303","changed_loss_sets":"1547","changed_gain_sets":"1777","distinct_loss_queries":"37","distinct_edits_by_article":"15"},{"places":"1","order":"desc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1263","removed":"710","added":"533","changed_loss_sets":"1889","changed_gain_sets":"1069","distinct_loss_queries":"26","distinct_edits_by_article":"15"},{"places":"1","order":"desc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1161","removed":"394","added":"422","changed_loss_sets":"1326","changed_gain_sets":"701","distinct_loss_queries":"18","distinct_edits_by_article":"16"},{"places":"2","order":"asc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1583","removed":"35","added":"1","changed_loss_sets":"401","changed_gain_sets":"234","distinct_loss_queries":"6","distinct_edits_by_article":"10"},{"places":"2","order":"asc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1429","removed":"43","added":"32","changed_loss_sets":"180","changed_gain_sets":"59","distinct_loss_queries":"2","distinct_edits_by_article":"6"},{"places":"2","order":"asc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1146","removed":"71","added":"84","changed_loss_sets":"236","changed_gain_sets":"66","distinct_loss_queries":"5","distinct_edits_by_article":"15"},{"places":"2","order":"desc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1598","removed":"35","added":"16","changed_loss_sets":"311","changed_gain_sets":"267","distinct_loss_queries":"4","distinct_edits_by_article":"6"},{"places":"2","order":"desc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1446","removed":"32","added":"38","changed_loss_sets":"129","changed_gain_sets":"57","distinct_loss_queries":"3","distinct_edits_by_article":"9"},{"places":"2","order":"desc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1164","removed":"50","added":"81","changed_loss_sets":"186","changed_gain_sets":"38","distinct_loss_queries":"2","distinct_edits_by_article":"8"},{"places":"3","order":"asc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1617","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"3","order":"asc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1440","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"3","order":"asc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1132","removed":"5","added":"4","changed_loss_sets":"24","changed_gain_sets":"1","distinct_loss_queries":"1","distinct_edits_by_article":"7"},{"places":"3","order":"desc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1617","removed":"0","added":"0","changed_loss_sets":"128","changed_gain_sets":"128","distinct_loss_queries":"1","distinct_edits_by_article":"1"},{"places":"3","order":"desc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1440","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"3","order":"desc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1133","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"4","order":"asc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1617","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"4","order":"asc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1440","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"4","order":"asc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1133","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"4","order":"desc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1617","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"4","order":"desc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1440","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"4","order":"desc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1133","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"6","order":"asc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1617","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"6","order":"asc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1440","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"6","order":"asc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1133","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"6","order":"desc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1617","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"6","order":"desc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1440","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"6","order":"desc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1133","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"8","order":"asc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1617","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"8","order":"asc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1440","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"8","order":"asc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1133","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"8","order":"desc","k":"1","edits":"2608","reference_flags":"1617","export_flags":"1617","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"8","order":"desc","k":"3","edits":"2608","reference_flags":"1440","export_flags":"1440","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"},{"places":"8","order":"desc","k":"5","edits":"2608","reference_flags":"1133","export_flags":"1133","removed":"0","added":"0","changed_loss_sets":"0","changed_gain_sets":"0","distinct_loss_queries":"0","distinct_edits_by_article":"0"}],"examples":[{"edit":"1600","qid":"q108","language":"fa","question":"کارتم توی عابربانک موند و بیرون نیومد","answer":"1A","names":{"id":"1A","en":"Card retained by an ATM","fa":"ضبط کارت در خودپرداز","ar":"احتجاز البطاقة في الصراف الآلي"},"rule":"asc","before":{"original":[["1B","0.39511783"],["5A","0.38662123"],["1A","0.24857068"],["3B","0.23729627"],["4A","0.22878545"]],"export":[["1B","0.40"],["5A","0.39"],["1A","0.25"],["3B","0.24"],["4A","0.23"]]},"after":{"original":[["1B","0.39511783"],["5A","0.38662123"],["8B","0.25135178"],["1A","0.24857068"],["3B","0.23729627"]],"export":[["1B","0.40"],["5A","0.39"],["1A","0.25"],["8B","0.25"],["3B","0.24"]]}},{"edit":"1605","qid":"q108","language":"fa","question":"کارتم توی عابربانک موند و بیرون نیومد","answer":"1A","names":{"id":"1A","en":"Card retained by an ATM","fa":"ضبط کارت در خودپرداز","ar":"احتجاز البطاقة في الصراف الآلي"},"rule":"asc","before":{"original":[["1B","0.39511783"],["5A","0.38662123"],["8B","0.25135178"],["1A","0.24857068"],["3B","0.23729627"]],"export":[["1B","0.40"],["5A","0.39"],["1A","0.25"],["8B","0.25"],["3B","0.24"]]},"after":{"original":[["1B","0.39511783"],["5A","0.38662123"],["5B","0.29753087"],["8B","0.25135178"],["1A","0.24857068"]],"export":[["1B","0.40"],["5A","0.39"],["5B","0.30"],["1A","0.25"],["8B","0.25"]]}},{"edit":"585","qid":"q098","language":"en","question":"Our listing still shows the old kitchen we replaced last summer","answer":"2B","names":{"id":"2B","en":"Listing photos are out of date","fa":"عکس‌های آگهی قدیمی است","ar":"صور الإعلان قديمة"},"rule":"asc","before":{"original":[["3A","0.33530990"],["3B","0.30951591"],["2B","0.28243900"],["2A","0.28060508"],["6B","0.26679252"]],"export":[["3A","0.34"],["3B","0.31"],["2A","0.28"],["2B","0.28"],["6B","0.27"]]},"after":{"original":[["3A","0.33530990"],["3B","0.30951591"],["1B","0.29486057"],["2B","0.28243900"],["2A","0.28060508"]],"export":[["3A","0.34"],["3B","0.31"],["1B","0.29"],["2A","0.28"],["2B","0.28"]]}},{"edit":"2447","qid":"q064","language":"ar","question":"وصل طلبي لكن الفنجان ما كان فيه","answer":"6A","names":{"id":"6A","en":"Order arrived with a missing item","fa":"کسری کالا در سفارش تحویل‌شده","ar":"منتج ناقص في الطلب المستلم"},"rule":"desc","before":{"original":[["4A","0.48737998"],["3B","0.36681336"],["6A","0.36538929"],["6B","0.35850826"],["7A","0.35698033"]],"export":[["4A","0.49"],["6A","0.37"],["3B","0.37"],["7A","0.36"],["6B","0.36"]]},"after":{"original":[["4A","0.48737998"],["7A","0.40994197"],["3B","0.36681336"],["6A","0.36538929"],["6B","0.35850826"]],"export":[["4A","0.49"],["7A","0.41"],["6A","0.37"],["3B","0.37"],["6B","0.36"]]}}]}
+const byId = id => document.getElementById(id)
+const option = id => byId(id).value
+const put = (id, value) => { byId(id).textContent = value }
+function append(parent, tag, value) {
+  const part = document.createElement(tag)
+  if (value !== undefined) part.textContent = value
+  parent.append(part)
+  return part
+}
+function draw() {
+  const lang = option("lang"), txt = labels[lang]
+  const number = n => Number(n).toLocaleString(lang)
+  document.documentElement.lang = lang
+  document.documentElement.dir = lang === "en" ? "ltr" : "rtl"
+  document.title = txt.title + " · Ahmadreza Samadi"
+  document.querySelectorAll("[data-ui]").forEach(node => {
+    node.textContent = txt[node.dataset.ui]
+  })
+  const r = totals.find(x => x.k === option("slots") && x.places === option("precision") && x.order === option("rule"))
+  const diff = Number(r.removed) + Number(r.added)
+  put("total", number(diff))
+  put("removed", number(r.removed))
+  put("added", number(r.added))
+  put("different", number(r.distinct_loss_queries))
+  const values = [r.reference_flags, r.export_flags, r.changed_loss_sets, r.changed_loss_sets - diff]
+  put("sentence", txt.summary.replace(/\{(\d)\}/g, (_, i) => number(values[i])))
+  const ex = examples[byId("example").selectedIndex]
+  put("quote", ex.question)
+  byId("quote").lang = ex.language
+  put("hint", txt.hint + " · " + ex.answer + " · " + ex.names[lang])
+  put("lesson", txt[ex.edit])
+  const pair = byId("pair")
+  pair.replaceChildren()
+  for (const column of ["original", "export"]) {
+    const table = append(pair, "table")
+    append(table, "caption", txt[column])
+    const head = append(append(table, "thead"), "tr")
+    for (const tag of ["rank", "doc", "score"]) append(head, "th", txt[tag]).scope = "col"
+    const body = append(table, "tbody")
+    ex[option("point")][column].forEach(([doc, score], index) => {
+      const row = append(body, "tr")
+      if (doc === ex.answer) row.classList.add("focus")
+      if (index === 2) row.classList.add("cut")
+      append(row, "th", number(index + 1)).scope = "row"
+      append(append(row, "td"), "bdi", doc + (doc === ex.answer ? " *" : "")).dir = "ltr"
+      append(append(row, "td"), "bdi", score).dir = "ltr"
+    })
+  }
+}
+examples.forEach(ex => append(byId("example"), "option", [ex.edit, ex.qid, ex.rule === "asc" ? "A → Z" : "Z → A"].join(" / ")).value = ex.edit)
+document.querySelectorAll("select").forEach(s => s.addEventListener("change", draw))
+draw()
+</script>
+</body></html>
