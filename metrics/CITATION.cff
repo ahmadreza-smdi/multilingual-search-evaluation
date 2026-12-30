@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: software
+message: One model and 144 fictional help centre questions across 2,608 overlapping edits. Include k, grouping and edit IDs.
+title: Can MRR and Recall improve while customers lose answers?
+authors:
+- family-names: Samadi
+  given-names: Ahmadreza
+version: 1.0.0
+date-released: '2026-12-30'
+url: https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/search-metrics-v1.0.0
+repository-code: https://github.com/ahmadreza-smdi/multilingual-search-evaluation

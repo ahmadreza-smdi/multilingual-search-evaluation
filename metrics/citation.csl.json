@@ -1,0 +1,25 @@
+[
+  {
+    "id": "Samadi2026SearchMetrics",
+    "type": "software",
+    "author": [
+      {
+        "family": "Samadi",
+        "given": "Ahmadreza"
+      }
+    ],
+    "title": "Can MRR and Recall improve while customers lose answers?",
+    "version": "1.0.0",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "note": "One model and 144 fictional help centre questions across 2,608 overlapping edits. Include k, grouping and edit IDs.",
+    "URL": "https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/search-metrics-v1.0.0"
+  }
+]

@@ -1,0 +1,11 @@
+k,rule,both_up,with_loss,loss_events,distinct_queries
+1,pooled,1618,681,956,23
+1,each_language,295,19,38,4
+2,pooled,1407,653,811,18
+2,each_language,27,27,28,2
+3,pooled,904,383,453,13
+3,each_language,20,13,15,3
+4,pooled,787,257,313,12
+4,each_language,0,0,0,0
+5,pooled,696,152,157,9
+5,each_language,0,0,0,0

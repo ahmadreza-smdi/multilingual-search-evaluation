@@ -1,0 +1,9 @@
+TY  - COMP
+AU  - Samadi, Ahmadreza
+TI  - Can MRR and Recall improve while customers lose answers?
+PY  - 2026
+DA  - 2026/12/30
+ET  - 1.0.0
+UR  - https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/tag/search-metrics-v1.0.0
+N1  - One model and 144 fictional help centre questions across 2,608 overlapping edits. Include k, grouping and edit IDs.
+ER  -

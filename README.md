@@ -2,6 +2,8 @@
 
 [Ahmadreza Samadi](https://a-samadi.com/about.html) · Business AI evaluation · [فارسی](fa.md) · [العربية](ar.md)
 
+[Can MRR and Recall rise while a customer loses the right answer?](metrics/README.md) Yes. A Persian request to cancel a viewing fell from third to fourth. An alternative edit kept every visible answer with identical scores. [Try the comparison offline](https://github.com/ahmadreza-smdi/multilingual-search-evaluation/releases/download/search-metrics-v1.0.0/Samadi-Search-Scores-en.html) or [repeat the search regression test in Python](metrics/METHOD.md). You can check the mean reciprocal rank and Recall results against ir_measures.
+
 [What if the screen shows three results?](depth/README.md) A follow-up kept all 77 first-place successes. A Persian question about a cracked cup still lost its article from the first three results.
 
 [Which results still need human review?](judgments/README.md) In a simulation with prior judgments, six decisions were open and only one could reveal a loss. Try your own ranked lists in the offline checker.
